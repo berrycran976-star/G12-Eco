@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --emerald: #047857;
+      --indigo: #4338ca;
+      --amber: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Noto Sans Myanmar", "Myanmar Text", "Padauk", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .myanmar-leading { line-height: 1.9; }
+    .hero-pattern {
+      background-color: #064e3b;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(16, 185, 129, 0.30) 0px, transparent 50%),
+        radial-gradient(at 85% 15%, rgba(99, 102, 241, 0.24) 0px, transparent 45%);
+    }
+    .menu-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .menu-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.12);
+    }
+  </style>
+  <title>အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ — Grade 12 Economics</title>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="index.html" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700 flex items-center gap-1.5 shrink-0 transition">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>ပင်မ</span>
+        </a>
+        <div class="min-w-0">
+          <div class="text-xs sm:text-sm font-bold text-slate-900 truncate">အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ</div>
+          <div class="text-[11px] text-slate-500 truncate">Glossary & Definitions</div>
+        </div>
+      </div>
+
+      <div class="relative shrink-0">
+        <button type="button" id="topMenuBtn" class="w-9 h-9 rounded-xl border border-slate-200 hover:bg-slate-100 flex items-center justify-center text-slate-700 transition" aria-label="Menu" aria-expanded="false" aria-haspopup="menu">
+          <i data-lucide="more-vertical" class="w-5 h-5"></i>
+        </button>
+        <div id="topMenuDrop" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-slate-200 shadow-xl py-2 z-50" role="menu">
+          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">ပင်မ Menu</div>
+          <a href="index.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="home" class="w-4 h-4"></i> ပင်မစာမျက်နှာ</a>
+          <a href="lesson.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="layers" class="w-4 h-4"></i> သင်ခန်းစာများ (အခန်း ၁–၈)</a>
+          <a href="definitions.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 bg-emerald-50 text-emerald-800 font-semibold"><i data-lucide="book-marked" class="w-4 h-4"></i> အဓိပ္ပာယ်ဖွင့်ဆိုချက်</a>
+          <a href="objectives.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="target" class="w-4 h-4"></i> ရည်ရွယ်ချက်များ &amp; 5Cs</a>
+          <div class="my-1.5 border-t border-slate-100"></div>
+          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">အသင့်ရှိ အခန်းများ</div>
+          <a href="chapter1.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="file-text" class="w-4 h-4"></i> အခန်း (၁) Elasticity</a>
+          <a href="chapter2.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="factory" class="w-4 h-4"></i> အခန်း (၂) Production</a>
+          <a href="chapter3.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="coins" class="w-4 h-4"></i> အခန်း (၃) Theory of Cost</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-pattern text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7">
+      <h1 class="text-2xl sm:text-3xl font-bold myanmar-leading">Definition &amp; Glossary</h1>
+      <p class="text-xs sm:text-sm text-emerald-100 mt-1">အခန်း (၁–၈) ၏ အဓိက ဘောဂဗေဒ ဝေါဟာရနှင့် အဓိပ္ပာယ်ဖွင့်ဆိုချက်များ</p>
+    </div>
+  </section>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-7 space-y-5">
+    <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-col sm:flex-row gap-3 shadow-sm">
+      <div class="relative flex-1">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+        <input id="defSearch" type="text" placeholder="မြန်မာ သို့မဟုတ် အင်္ဂလိပ်ဝေါဟာရဖြင့် ရှာရန်..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+      </div>
+      <select id="defChapter" class="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <option value="all">အခန်းအားလုံး</option>
+        <option value="1">အခန်း (၁)</option>
+        <option value="2">အခန်း (၂)</option>
+        <option value="3">အခန်း (၃)</option>
+        <option value="4">အခန်း (၄)</option>
+        <option value="5">အခန်း (၅)</option>
+        <option value="6">အခန်း (၆)</option>
+        <option value="7">အခန်း (၇)</option>
+        <option value="8">အခန်း (၈)</option>
+      </select>
+    </div>
+
+    <div id="defsCount" class="text-xs font-semibold text-slate-500"></div>
+    <div id="defsList" class="grid sm:grid-cols-2 gap-4"></div>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-auto">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between text-xs text-slate-500">
+      <a href="index.html" class="font-semibold text-emerald-700 hover:underline">← ပင်မစာမျက်နှာသို့</a>
+      <span>Grade 12 Economics — definitions.html</span>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById("topMenuBtn");
+    const menuDrop = document.getElementById("topMenuDrop");
+    if (menuBtn && menuDrop) {
+      menuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const open = !menuDrop.classList.contains("hidden");
+        menuDrop.classList.toggle("hidden", open);
+        menuBtn.setAttribute("aria-expanded", String(!open));
+      });
+      document.addEventListener("click", (e) => {
+        if (!menuDrop.contains(e.target) && e.target !== menuBtn) {
+          menuDrop.classList.add("hidden");
+          menuBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+    const CHAPTERS = [
+      {
+        id: 1,
+        file: "chapter1.html",
+        ready: true,
+        domain: "micro",
+        titleMM: "ဝယ်လိုအားအလျော့အတင်းနှင့် ရောင်းလိုအားအလျော့အတင်း",
+        titleEN: "Demand Elasticity and Supply Elasticity",
+        bookPages: "၁ – ၃၀",
+        pdfPages: "၉ – ၃၈",
+        totalPages: 30,
+        diagrams: "ပုံ (၁.၁)–(၁.၁၀)",
+        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅၊ တွက် ၅",
+        sections: [
+          { code: "၁.၁", name: "ဝယ်လိုအားအလျော့အတင်း (Demand Elasticity)", page: "၂ – ၁၄" },
+          { code: "၁.၂", name: "အခြားဝယ်လိုအားအလျော့အတင်းများ (Cross & Income Elasticity)", page: "၁၅ – ၁၉" },
+          { code: "၁.၃", name: "ရောင်းလိုအားအလျော့အတင်း (Supply Elasticity)", page: "၁၉ – ၂၇" },
+          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ (ဇယားတွက်ချက်မှုအပါအဝင်)", page: "၂၇ – ၃၀" }
+        ]
+      },
+      {
+        id: 2,
+        file: "chapter2.html",
+        ready: true,
+        domain: "micro",
+        titleMM: "ထုတ်လုပ်မှုသီအိုရီ",
+        titleEN: "Theory of Production",
+        bookPages: "၃၁ – ၄၇",
+        pdfPages: "၃၉ – ၅၅",
+        totalPages: 17,
+        diagrams: "ပုံ (၂.၁)–(၂.၄) + ဇယား (၂.၁)",
+        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၁၀၊ ရှည်/တွက် ၆",
+        sections: [
+          { code: "၂.၁", name: "ထုတ်လုပ်မှုဖန်ရှင် (Production Function)", page: "၃၁ – ၃၃" },
+          { code: "၂.၂", name: "သွင်းအားစုရှင်တစ်မျိုးဖြင့် ထုတ်လုပ်ခြင်း (TP, AP, MP)", page: "၃၃ – ၃၈" },
+          { code: "၂.၃", name: "ထုတ်ကုန်မျဉ်းကွေးပုံသဏ္ဌာန်၊ ပြန်ရချက်ဥပဒေသနှင့် အဆင့် (၃) ဆင့်", page: "၃၈ – ၄၄" },
+          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ", page: "၄၄ – ၄၇" }
+        ]
+      },
+      {
+        id: 3,
+        file: "chapter3.html",
+        ready: true,
+        domain: "micro",
+        titleMM: "စရိတ်သီအိုရီ",
+        titleEN: "Theory of Cost",
+        bookPages: "၄၈ – ၆၇",
+        pdfPages: "၅၆ – ၇၅",
+        totalPages: 20,
+        diagrams: "ပုံ (၃.၁)–(၃.၈) + ဇယား (၃.၁)–(၃.၆)",
+        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၁၀၊ ရှည်/တွက် ၆",
+        sections: [
+          { code: "၃.၁", name: "အချိန်ကာလပိုင်းခြားခြင်း (Short-run vs Long-run)", page: "၄၈ – ၄၉" },
+          { code: "၃.၂", name: "ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် (Explicit vs Implicit Cost)", page: "၄၉ – ၅၁" },
+          { code: "၃.၃", name: "ကာလတိုစရိတ်များ (TC, TFC, TVC, AC, AFC, AVC, MC)", page: "၅၁ – ၆၂" },
+          { code: "၃.၄", name: "ပျမ်းမျှစရိတ်နှင့် အစွန်းထွက်စရိတ် ဆက်စပ်ပုံ (AC & MC)", page: "၆၂ – ၆၄" },
+          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ", page: "၆၄ – ၆၇" }
+        ]
+      },
+      {
+        id: 4,
+        file: "chapter4.html",
+        ready: false,
+        domain: "micro",
+        titleMM: "ဈေးကွက်ပုံသဏ္ဌာန်များ",
+        titleEN: "Types of Market Structures",
+        bookPages: "၆၈ – ၈၈",
+        pdfPages: "၇၆ – ၉၆",
+        totalPages: 21,
+        diagrams: "ပုံ (၄.၁) အပြည့်ပြိုင်ဆိုင်မှု အားမျှခြေ",
+        exercises: "မှား/မှန် ၈၊ ကွက်လပ် ၆၊ ရွေး ၇၊ ရှည် ၉",
+        sections: [
+          { code: "၄.၁", name: "ဈေးကွက်အဓိပ္ပာယ်နှင့် အမျိုးအစားခွဲခြားချက်", page: "၆၈ – ၇၀" },
+          { code: "၄.၂", name: "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (Perfect Competition)", page: "၇၀ – ၇၅" },
+          { code: "၄.၃", name: "တစ်ဦးချုပ်ဈေးကွက် (Monopoly)", page: "၇၅ – ၇၈" },
+          { code: "၄.၄", name: "လုပ်ငန်းတစ်စု လက်ဝါးကြီးအုပ်ဈေးကွက် (Oligopoly)", page: "၇၈ – ၈၄" },
+          { code: "၄.၅", name: "တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက် (Monopolistic Competition)", page: "၈၄ – ၈၆" }
+        ]
+      },
+      {
+        id: 5,
+        file: "chapter5.html",
+        ready: false,
+        domain: "mgmt",
+        titleMM: "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု",
+        titleEN: "Nature of Business and Management",
+        bookPages: "၈၉ – ၁၁၃",
+        pdfPages: "၉၇ – ၁၂၁",
+        totalPages: 25,
+        diagrams: "ပုံ (၅.၁) Matrix + ဇယား (၅.၁) + Balanced Scorecard",
+        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅",
+        sections: [
+          { code: "၅.၁", name: "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် ပိုင်ဆိုင်မှုပုံစံ", page: "၈၉ – ၉၃" },
+          { code: "၅.၂", name: "စီမံမှုပြုခြင်း (Planning)", page: "၉၃ – ၉၇" },
+          { code: "၅.၃", name: "ဖွဲ့စည်းမှုပြုခြင်း (Organizing)", page: "၉၇ – ၁၀၂" },
+          { code: "၅.၄", name: "ခေါင်းဆောင်မှုပြုခြင်း (Leading)", page: "၁၀၃ – ၁၀၈" },
+          { code: "၅.၅", name: "ထိန်းချုပ်မှုပြုခြင်း (Controlling — Balanced Scorecard)", page: "၁၀၈ – ၁၁၁" }
+        ]
+      },
+      {
+        id: 6,
+        file: "chapter6.html",
+        ready: false,
+        domain: "mgmt",
+        titleMM: "စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု",
+        titleEN: "Management of Business Functions",
+        bookPages: "၁၁၄ – ၁၄၁",
+        pdfPages: "၁၂၂ – ၁၄၉",
+        totalPages: 28,
+        diagrams: "ပုံ (၆.၁)–(၆.၂) Supply Chain & Transformation + ဘဏ္ဍာရေးရှင်းတမ်း",
+        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅",
+        sections: [
+          { code: "၆.၁", name: "ကုန်ထုတ်လုပ်မှုနှင့် ဝန်ဆောင်မှုစီမံခန့်ခွဲမှု (Operations)", page: "၁၁၄ – ၁၁၇" },
+          { code: "၆.၂", name: "ဈေးကွက်ရှာဖွေခြင်းစီမံခန့်ခွဲမှု (Marketing — STP & 4Ps)", page: "၁၁၈ – ၁၂၂" },
+          { code: "၆.၃", name: "စာရင်းကိုင်ပညာနှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု (Accounting & Finance)", page: "၁၂၂ – ၁၃၀" },
+          { code: "၆.၄", name: "လူ့စွမ်းအားအရင်းအမြစ်စီမံခန့်ခွဲမှု (HRM)", page: "၁၃၀ – ၁၃၃" },
+          { code: "၆.၅", name: "အသေးစားစီးပွားရေးလုပ်ငန်းစီမံခန့်ခွဲမှု (Small Business)", page: "၁၃၃ – ၁၃၉" }
+        ]
+      },
+      {
+        id: 7,
+        file: "chapter7.html",
+        ready: false,
+        domain: "macro",
+        titleMM: "စီးပွားရေးတိုးတက်မှု",
+        titleEN: "Economic Growth",
+        bookPages: "၁၄၂ – ၁၆၆",
+        pdfPages: "၁၅၀ – ၁၇၄",
+        totalPages: 25,
+        diagrams: "ပုံ (၇.၁)–(၇.၄) Business Cycle & AD/AS + ဇယား (၇.၁)–(၇.၄)",
+        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ဇယားတွက် ၂၊ ရှည် ၄",
+        sections: [
+          { code: "၇.၁", name: "အမည်ခံ GDP တန်ဖိုးနှင့် အမှန် GDP တန်ဖိုး", page: "၁၄၂ – ၁၄၅" },
+          { code: "၇.၂", name: "စီးပွားရေးတိုးတက်မှုနှုန်း (Economic Growth Rate)", page: "၁၄၅ – ၁၄၇" },
+          { code: "၇.၃", name: "GDP ကျုံ့ကိန်းနှင့် ငွေကြေးဖောင်းပွမှုနှုန်း", page: "၁၄၇ – ၁၅၀" },
+          { code: "၇.၄", name: "စီးပွားရေးသံသရာ (Business Cycle)", page: "၁၅၁ – ၁၅၂" },
+          { code: "၇.၅", name: "ကာလရှည် စီးပွားရေးတိုးတက်မှုနှင့် အစိုးရကဏ္ဍ", page: "၁၅၂ – ၁၅၆" },
+          { code: "၇.၆", name: "မက်ခရိုစီးပွားရေးအားမျှခြေ (AD/AS & Output Gaps)", page: "၁၅၆ – ၁၆၀" },
+          { code: "၇.၇", name: "စီးပွားရေးတည်ငြိမ်ရေးမူဝါဒများ (Fiscal & Monetary Policy)", page: "၁၆၀ – ၁၆၃" }
+        ]
+      },
+      {
+        id: 8,
+        file: "chapter8.html",
+        ready: false,
+        domain: "intl",
+        titleMM: "အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ",
+        titleEN: "International Economic Relations",
+        bookPages: "၁၆၇ – ၁၈၇",
+        pdfPages: "၁၇၅ – ၁၉၅",
+        totalPages: 21,
+        diagrams: "ပုံ (၈.၁) နိုင်ငံခြားငွေဈေးကွက် (ဒေါ်လာ)",
+        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၅၊ ရှည် ၃",
+        sections: [
+          { code: "၈.၁", name: "အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်းစနစ်", page: "၁၆၇ – ၁၇၁" },
+          { code: "၈.၂", name: "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန် (Balance of Payments)", page: "၁၇၁ – ၁၇၅" },
+          { code: "၈.၃", name: "BoP ပိုငွေနှင့် လိုငွေကို ပြုပြင်သည့်နည်းလမ်းများ", page: "၁၇၅ – ၁၇၇" },
+          { code: "၈.၄", name: "စီးပွားရေးပေါင်းစည်းမှု (EU & ASEAN)", page: "၁၇၈ – ၁၈၅" }
+        ]
+      }
+    ];
+
+    const DEFINITIONS = [
+      // Ch 1
+      { ch: 1, mm: "ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း", en: "Price Elasticity of Demand", formula: "Ed = (ΔQ / ΔP) × (P / Q)", desc: "ကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲမှုရာခိုင်နှုန်းကြောင့် ဝယ်ယူသည့်အရေအတွက် မည်မျှရာခိုင်နှုန်း တုံ့ပြန်ပြောင်းလဲကြောင်း တိုင်းတာသော အတိုင်းအတာ။" },
+      { ch: 1, mm: "စုစုပေါင်းရောင်းရငွေ", en: "Total Revenue (TR)", formula: "TR = P × Q", desc: "ဈေးနှုန်းနှင့် ဝယ်ယူသည့်အရေအတွက်တို့ မြှောက်လဒ်ဖြစ်ပြီး ရောင်းသူရရှိသော သို့မဟုတ် ဝယ်သူပေးရသော စုစုပေါင်းငွေပမာဏ။" },
+      { ch: 1, mm: "ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း", en: "Cross Elasticity of Demand", formula: "Expy = (ΔQx / ΔPy) × (Py / Qx)", desc: "အခြားကုန်စည် Y ၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ကုန်စည် X ၏ ဝယ်လိုအား မည်မျှပြောင်းလဲသည်ကို တိုင်းတာသည်။ အပေါင်းလက္ခဏာ (အစားထိုးကုန်)၊ အနုတ်လက္ခဏာ (တွဲဖက်ကုန်)၊ သုည (မသက်ဆိုင်သောကုန်)။" },
+      { ch: 1, mm: "ဝယ်လိုအား၏ ဝင်ငွေအလျော့အတင်း", en: "Income Elasticity of Demand", formula: "Ey = (ΔQ / ΔY) × (Y / Q)", desc: "စားသုံးသူ၏ ဝင်ငွေပြောင်းလဲမှုရာခိုင်နှုန်းကြောင့် ကုန်စည်ဝယ်လိုအား မည်မျှပြောင်းလဲကြောင်း တိုင်းတာသည်။ သာမန်ကုန် (အပေါင်း)၊ ကုန်ညံ့ (အနုတ်)။" },
+      { ch: 1, mm: "ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း", en: "Price Elasticity of Supply", formula: "Es = (ΔQ / ΔP) × (P / Q)", desc: "ကုန်စည်၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ရောင်းချမည့်အရေအတွက် တုံ့ပြန်ပြောင်းလဲမှုအချိုးအစား (တိုက်ရိုက်ဆက်စပ်သဖြင့် အမြဲအပေါင်းကိန်းဖြစ်သည်)။" },
+      // Ch 2
+      { ch: 2, mm: "ထုတ်လုပ်မှုဖန်ရှင်", en: "Production Function", formula: "X = f(a, b, ..., n)", desc: "လုပ်ငန်းတစ်ခု၏ ထုတ်ကုန်ပမာဏသည် အသုံးပြုသော သွင်းအားစုများအပေါ် တည်မှီနေကြောင်း ဖော်ပြသည့် နည်းပညာဆိုင်ရာ ဆက်စပ်မှု။" },
+      { ch: 2, mm: "ပုံသေသွင်းအားစု / သွင်းအားစုရှင်", en: "Fixed Input / Variable Input", formula: null, desc: "ကာလတိုတွင် ပမာဏမပြောင်းလဲဘဲ သုံးသောသွင်းအားစုသည် ပုံသေသွင်းအားစု (ဥပမာ-မြေယာ) ဖြစ်ပြီး၊ ၎င်းနှင့်တွဲဖက်၍ ပမာဏပြောင်းလဲသုံးနိုင်သော သွင်းအားစုသည် သွင်းအားစုရှင် (ဥပမာ-လုပ်သား) ဖြစ်သည်။" },
+      { ch: 2, mm: "စုစုပေါင်းထုတ်ကုန်", en: "Total Product (TP)", formula: null, desc: "သွင်းအားစုများကို ပေါင်းစပ်အသုံးပြုပြီး ထုတ်လုပ်မှုမှ ရရှိသော စုစုပေါင်း ကုန်ထွက်ပမာဏ။" },
+      { ch: 2, mm: "ပျမ်းမျှထုတ်ကုန်", en: "Average Product (AP)", formula: "AP = TP / L", desc: "စုစုပေါင်းထုတ်ကုန်ကို အသုံးပြုသော သွင်းအားစုရှင်အရေအတွက်ဖြင့် စား၍ရသော သွင်းအားစုတစ်ယူနစ်၏ ပျမ်းမျှထုတ်ကုန်။" },
+      { ch: 2, mm: "အစွန်းထွက်ထုတ်ကုန်", en: "Marginal Product (MP)", formula: "MP = ΔTP / ΔL", desc: "အခြားသွင်းအားစုများ ပုံသေထား၍ သွင်းအားစုရှင် တစ်ယူနစ်တိုးသုံးတိုင်း ထပ်တိုးရရှိလာသော ထုတ်ကုန်ပမာဏ။" },
+      { ch: 2, mm: "လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသ", en: "Law of Diminishing Returns", formula: null, desc: "ပုံသေသွင်းအားစုနှင့် တွဲဖက်၍ သွင်းအားစုရှင်ကို ဆက်တိုက်တိုးသုံးပါက အဆင့်တစ်ခုကျော်လွန်ပြီးနောက် အစွန်းထွက်ထုတ်ကုန် (MP) ကျဆင်းလာခြင်း။" },
+      // Ch 3
+      { ch: 3, mm: "ပေါ်လွင်စရိတ်", en: "Explicit Cost / Actual Cost", formula: null, desc: "လုပ်ငန်းက မပိုင်ဆိုင်သော သွင်းအားစုနှင့် ဝန်ဆောင်မှုများအတွက် အခြားသူများသို့ အမှန်တကယ် ငွေပေးချေရသည့် စရိတ်များ (လုပ်ခ၊ အတိုး၊ အိမ်ငှားခ စသည်)။" },
+      { ch: 3, mm: "မပေါ်လွင်စရိတ်", en: "Implicit Cost / Imputed Cost", formula: null, desc: "လုပ်ငန်းပိုင် အဆောက်အအုံ၊ ကိုယ်ပိုင်ငွေ၊ လုပ်ငန်းရှင်ကိုယ်တိုင်လုပ်အား စသည်တို့အတွက် ငွေတိုက်ရိုက်မပေးရသော်လည်း အခွင့်အလမ်းကုန်ကျစရိတ်အဖြစ် ထည့်သွင်းတွက်ချက်ရသော စရိတ်။" },
+      { ch: 3, mm: "စုစုပေါင်းစရိတ်", en: "Total Cost (TC)", formula: "TC = TFC + TVC", desc: "ကာလတိုတွင် စုစုပေါင်းပုံသေစရိတ် (TFC) နှင့် စုစုပေါင်းစရိတ်ရှင် (TVC) နှစ်မျိုးပေါင်းလဒ်။" },
+      { ch: 3, mm: "ပျမ်းမျှပုံသေစရိတ် / ပျမ်းမျှစရိတ်ရှင်", en: "AFC / AVC", formula: "AFC = TFC / Q , AVC = TVC / Q", desc: "AFC သည် ထောင့်မှန်ဟိုက်ပါဘိုလာမျဉ်းကွေးဖြစ်ပြီး ကုန်ထွက်တိုးလေလေ ကျဆင်းလေလေဖြစ်သည်။ AVC နှင့် AC မျဉ်းကွေးများသည် U ပုံသဏ္ဌာန်ဖြစ်သည်။" },
+      { ch: 3, mm: "အစွန်းထွက်စရိတ်", en: "Marginal Cost (MC)", formula: "MC = ΔTC / ΔQ = ΔTVC / ΔQ", desc: "ကုန်ထွက်တစ်ယူနစ် ထပ်တိုးထုတ်လုပ်သည့်အတွက် စုစုပေါင်းစရိတ်တွင် ထပ်တိုးကုန်ကျလာသော ပမာဏ။" },
+      // Ch 4
+      { ch: 4, mm: "ဈေးကွက်", en: "Market", formula: null, desc: "ကုန်ပစ္စည်းတစ်ခု ရောင်းဝယ်ရန် ဝယ်သူနှင့် ရောင်းသူချင်း ဆက်သွယ်မှု ထိရောက်သော စီမံမှု (ရုပ်ပိုင်းဆိုင်ရာ ထိတွေ့ရန် မလိုအပ်ပါ)။" },
+      { ch: 4, mm: "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက်", en: "Perfect Competition", formula: "MR = MC (MC cuts MR from below)", desc: "ဝယ်သူ/ရောင်းသူ အများအပြားရှိပြီး တစ်သားတည်းတူသော ထုတ်ကုန်ကို ဈေးကွက်ပေါက်ဈေးဖြင့် ရောင်းချသော ဈေးကွက် (လုပ်ငန်းများသည် Price-taker ဖြစ်သည်)။" },
+      { ch: 4, mm: "တစ်ဦးချုပ်ဈေးကွက်", en: "Monopoly", formula: null, desc: "အစားထိုးမရနိုင်သော ကုန်စည်ကို ထုတ်လုပ်ရောင်းချသည့် လုပ်ငန်းတစ်ခုတည်းသာရှိပြီး လုပ်ငန်းသစ်ဝင်ရောက်နိုင်ခြင်းမရှိသော ဈေးကွက်။" },
+      { ch: 4, mm: "အိုလီဂိုပိုလီဈေးကွက်", en: "Oligopoly", formula: null, desc: "ရောင်းသူအနည်းငယ်သာ ပါဝင်ပြီး တစ်ဦး၏ဈေးနှုန်း/ကုန်ထွက်ဆုံးဖြတ်ချက်သည် အခြားလုပ်ငန်းများအပေါ် အပြန်အလှန်မှီခိုနေသော ဈေးကွက် (ရိုးရိုး နှင့် ခွဲခြားခြင်းရှိသော အိုလီဂိုပိုလီ)။" },
+      { ch: 4, mm: "တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက်", en: "Monopolistic Competition", formula: null, desc: "ရောင်းသူအများအပြားရှိသော်လည်း ထုတ်ကုန်များသည် အပြည့်အဝအစားမထိုးနိုင်ဘဲ အမှတ်တံဆိပ်/အရည်အသွေး ကွဲပြားသော ဈေးကွက်။" },
+      // Ch 5
+      { ch: 5, mm: "စီမံမှုပြုခြင်း", en: "Planning", formula: null, desc: "အနာဂတ်ရည်မှန်းချက်များ ချမှတ်ခြင်းနှင့် ထိုရည်မှန်းချက်သို့ ရောက်ရှိရန် လမ်းကြောင်းရွေးချယ်သတ်မှတ်ခြင်း (တစ်ခါသုံးစီမံမှု — Program/Project နှင့် ကာလရှည်စီမံမှု — Policy/Rule/Procedure)။" },
+      { ch: 5, mm: "ဖွဲ့စည်းမှုပြုခြင်း", en: "Organizing", formula: null, desc: "လုပ်ငန်းတာဝန်များ ခွဲဝေပေးခြင်း၊ ဌာနများဖွဲ့စည်းခြင်း (Functional, Divisional, Matrix, Team, Virtual Network) နှင့် လုပ်ပိုင်ခွင့်/သွင်းအားစုများ ခွဲဝေခြင်း။" },
+      { ch: 5, mm: "ခေါင်းဆောင်မှုပြုခြင်း", en: "Leading", formula: null, desc: "လူပုဂ္ဂိုလ်၊ လွှမ်းမိုးမှုနှင့် ရည်ရွယ်ချက်တို့ကို အခြေခံ၍ အခြားသူများကို ပူးပေါင်းပါဝင်ဆောင်ရွက်စေပြီး အဖွဲ့အစည်းရည်မှန်းချက် အောင်မြင်စေခြင်း။" },
+      { ch: 5, mm: "ဘက်ညီမှုအခြေပြု ရမှတ်ကတ်", en: "The Balanced Scorecard", formula: null, desc: "ဘဏ္ဍာရေး၊ ဝယ်သူဝန်ဆောင်မှု၊ လုပ်ငန်းတွင်းဖြစ်စဉ်နှင့် လေ့လာသင်ယူမှု/တိုးတက်မှုအလားအလာ ဟူသော နယ်ပယ် ၄ ခုဖြင့် အောင်မြင်မှုကို ချိန်ညှိတိုင်းတာသည့် ထိန်းချုပ်မှုကိရိယာ။" },
+      // Ch 6
+      { ch: 6, mm: "ကုန်စည်စီးဆင်းမှုကွင်းဆက်", en: "Supply Chain Concept", formula: null, desc: "မူလကုန်ကြမ်းပေးသွင်းသူမှ ထုတ်လုပ်သူ၊ ဖြန့်ဖြူးသူနှင့် နောက်ဆုံးစားသုံးသူထံ ရောက်ရှိသည်အထိ အစီအစဉ်တကျ ချိတ်ဆက်နေသော လမ်းကြောင်း။" },
+      { ch: 6, mm: "ဈေးကွက်ရှာဖွေရေးပေါင်းစပ်ဖွဲ့စည်းမှု", en: "Marketing Mix (4Ps)", formula: "Product • Price • Promotion • Place", desc: "ထုတ်ကုန်၊ ဈေးနှုန်း၊ ဈေးကွက်မြှင့်တင်ခြင်းနှင့် ဖြန့်ဖြူးရောင်းချခြင်း ဟူသော အဓိကမဏ္ဍိုင် ၄ ခု။" },
+      { ch: 6, mm: "ဘဏ္ဍာရေးရှင်းတမ်း ၃ မျိုး", en: "Financial Statements", formula: "Assets = Liabilities + Equity", desc: "အရှုံးအမြတ်ရှင်းတမ်း (Income Statement)၊ လက်ကျန်ရှင်းတမ်း (Statement of Financial Position) နှင့် ငွေသားစီးဆင်းမှုရှင်းတမ်း (Statement of Cash Flows)။" },
+      { ch: 6, mm: "အသေးစားစီးပွားရေးလုပ်ငန်း", en: "Small Business", formula: null, desc: "မြန်မာနိုင်ငံ ပုဂ္ဂလိကပိုင်စက်မှုလုပ်ငန်းဆိုင်ရာဥပဒေ (၂၀၁၁) အရ ဝန်ထမ်း ၅၀ အောက်နှင့် ရင်းနှီးမြှုပ်နှံငွေ ကျပ်တစ်သန်းအောက်ရှိသော လုပ်ငန်းများ။" },
+      // Ch 7
+      { ch: 7, mm: "အမည်ခံ GDP / အမှန် GDP", en: "Nominal GDP vs Real GDP", formula: "Real GDP = Nominal GDP / GDP Deflator", desc: "အမည်ခံ GDP သည် နှစ်အလိုက်ဈေးနှုန်းဖြင့် တွက်ချက်ပြီး၊ အမှန် GDP သည် အခြေခံနှစ် (Base Year) ပုံသေဈေးနှုန်းဖြင့် တွက်ချက်သဖြင့် ငွေဖောင်းပွမှုအကျိုးသက်ရောက်မှုကို ဖယ်ရှားထားသည်။" },
+      { ch: 7, mm: "စီးပွားရေးတိုးတက်မှုနှုန်း", en: "Economic Growth Rate", formula: "((Real GDPt − Real GDPt-1) / Real GDPt-1) × 100", desc: "စီးပွားရေးအဆောက်အအုံတစ်ခု၏ နှစ်အလိုက် အမှန် GDP ပြောင်းလဲမှုရာခိုင်နှုန်း။" },
+      { ch: 7, mm: "GDP ကျုံ့ကိန်း", en: "GDP Deflator", formula: "Deflator = Nominal GDP / Real GDP", desc: "အမည်ခံ GDP နှင့် အမှန် GDP တို့၏ အချိုးဖြစ်ပြီး စီးပွားရေးတစ်ခုလုံး၏ အထွေထွေဈေးနှုန်းအဆင့် ပြောင်းလဲမှုကို ဖော်ပြသည်။ ဈေးဆနှုန်းကိန်း = ကျုံ့ကိန်း × 100။" },
+      { ch: 7, mm: "စီးပွားရေးသံသရာ", en: "Business Cycle", formula: "Expansion → Peak → Contraction → Trough", desc: "ကာလတိုတွင် ဖြစ်ပေါ်သော ကုန်ထွက် (Real GDP) နှင့် အလုပ်အကိုင်ရရှိမှု အတက်အကျသံသရာ။" },
+      { ch: 7, mm: "စုစုပေါင်းဝယ်လိုအား", en: "Aggregate Demand (AD)", formula: "AD = C + I + G + (X − M)", desc: "စီးပွားရေးအဆောက်အအုံတစ်ခုလုံး၏ စားသုံးသူအသုံးစရိတ် (C)၊ ရင်းနှီးမြှုပ်နှံမှု (I)၊ အစိုးရအသုံးစရိတ် (G) နှင့် အသားတင်ပို့ကုန် (X-M) ပေါင်းလဒ်။" },
+      { ch: 7, mm: "ဘဏ္ဍာရေးမူဝါဒ / ငွေကြေးမူဝါဒ", en: "Fiscal Policy / Monetary Policy", formula: null, desc: "ဘဏ္ဍာရေးမူဝါဒသည် အခွန်နှင့် အစိုးရအသုံးစရိတ်ကို ပြောင်းလဲခြင်းဖြစ်ပြီး၊ ငွေကြေးမူဝါဒသည် ဗဟိုဘဏ်မှ အတိုးနှုန်းနှင့် ငွေကြေးပမာဏကို ပြောင်းလဲထိန်းချုပ်ခြင်းဖြစ်သည်။" },
+      // Ch 8
+      { ch: 8, mm: "နိုင်ငံခြားငွေလဲလှယ်နှုန်း", en: "Foreign Exchange Rate", formula: null, desc: "ပြည်တွင်းသုံးငွေကြေးနှင့် အခြားနိုင်ငံသုံးငွေကြေးများအကြား လဲလှယ်နှုန်း (နှုန်းရှင် Floating၊ ပုံသေ Fixed၊ ထိန်းကျောင်းမှုရှိသော နှုန်းရှင် Managed Floating)။" },
+      { ch: 8, mm: "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်", en: "Balance of Payments (BoP)", formula: "Current Account + Capital Account", desc: "တစ်နှစ်တာကာလအတွင်း နိုင်ငံတစ်နိုင်ငံနှင့် ကမ္ဘာ့နိုင်ငံများအကြား ငွေကြေးအပေးအယူမှတ်တမ်းစာရင်း (မြင်နိုင်သော/မမြင်နိုင်သော/အရင်းအနှီးအမယ်များ)။" },
+      { ch: 8, mm: "ငွေတန်ဖိုးချခြင်း / မြှင့်ခြင်း", en: "Devaluation vs Revaluation", formula: null, desc: "ပြည်တွင်းငွေကြေးတစ်ယူနစ်နှင့် နိုင်ငံခြားငွေ လဲလှယ်နှုန်းကို နိမ့်ချသတ်မှတ်ခြင်းသည် Devaluation (လိုငွေပြုပြင်ရန်) ဖြစ်ပြီး တိုးမြှင့်သတ်မှတ်ခြင်းသည် Revaluation (ပိုငွေပြုပြင်ရန်) ဖြစ်သည်။" },
+      { ch: 8, mm: "ကုန်သွယ်မှုဖန်တီးခြင်း / လမ်းလွှဲခြင်း", en: "Trade Creation vs Trade Diversion", formula: null, desc: "စရိတ်ကြီးထုတ်လုပ်သူထံမှ စရိတ်နည်းအဖွဲ့ဝင်နိုင်ငံသို့ ပြောင်းလဲကုန်သွယ်ခြင်းသည် Trade Creation ဖြစ်ပြီး၊ စရိတ်နည်းပြင်ပနိုင်ငံအစား စရိတ်ကြီးအဖွဲ့ဝင်နိုင်ငံနှင့် ကုန်သွယ်ခြင်းသည် Trade Diversion ဖြစ်သည်။" }
+    ];
+
+    const FIVE_CS = [
+      { key: "Collaboration", mm: "ပူးပေါင်းဆောင်ရွက်ခြင်း", icon: "users", desc: "အဖွဲ့ဖွဲ့ပြီး အတွေးအခေါ်မျှဝေခြင်းနှင့် အဖြေအတူရှာဖွေခြင်း။" },
+      { key: "Communication", mm: "ဆက်သွယ်ပြောဆိုခြင်း", icon: "message-circle", desc: "ရေးခြင်း၊ ဖတ်ခြင်း၊ ပြောခြင်း၊ နားထောင်ခြင်းနှင့် ရှင်းလင်းစွာ ဆက်သွယ်ခြင်း။" },
+      { key: "Critical Thinking", mm: "ဆန်းစစ်ဝေဖန်ဖြေရှင်းခြင်း", icon: "brain", desc: "ပြဿနာများ၏ အဖြေကို ရှာဖွေခြင်း၊ အမှားရှာဖွေပြုပြင်ခြင်း။" },
+      { key: "Creativity", mm: "တီထွင်ဖန်တီးခြင်း", icon: "lightbulb", desc: "အတွေးအခေါ်သစ်များနှင့် နည်းလမ်းသစ်များဖြင့် ဖြေရှင်းခြင်း။" },
+      { key: "Citizenship", mm: "နိုင်ငံသားကောင်းဖြစ်ခြင်း", icon: "shield-check", desc: "တရားမျှတခြင်း၊ သဘောထားကွဲလွဲမှု ဖြေရှင်းခြင်းနှင့် ပူးပေါင်းပါဝင်ခြင်း။" }
+    ];
+
+    const OBJECTIVES = [
+      { ch: 1, items: [
+        "ဝယ်လိုအားနှင့် ရောင်းလိုအားပေါ်မူတည်၍ ဘောဂဗေဒအကြောင်းအရာများကို ဆန်းစစ်လေ့လာတတ်မည်။",
+        "ဈေးနှုန်းအပြောင်းအလဲကြောင့် ဝယ်လိုအား၊ ရောင်းလိုအား တက်ခြင်း/ကျခြင်းကို ခွဲခြားလေ့လာတတ်မည်။",
+        "ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဝယ်ယူရောင်းချမှုအရေအတွက် မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို အလျော့အတင်းသဘောတရားဖြင့် သုံးသပ်တတ်မည်။"
+      ]},
+      { ch: 2, items: [
+        "လုပ်ငန်း၏ ထုတ်လုပ်မှုဖန်ရှင်ကို အဓိပ္ပာယ်ဖွင့်ဆိုနိုင်မည်။",
+        "စုစုပေါင်းထုတ်ကုန် (TP)၊ ပျမ်းမျှထုတ်ကုန် (AP)၊ အစွန်းထွက်ထုတ်ကုန် (MP) တို့ကို တွက်ချက်၍ မျဉ်းကွေးပုံသဏ္ဌာန်များကို ရှင်းပြနိုင်မည်။",
+        "အစွန်းထွက်ထုတ်ကုန်မျဉ်းကွေးပုံသဏ္ဌာန်ဖြင့် လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသကို ဖော်ပြနိုင်မည်။",
+        "TP, AP, MP မျဉ်းကွေးများ၏ ဆက်စပ်မှုနှင့် ထုတ်လုပ်မှုအဆင့်သုံးဆင့်ကို ရှင်းပြနိုင်မည်။"
+      ]},
+      { ch: 3, items: [
+        "လုပ်ငန်း၏ ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ်ကို ခွဲခြားသတ်မှတ်နိုင်မည်။",
+        "ပုံသေစရိတ်နှင့် စရိတ်ရှင်တို့ကို ခွဲခြားနိုင်မည်။",
+        "စုစုပေါင်းစရိတ်အမျိုးမျိုးကို တွက်ချက်ကာ မျဉ်းကွေးများကို ရေးဆွဲတတ်မည်။",
+        "၁ ယူနစ်စရိတ်များ (AC, AFC, AVC, MC) ကို တွက်ချက်၍ မျဉ်းကွေးများအကြား ဆက်စပ်မှုကို ရှင်းပြနိုင်မည်။"
+      ]},
+      { ch: 4, items: [
+        "ဈေးကွက်ပုံသဏ္ဌာန် (၄) မျိုးကို ရှင်းလင်းစွာ ခွဲခြားတတ်မည်။",
+        "ဈေးကွက်တစ်ခုချင်းစီ၏ အဓိပ္ပာယ်နှင့် အရည်အသွေးအင်္ဂါရပ်များ ကွဲပြားမှုကို နားလည်မည်။",
+        "ကွဲပြားသော ဈေးကွက်သဘောတရားပေါ်အခြေခံ၍ လက်တွေ့စီးပွားရေးလုပ်ငန်းတွင် ဆုံးဖြတ်တတ်မည်။",
+        "ဈေးကွက်အမျိုးအစားအလိုက် အားသာချက်နှင့် အားနည်းချက်များကို သုံးသပ်နိုင်မည်။"
+      ]},
+      { ch: 5, items: [
+        "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် အဓိကရည်ရွယ်ချက်ကို နားလည်မည်။",
+        "စီမံမှုပြုခြင်းအမျိုးအစား၊ အားသာချက်နှင့် အားနည်းချက်များကို သိရှိမည်။",
+        "လုပ်ငန်းအဖွဲ့အစည်းများ၏ ဖွဲ့စည်းပုံအမျိုးမျိုးကို နားလည်မည်။",
+        "အခြေအနေအလိုက် ကျင့်သုံးနိုင်သည့် ခေါင်းဆောင်မှုပုံစံများကို နားလည်မည်။",
+        "ဘက်ညီမှုအခြေပြု ရမှတ်ကတ် (Balanced Scorecard) ဖြင့် အောင်မြင်မှုကို သုံးသပ်တတ်မည်။"
+      ]},
+      { ch: 6, items: [
+        "ကုန်ထုတ်လုပ်မှုသဘောတရားနှင့် ချိတ်ဆက်မှုများ (Supply Chain) ကို သုံးသပ်တတ်မည်။",
+        "ဈေးကွက်ရှာဖွေခြင်း စီမံခန့်ခွဲမှု (STP & 4Ps) ကို နားလည်ကျင့်သုံးတတ်မည်။",
+        "စာရင်းကိုင်ပညာနှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု ဆုံးဖြတ်ချက်များကို သိရှိမည်။",
+        "လူ့စွမ်းအားအရင်းအမြစ် (HRM) စီမံခန့်ခွဲမှုကို နားလည်မည်။",
+        "အသေးစားစီးပွားရေးလုပ်ငန်း စတင်ခြင်းနှင့် Business Model သဘောတရားကို နားလည်မည်။"
+      ]},
+      { ch: 7, items: [
+        "စီးပွားရေးတိုးတက်မှုနှုန်း တွက်ချက်ပုံကို သိရှိပြီး အခြေအနေကို သုံးသပ်တတ်မည်။",
+        "GDP ကျုံ့ကိန်း၊ ဈေးဆနှုန်းကိန်းနှင့် ငွေကြေးဖောင်းပွမှုနှုန်း တွက်ချက်ပုံကို နားလည်မည်။",
+        "စီးပွားရေးသံသရာ (Business Cycle) အတက်အကျသဘောကို သိရှိမည်။",
+        "ကာလရှည်တိုးတက်မှု၏ အဓိကဇာစ်မြစ်များနှင့် တည်ငြိမ်ရေးမူဝါဒများ (Fiscal/Monetary) ကို နားလည်မည်။"
+      ]},
+      { ch: 8, items: [
+        "အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနည်းလမ်းများနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်း သဘောတရားကို နားလည်မည်။",
+        "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန် (BoP) သဘောနှင့် ပိုငွေ/လိုငွေ ပြုပြင်နည်းများကို သိရှိမည်။",
+        "စီးပွားရေးပေါင်းစည်းမှုအဆင့်ဆင့်နှင့် EU / ASEAN ဥပမာများကို နားလည်လာမည်။"
+      ]}
+    ];
+
+    
+
+    function renderDefs() {
+      const q = document.getElementById("defSearch").value.trim().toLowerCase();
+      const chFilter = document.getElementById("defChapter").value;
+      const items = DEFINITIONS.filter(d => {
+        const matchCh = chFilter === "all" || String(d.ch) === chFilter;
+        const hay = `${d.term || ''} ${d.en || ''} ${d.mm || ''} ${d.def || ''} ${d.meaning || ''}`.toLowerCase();
+        return matchCh && (!q || hay.includes(q));
+      });
+      document.getElementById("defsCount").textContent = `တွေ့ရှိသော ဝေါဟာရ: ${items.length} ခု`;
+      document.getElementById("defsList").innerHTML = items.map(d => {
+        const title = d.mm || d.term || d.en || "";
+        const sub = d.en && d.en !== title ? d.en : "";
+        const body = d.def || d.meaning || "";
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-bold">အခန်း (${d.ch})</span>
+              ${d.page ? `<span class="text-[11px] text-slate-400">စာ ${d.page}</span>` : ''}
+            </div>
+            <h2 class="text-sm font-bold text-slate-900 myanmar-leading">${title}</h2>
+            ${sub ? `<div class="text-xs font-medium text-indigo-600">${sub}</div>` : ''}
+            <p class="text-xs text-slate-600 myanmar-leading">${body}</p>
+            ${d.formula ? `<div class="mt-2 px-2.5 py-1.5 rounded-lg bg-slate-900 text-emerald-300 font-mono text-[11px]">${d.formula}</div>` : ''}
+          </div>
+        `;
+      }).join("") || `<div class="col-span-2 text-center py-10 text-sm text-slate-400">ရှာဖွေမှုနှင့် ကိုက်ညီသော ဝေါဟာရ မတွေ့ပါ</div>`;
+    }
+
+    document.getElementById("defSearch").addEventListener("input", renderDefs);
+    document.getElementById("defChapter").addEventListener("change", renderDefs);
+    renderDefs();
+  </script>
+</body>
+</html>
