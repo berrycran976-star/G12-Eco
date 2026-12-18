@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>အခန်း (၁) ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း — Grade 12 Economics</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --emerald: #047857;
+      --indigo: #4338ca;
+      --amber: #b45309;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Noto Sans Myanmar", "Myanmar Text", "Padauk", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .myanmar-leading { line-height: 1.9; }
+
+    .hero-pattern {
+      background-color: #064e3b;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(16, 185, 129, 0.30) 0px, transparent 50%),
+        radial-gradient(at 85% 15%, rgba(245, 158, 11, 0.22) 0px, transparent 45%);
+    }
+
+    .formula-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background: #0f172a;
+      color: #6ee7b7;
+    }
+
+    .tab-panel { animation: fadeIn 0.22s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .svg-diagram text {
+      font-family: "Inter", "Noto Sans Myanmar", "Myanmar Text", sans-serif;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="index.html" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700 flex items-center gap-1.5 shrink-0 transition">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">ပင်မ</span>
+        </a>
+        <div class="min-w-0">
+          <div class="text-xs sm:text-sm font-bold text-slate-900 truncate">အခန်း (၁) — အလျော့အတင်းသဘောတရား</div>
+          <div class="text-[11px] text-slate-500 hidden sm:block">Demand &amp; Supply Elasticity • စာအုပ် ၁–၃၀ (PDF ၉–၃၈)</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5">
+        <nav class="hidden md:flex items-center gap-1" aria-label="Chapter 1 sections">
+          <button type="button" data-tab="overview" class="ch-tab px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">နိဒါန်း</button>
+          <button type="button" data-tab="demand" class="ch-tab px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">၁.၁ ဝယ်လိုအား</button>
+          <button type="button" data-tab="other" class="ch-tab px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">၁.၂ အခြား</button>
+          <button type="button" data-tab="supply" class="ch-tab px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">၁.၃ ရောင်းလိုအား</button>
+          <button type="button" data-tab="lab" class="ch-tab px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition">တွက်ချက်စက် &amp; Quiz</button>
+        </nav>
+
+        <!-- Three-dots article switcher menu -->
+        <div class="relative">
+          <button type="button" id="articleMenuBtn" class="w-9 h-9 rounded-xl border border-slate-200 hover:bg-slate-100 flex items-center justify-center text-slate-700 transition" aria-label="Switch Article" aria-expanded="false" aria-haspopup="menu">
+            <i data-lucide="more-vertical" class="w-5 h-5"></i>
+          </button>
+          <div id="articleMenuDropdown" class="hidden absolute right-0 mt-2 w-64 bg-white rounded-2xl border border-slate-200 shadow-xl py-2 z-50" role="menu">
+            <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">Article ရွေးချယ်ရန်</div>
+            <button type="button" data-menu-tab="overview" class="menu-tab-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="compass" class="w-4 h-4"></i> နိဒါန်း &amp; Concept Map</button>
+            <button type="button" data-menu-tab="demand" class="menu-tab-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="trending-down" class="w-4 h-4"></i> ၁.၁ ဝယ်လိုအားအလျော့အတင်း</button>
+            <button type="button" data-menu-tab="other" class="menu-tab-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-indigo-50 hover:text-indigo-800 flex items-center gap-2.5"><i data-lucide="git-compare" class="w-4 h-4"></i> ၁.၂ အပြန်အလှန် &amp; ဝင်ငွေ</button>
+            <button type="button" data-menu-tab="supply" class="menu-tab-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-amber-50 hover:text-amber-800 flex items-center gap-2.5"><i data-lucide="package" class="w-4 h-4"></i> ၁.၃ ရောင်းလိုအားအလျော့အတင်း</button>
+            <button type="button" data-menu-tab="lab" class="menu-tab-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="calculator" class="w-4 h-4"></i> တွက်ချက်စက် &amp; Quiz</button>
+            <div class="my-1.5 border-t border-slate-100"></div>
+            <a href="index.html" class="w-full text-left px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="home" class="w-4 h-4"></i> ပင်မ index.html သို့ပြန်ရန်</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Chapter Hero -->
+  <section class="hero-pattern text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/20 text-[11px] font-semibold">မိုက်ခရိုဘောဂဗေဒ • အခန်း (၁)</span>
+        <span class="px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-300/30 text-amber-100 text-[11px] font-semibold">ပုံ (၁.၁)–(၁.၁၀) ပါဝင်</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight myanmar-leading">ဝယ်လိုအားအလျော့အတင်းနှင့် ရောင်းလိုအားအလျော့အတင်း</h1>
+      <p class="text-sm text-emerald-100 mt-1">Demand Elasticity and Supply Elasticity — Conceptual Articles, Worked Examples &amp; Interactive Diagrams</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-7 space-y-6">
+
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="tab-overview" class="tab-panel space-y-6">
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-3 flex items-center gap-2">
+          <i data-lucide="compass" class="w-5 h-5 text-emerald-700"></i>
+          ဘာကြောင့် အလျော့အတင်း (Elasticity) ကို လေ့လာရသလဲ?
+        </h2>
+        <p class="text-sm text-slate-700 myanmar-leading">
+          ဝယ်လိုအားဥပဒေအရ ဈေးနှုန်းတက်လျှင် ဝယ်လိုအားကျဆင်းပြီး၊ ရောင်းလိုအားဥပဒေအရ ဈေးနှုန်းတက်လျှင် ရောင်းလိုအားတက်မည်ဟူသော <strong>ဦးတည်ချက် (Direction)</strong> ကိုသာ သိရှိနိုင်ပါသည်။ သို့သော် လက်တွေ့စီးပွားရေးတွင် <em>“ဈေးနှုန်း ၁% ပြောင်းလျှင် ဝယ်လိုအား သို့မဟုတ် ရောင်းလိုအား မည်မျှရာခိုင်နှုန်း တုံ့ပြန်ပြောင်းလဲမည်နည်း”</em> ဟူသော <strong>အတိုင်းအတာ (Magnitude)</strong> ကို သိရှိရန် အလျော့အတင်းသဘောတရား (Concept of Elasticity) ကို အသုံးပြုရပါသည်။
+        </p>
+
+        <!-- Concept Map Diagram -->
+        <div class="mt-6 rounded-xl bg-slate-50 border border-slate-200 p-4 overflow-x-auto">
+          <div class="text-xs font-bold text-slate-500 mb-3">အခန်း (၁) သဘောတရားချိတ်ဆက်မှု ဒိုင်ယာဂရမ် (Concept Map)</div>
+          <svg class="svg-diagram w-full min-w-[600px] h-auto" viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg">
+            <!-- Connectors -->
+            <line x1="380" y1="54" x2="140" y2="112" stroke="#059669" stroke-width="2"/>
+            <line x1="380" y1="54" x2="380" y2="112" stroke="#4338ca" stroke-width="2"/>
+            <line x1="380" y1="54" x2="620" y2="112" stroke="#d97706" stroke-width="2"/>
+
+            <line x1="140" y1="158" x2="140" y2="176" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <line x1="380" y1="158" x2="380" y2="176" stroke="#4338ca" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <line x1="620" y1="158" x2="620" y2="176" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+            <!-- Root Node -->
+            <rect x="245" y="14" width="270" height="42" rx="12" fill="#064e3b"/>
+            <text x="380" y="39" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">အလျော့အတင်းသဘောတရား (Elasticity)</text>
+
+            <!-- Node 1.1 -->
+            <rect x="20" y="112" width="240" height="46" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+            <text x="140" y="132" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700">၁.၁ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း</text>
+            <text x="140" y="149" text-anchor="middle" fill="#047857" font-size="11">Ed = (ΔQ / ΔP) × (P / Q)  |  အမြဲ (−)</text>
+
+            <!-- Node 1.2 -->
+            <rect x="275" y="112" width="210" height="46" rx="12" fill="#eef2ff" stroke="#4338ca" stroke-width="1.5"/>
+            <text x="380" y="132" text-anchor="middle" fill="#312e81" font-size="12" font-weight="700">၁.၂ အခြားဝယ်လိုအားအလျော့အတင်း</text>
+            <text x="380" y="149" text-anchor="middle" fill="#4338ca" font-size="11">Cross (Expy) &amp; Income (Ey)</text>
+
+            <!-- Node 1.3 -->
+            <rect x="500" y="112" width="240" height="46" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+            <text x="620" y="132" text-anchor="middle" fill="#92400e" font-size="12" font-weight="700">၁.၃ ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း</text>
+            <text x="620" y="149" text-anchor="middle" fill="#b45309" font-size="11">Es = (ΔQ / ΔP) × (P / Q)  |  အမြဲ (+)</text>
+
+            <!-- Bottom Leaf Pills -->
+            <rect x="35" y="176" width="210" height="32" rx="8" fill="#ffffff" stroke="#a7f3d0"/>
+            <text x="140" y="196" text-anchor="middle" fill="#065f46" font-size="11">၅ မျိုး • TR ဆက်စပ်မှု • အခွန်မူဝါဒ</text>
+
+            <rect x="275" y="176" width="210" height="32" rx="8" fill="#ffffff" stroke="#c7d2fe"/>
+            <text x="380" y="196" text-anchor="middle" fill="#312e81" font-size="11">အစားထိုး/တွဲဖက် • သာမန်/ကုန်ညံ့</text>
+
+            <rect x="515" y="176" width="210" height="32" rx="8" fill="#ffffff" stroke="#fde68a"/>
+            <text x="620" y="196" text-anchor="middle" fill="#92400e" font-size="11">၅ မျိုး • အချိန်ကာလ • လက်ကျန်ကုန်</text>
+          </svg>
+        </div>
+      </article>
+
+      <!-- Quick Article Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <button type="button" data-go-tab="demand" class="text-left bg-white rounded-2xl border border-slate-200 hover:border-emerald-400 p-5 shadow-sm transition">
+          <div class="text-xs font-bold text-emerald-700 mb-1">Article 1 • စာမျက်နှာ ၂–၁၄</div>
+          <div class="text-base font-bold text-slate-900">ဝယ်လိုအားအလျော့အတင်း &amp; TR</div>
+          <p class="text-xs text-slate-600 mt-1.5 myanmar-leading">Ed ပုံသေနည်း၊ ချည်ထည်/ငါး ဥပမာ ၂ ပုဒ်၊ ပုံ (၁.၁)–(၁.၅) နှင့် TR ဇယား။</p>
+        </button>
+        <button type="button" data-go-tab="other" class="text-left bg-white rounded-2xl border border-slate-200 hover:border-indigo-400 p-5 shadow-sm transition">
+          <div class="text-xs font-bold text-indigo-700 mb-1">Article 2 • စာမျက်နှာ ၁၅–၁၉</div>
+          <div class="text-base font-bold text-slate-900">အပြန်အလှန် &amp; ဝင်ငွေအလျော့အတင်း</div>
+          <p class="text-xs text-slate-600 mt-1.5 myanmar-leading">Cross Elasticity (ကြက်သား/ငါး) နှင့် Income Elasticity (ဝင်ငွေ/ငါး) ခွဲခြမ်းစိတ်ဖြာချက်။</p>
+        </button>
+        <button type="button" data-go-tab="supply" class="text-left bg-white rounded-2xl border border-slate-200 hover:border-amber-400 p-5 shadow-sm transition">
+          <div class="text-xs font-bold text-amber-700 mb-1">Article 3 • စာမျက်နှာ ၁၉–၂၇</div>
+          <div class="text-base font-bold text-slate-900">ရောင်းလိုအားအလျော့အတင်း (Es)</div>
+          <p class="text-xs text-slate-600 mt-1.5 myanmar-leading">ချည်ထည်ဥပမာ၊ ပုံ (၁.၆)–(၁.၁၀) နှင့် မူရင်းအမှတ်ဖြတ် စည်းမျဉ်းရှင်းလင်းချက်။</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: 1.1 DEMAND ELASTICITY ==================== -->
+    <section id="tab-demand" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+        <img src="assets/demand-market.jpg" alt="ချည်ထည်ဈေးကွက်နှင့် ဝယ်လိုအားအလျော့အတင်း သရုပ်ဖော်ပုံ" class="w-full h-44 sm:h-60 object-cover">
+        <div class="px-5 py-2.5 bg-emerald-50 border-t border-emerald-100 text-xs font-medium text-emerald-900">သရုပ်ဖော်ပုံ: ဈေးနှုန်းနှင့် ဝယ်ယူမှုအရေအတွက် ချိန်ခွင်လျှာ (Demand Elasticity)</div>
+      </div>
+      <!-- Article: Concept & Worked Examples -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">၁.၁.၁ • စာမျက်နှာ ၂–၆ (PDF ၁၀–၁၄)</span>
+          <h2 class="text-xl font-bold text-slate-900 mt-2">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း (Price Elasticity of Demand)</h2>
+          <p class="text-sm text-slate-700 mt-2 myanmar-leading">
+            အခြားအကြောင်းအရာများ မပြောင်းလဲသည့်အခြေအနေတွင် ကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်ပေါ်လာသည့် ဝယ်ယူသောအရေအတွက် ပြောင်းလဲမှုအချိုးအစားဖြစ်သည်။ ပကတိတန်ဖိုးများဖြင့် မနှိုင်းယှဉ်ဘဲ <strong>ရာခိုင်နှုန်းပြောင်းလဲမှုအချိုး</strong> ဖြင့်သာ တွက်ချက်သည်။
+          </p>
+        </div>
+
+        <div class="formula-box rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="text-sm sm:text-base font-semibold">Ed = ( %ΔQ ) / ( %ΔP ) = ( ΔQ / ΔP ) × ( P / Q )</div>
+          <span class="text-xs text-emerald-200/80">Δ = ပြောင်းလဲမှု (တန်ဖိုးသစ် − မူလတန်ဖိုး)</span>
+        </div>
+
+        <!-- Worked Examples -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-xl bg-emerald-50/70 border border-emerald-200 p-4">
+            <h3 class="text-sm font-bold text-emerald-900 mb-2">ဥပမာ (၁) ချည်ထည် (စာမျက်နှာ ၃–၄)</h3>
+            <div class="text-xs text-slate-700 space-y-1 myanmar-leading">
+              <div>• မူလဈေး (P) = <strong>၁၅၀၀ ကျပ်</strong> → ဈေးသစ် (P′) = <strong>၁၄၀၀ ကျပ်</strong> (ΔP = <strong>−၁၀၀</strong>)</div>
+              <div>• မူလအရေအတွက် (Q) = <strong>၂၅၀၀ ကိုက်</strong> → Q′ = <strong>၃၀၀၀ ကိုက်</strong> (ΔQ = <strong>+၅၀၀</strong>)</div>
+              <div class="pt-2 font-mono text-xs text-emerald-900 bg-white rounded-lg p-2.5 border border-emerald-200">
+                Ed = (500 / −100) × (1500 / 2500)<br>
+                Ed = (−5) × 0.6 = <strong>−3</strong>
+              </div>
+              <p class="pt-1 text-emerald-900"><strong>အဓိပ္ပာယ်:</strong> ချည်ထည်ဈေး ၁% ကျဆင်းလျှင် ဝယ်လိုအား <strong>၃%</strong> တိုးလာမည် (အလျော့အတင်းများသည်)။</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-slate-50 border border-slate-200 p-4">
+            <h3 class="text-sm font-bold text-slate-900 mb-2">ဥပမာ (၂) ငါး (စာမျက်နှာ ၄–၅)</h3>
+            <div class="text-xs text-slate-700 space-y-1 myanmar-leading">
+              <div>• မူလဈေး (P) = <strong>၂၀၀၀ ကျပ်</strong> → ဈေးသစ် (P′) = <strong>၃၀၀၀ ကျပ်</strong> (ΔP = <strong>+၁၀၀၀</strong>)</div>
+              <div>• မူလအရေအတွက် (Q) = <strong>၁၀၀ ပိဿာ</strong> → Q′ = <strong>၈၀ ပိဿာ</strong> (ΔQ = <strong>−၂၀</strong>)</div>
+              <div class="pt-2 font-mono text-xs text-slate-900 bg-white rounded-lg p-2.5 border border-slate-200">
+                Ed = (−20 / 1000) × (2000 / 100)<br>
+                Ed = (−0.02) × 20 = <strong>−0.4</strong>
+              </div>
+              <p class="pt-1 text-slate-800"><strong>အဓိပ္ပာယ်:</strong> ငါးဈေး ၁% မြင့်တက်လျှင် ဝယ်လိုအား <strong>၀.၄%</strong> လျော့သွားမည် (အလျော့အတင်းနည်းသည်)။</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-xs sm:text-sm text-amber-950 myanmar-leading">
+          <strong>သတိပြုရန် အချက် (၂) ချက်:</strong> (၁) ဈေးနှုန်းနှင့် ဝယ်လိုအားသည် ပြောင်းပြန်ဆက်စပ်နေသဖြင့် <strong>Ed တန်ဖိုးသည် အမြဲအနုတ်လက္ခဏာ</strong> ဖြစ်သည်။ (၂) အလျော့အတင်းအနည်း/အများ နှိုင်းယှဉ်ရာတွင် အနုတ်လက္ခဏာကို လျစ်လျူရှုပြီး <strong>ပကတိတန်ဖိုး |Ed|</strong> ဖြင့်သာ နှိုင်းယှဉ်ရသည် (ဥပမာ −3 သည် −0.4 ထက် အလျော့အတင်း ပိုများသည်)။
+        </div>
+      </article>
+
+      <!-- Interactive 5 Types of Demand Elasticity Diagrams -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">၁.၁.၂ • ပုံ (၁.၁)–(၁.၄)</span>
+        <h2 class="text-xl font-bold text-slate-900 mt-2 mb-3">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း (၅) မျိုး Interactive Diagram</h2>
+
+        <div class="flex flex-wrap gap-2 mb-5" id="demandTypeBtns"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 flex items-center justify-center">
+            <svg id="demandTypeSvg" class="svg-diagram w-full max-w-[360px] h-auto" viewBox="0 0 340 240" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+          <div id="demandTypeInfo" class="space-y-3"></div>
+        </div>
+      </article>
+
+      <!-- Determinants & Total Revenue -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">၁.၁.၃ &amp; ၁.၁.၄ • စာမျက်နှာ ၁၀–၁၂</span>
+            <h2 class="text-lg font-bold text-slate-900 mt-2">ပြဋ္ဌာန်းသောအချက်များနှင့် လက်တွေ့အသုံးဝင်ပုံ</h2>
+          </div>
+          <ul class="space-y-3 text-sm text-slate-700 myanmar-leading">
+            <li class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-slate-900">၁။ အစားထိုးနိုင်မှုအတိုင်းအတာ:</strong> အစားထိုးကုန်များလေ အလျော့အတင်းများလေ (လက်ဖက်ရည်/ကော်ဖီ/မိုင်လို)။ အစားထိုးမရှိသလောက်ဖြစ်သော စီးကရက်၊ အရက်တို့မှာ အလျော့အတင်းနည်းသည်။
+            </li>
+            <li class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-slate-900">၂။ အသုံးစရိတ်အရွယ်အစား:</strong> ဝင်ငွေမှ သုံးစွဲရမှုများလေ အလျော့အတင်းများလေ (အပ်ချုပ်စက်)။ သုံးစွဲရမှုနည်းသော မီးခြစ်ဘူးကဲ့သို့ ကုန်စည်မှာ အလျော့အတင်းနည်းသည်။
+            </li>
+            <li class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+              <strong class="text-slate-900">၃။ အချိန်ကာလ:</strong> စားသုံးမှုအလေ့အထပြောင်းရန် အချိန်ယူရသဖြင့် ကာလရှည်တွင် အလျော့အတင်း ပိုများလေ့ရှိသည် (ဆပ်ပြာတံဆိပ်ပြောင်းသုံးခြင်း)။
+            </li>
+          </ul>
+          <div class="rounded-xl bg-emerald-50 border border-emerald-200 p-3.5 text-xs text-emerald-950 myanmar-leading">
+            <strong>အသုံးဝင်ပုံ သာဓကများ:</strong> (၁) <strong>OPEC</strong> သည် ကာလတိုတွင် ရေနံအလျော့အတင်းနည်းသဖြင့် ဈေးမြှင့်ကာ ဝင်ငွေတိုးစေခဲ့သော်လည်း ကာလရှည်တွင် အစားထိုးလောင်စာများကြောင့် ရောင်းရငွေကျဆင်းခဲ့သည်။ (၂) အစိုးရသည် အခွန်ဘဏ္ဍာပိုရရန် အလျော့အတင်းနည်းသော အရက်၊ စီးကရက်တို့အပေါ် အခွန်ကြီးလေးစွာ ကောက်ခံသည်။
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">၁.၁.၅ • ပုံ (၁.၅.က၊ ခ) • စာမျက်နှာ ၁၂–၁၄</span>
+            <h2 class="text-lg font-bold text-slate-900 mt-2">စုစုပေါင်းရောင်းရငွေ (TR) နှင့် Ed ဆက်စပ်မှု</h2>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs sm:text-sm border border-slate-200 rounded-xl overflow-hidden">
+              <thead class="bg-slate-900 text-white">
+                <tr>
+                  <th class="px-3 py-2 text-left">အလျော့အတင်း</th>
+                  <th class="px-3 py-2 text-center">ဈေးနှုန်း (P)</th>
+                  <th class="px-3 py-2 text-center">ရောင်းရငွေ (TR)</th>
+                  <th class="px-3 py-2 text-left">ဆက်စပ်မှု</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                <tr class="bg-white">
+                  <td class="px-3 py-2 font-semibold text-emerald-700" rowspan="2">အလျော့အတင်းများ (|Ed| &gt; 1)</td>
+                  <td class="px-3 py-2 text-center">တက် ↑</td>
+                  <td class="px-3 py-2 text-center font-bold text-rose-600">ကျ ↓</td>
+                  <td class="px-3 py-2 text-slate-600" rowspan="2">ပြောင်းပြန်</td>
+                </tr>
+                <tr class="bg-white">
+                  <td class="px-3 py-2 text-center">ကျ ↓</td>
+                  <td class="px-3 py-2 text-center font-bold text-emerald-600">တက် ↑</td>
+                </tr>
+                <tr class="bg-slate-50">
+                  <td class="px-3 py-2 font-semibold text-amber-800" rowspan="2">အလျော့အတင်းနည်း (|Ed| &lt; 1)</td>
+                  <td class="px-3 py-2 text-center">တက် ↑</td>
+                  <td class="px-3 py-2 text-center font-bold text-emerald-600">တက် ↑</td>
+                  <td class="px-3 py-2 text-slate-600" rowspan="2">တိုက်ရိုက်</td>
+                </tr>
+                <tr class="bg-slate-50">
+                  <td class="px-3 py-2 text-center">ကျ ↓</td>
+                  <td class="px-3 py-2 text-center font-bold text-rose-600">ကျ ↓</td>
+                </tr>
+                <tr class="bg-white">
+                  <td class="px-3 py-2 font-semibold text-indigo-700">ယူနစ်အလျော့အတင်း (|Ed| = 1)</td>
+                  <td class="px-3 py-2 text-center">တက် ↑ / ကျ ↓</td>
+                  <td class="px-3 py-2 text-center font-bold text-slate-700">မပြောင်းလဲ</td>
+                  <td class="px-3 py-2 text-slate-600">ပုံသေ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- TR Comparison Diagrams -->
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <div class="rounded-xl bg-amber-50/60 border border-amber-200 p-3 text-center">
+              <svg class="svg-diagram w-full h-auto" viewBox="0 0 180 125" xmlns="http://www.w3.org/2000/svg">
+                <line x1="28" y1="102" x2="165" y2="102" stroke="#475569" stroke-width="1.5"/>
+                <line x1="28" y1="14" x2="28" y2="102" stroke="#475569" stroke-width="1.5"/>
+                <rect x="28" y="34" width="82" height="28" fill="#10b981" fill-opacity="0.3"/>
+                <rect x="110" y="62" width="18" height="40" fill="#f43f5e" fill-opacity="0.3"/>
+                <line x1="92" y1="16" x2="142" y2="96" stroke="#b45309" stroke-width="2.5"/>
+                <circle cx="110" cy="34" r="3" fill="#0f172a"/>
+                <circle cx="128" cy="62" r="3" fill="#0f172a"/>
+                <text x="10" y="37" font-size="9" fill="#334155">၈၀</text>
+                <text x="10" y="65" font-size="9" fill="#334155">၅၀</text>
+                <text x="104" y="114" font-size="9" fill="#334155">၈၅</text>
+                <text x="122" y="114" font-size="9" fill="#334155">၁၀၀</text>
+                <text x="72" y="25" font-size="9" font-weight="700" fill="#065f46">TR: 5000→6800</text>
+              </svg>
+              <div class="text-[11px] font-bold text-amber-900 mt-1">ပုံ (၁.၅.က) အလျော့အတင်းနည်း</div>
+            </div>
+            <div class="rounded-xl bg-emerald-50/60 border border-emerald-200 p-3 text-center">
+              <svg class="svg-diagram w-full h-auto" viewBox="0 0 180 125" xmlns="http://www.w3.org/2000/svg">
+                <line x1="28" y1="102" x2="165" y2="102" stroke="#475569" stroke-width="1.5"/>
+                <line x1="28" y1="14" x2="28" y2="102" stroke="#475569" stroke-width="1.5"/>
+                <rect x="28" y="34" width="54" height="28" fill="#10b981" fill-opacity="0.3"/>
+                <rect x="82" y="62" width="46" height="40" fill="#f43f5e" fill-opacity="0.3"/>
+                <line x1="48" y1="18" x2="152" y2="78" stroke="#047857" stroke-width="2.5"/>
+                <circle cx="82" cy="34" r="3" fill="#0f172a"/>
+                <circle cx="128" cy="62" r="3" fill="#0f172a"/>
+                <text x="10" y="37" font-size="9" fill="#334155">၈၀</text>
+                <text x="10" y="65" font-size="9" fill="#334155">၅၀</text>
+                <text x="76" y="114" font-size="9" fill="#334155">၆၀</text>
+                <text x="122" y="114" font-size="9" fill="#334155">၁၀၀</text>
+                <text x="68" y="25" font-size="9" font-weight="700" fill="#9f1239">TR: 5000→4800</text>
+              </svg>
+              <div class="text-[11px] font-bold text-emerald-900 mt-1">ပုံ (၁.၅.ခ) အလျော့အတင်းများ</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 1.2 OTHER DEMAND ELASTICITIES ==================== -->
+    <section id="tab-other" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Cross Elasticity -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold">၁.၂.၁ • စာမျက်နှာ ၁၅–၁၇</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-2">အပြန်အလှန်အလျော့အတင်း (Cross Elasticity)</h2>
+            <p class="text-sm text-slate-700 mt-1.5 myanmar-leading">ကုန်စည် Y ၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် အခြားကုန်စည် X ၏ ဝယ်လိုအား မည်မျှပြောင်းလဲသည်ကို တိုင်းတာသည်။</p>
+          </div>
+          <div class="formula-box rounded-xl p-3.5 text-sm font-semibold">
+            Expy = ( %ΔQx ) / ( %ΔPy ) = ( ΔQx / ΔPy ) × ( Py / Qx )
+          </div>
+          <div class="rounded-xl bg-indigo-50/70 border border-indigo-200 p-4 text-xs text-slate-800 space-y-1.5 myanmar-leading">
+            <div class="font-bold text-indigo-900">စာအုပ်ပါ ဥပမာ — ကြက်သား (Y) နှင့် ငါး (X)</div>
+            <div>• ကြက်သားဈေး: ၃၀၀၀ → ၃၅၀၀ ကျပ် (<strong>+၁၆.၇%</strong>)</div>
+            <div>• ငါးဝယ်လိုအား: ၁၂ → ၁၅ ပိဿာ (<strong>+၂၅%</strong>)</div>
+            <div class="font-mono bg-white border border-indigo-200 rounded-lg p-2 text-indigo-900">Expy = 25% / 16.7% = <strong>+1.5</strong> (အစားထိုးကုန်)</div>
+          </div>
+          <div class="space-y-2 text-xs">
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+              <span class="font-bold text-emerald-900">Expy &gt; 0 (အပေါင်း +)</span>
+              <span class="text-emerald-800 text-right">အစားထိုးကုန် (ကော်ဖီ/လက်ဖက်ရည်၊ ကြက်ဥ/ဘဲဥ)</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-rose-50 border border-rose-200">
+              <span class="font-bold text-rose-900">Expy &lt; 0 (အနုတ် −)</span>
+              <span class="text-rose-800 text-right">တွဲဖက်ကုန် (ကား/ဓာတ်ဆီ၊ ထောပတ်/ပေါင်မုန့်)</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-slate-100 border border-slate-200">
+              <span class="font-bold text-slate-800">Expy = 0 (သုည)</span>
+              <span class="text-slate-700 text-right">မသက်ဆိုင်သောကုန် (သကြား/မော်တော်ကား)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Income Elasticity -->
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold">၁.၂.၂ • စာမျက်နှာ ၁၇–၁၉</span>
+            <h2 class="text-xl font-bold text-slate-900 mt-2">ဝင်ငွေအလျော့အတင်း (Income Elasticity)</h2>
+            <p class="text-sm text-slate-700 mt-1.5 myanmar-leading">စားသုံးသူ၏ ဝင်ငွေ (Y) ပြောင်းလဲမှုအပေါ် ကုန်စည်ဝယ်လိုအား (Q) မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို တိုင်းတာသည်။</p>
+          </div>
+          <div class="formula-box rounded-xl p-3.5 text-sm font-semibold">
+            Ey = ( %ΔQ ) / ( %ΔY ) = ( ΔQ / ΔY ) × ( Y / Q )
+          </div>
+          <div class="rounded-xl bg-indigo-50/70 border border-indigo-200 p-4 text-xs text-slate-800 space-y-1.5 myanmar-leading">
+            <div class="font-bold text-indigo-900">စာအုပ်ပါ ဥပမာ — ဝင်ငွေ (Y) နှင့် ငါး (Q)</div>
+            <div>• လစဉ်ဝင်ငွေ: ၁၀၀၀၀ → ၁၂၀၀၀ ကျပ် (<strong>+၂၀%</strong>)</div>
+            <div>• ငါးဝယ်လိုအား: ၁၂ → ၁၅ ပိဿာ (<strong>+၂၅%</strong>)</div>
+            <div class="font-mono bg-white border border-indigo-200 rounded-lg p-2 text-indigo-900">Ey = 25% / 20% = <strong>+1.25</strong> (သာမန်ကုန်)</div>
+          </div>
+          <div class="space-y-2 text-xs">
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
+              <span class="font-bold text-emerald-900">Ey &gt; 0 (အပေါင်း +)</span>
+              <span class="text-emerald-800 text-right">သာမန်ကုန်စည် (Normal Goods)</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-rose-50 border border-rose-200">
+              <span class="font-bold text-rose-900">Ey &lt; 0 (အနုတ် −)</span>
+              <span class="text-rose-800 text-right">ကုန်ညံ့ (Inferior Goods — ပုံစံအားဖြင့် ငပိ/ဆန်ကြမ်း)</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-slate-100 border border-slate-200">
+              <span class="font-bold text-slate-800">Ey = 0 (သုည)</span>
+              <span class="text-slate-700 text-right">အခြေခံမရှိမဖြစ်ကုန် (ဥပမာ — ဆား)</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 1.3 SUPPLY ELASTICITY ==================== -->
+    <section id="tab-supply" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-sm">
+        <img src="assets/supply-warehouse.jpg" alt="ထုတ်လုပ်မှုလုပ်ငန်းနှင့် လက်ကျန်ကုန်စည် သရုပ်ဖော်ပုံ" class="w-full h-44 sm:h-60 object-cover">
+        <div class="px-5 py-2.5 bg-amber-50 border-t border-amber-100 text-xs font-medium text-amber-900">သရုပ်ဖော်ပုံ: ကုန်ထုတ်လုပ်မှုစွမ်းရည်နှင့် လက်ကျန်ကုန်စည် (Supply Elasticity &amp; Inventory)</div>
+      </div>
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">၁.၃.၁ • စာမျက်နှာ ၁၉–၂၂ (PDF ၂၇–၃၀)</span>
+          <h2 class="text-xl font-bold text-slate-900 mt-2">ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း (Price Elasticity of Supply)</h2>
+          <p class="text-sm text-slate-700 mt-1.5 myanmar-leading">ရောင်းလိုအားဥပဒေအရ ဈေးနှုန်းနှင့် ရောင်းချမည့်အရေအတွက်သည် တိုက်ရိုက်ဆက်စပ်နေသဖြင့် <strong>Es တန်ဖိုးသည် အမြဲအပေါင်းကိန်း</strong> ဖြစ်သည်။</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
+          <div class="formula-box rounded-xl p-5 flex flex-col justify-center gap-2">
+            <div class="text-base font-semibold">Es = ( %ΔQ ) / ( %ΔP ) = ( ΔQ / ΔP ) × ( P / Q )</div>
+            <div class="text-xs text-emerald-200/80">အမြဲတမ်း အပေါင်းလက္ခဏာ (+) ရရှိသည်</div>
+          </div>
+          <div class="rounded-xl bg-amber-50/70 border border-amber-200 p-4 text-xs text-slate-800 space-y-1.5 myanmar-leading">
+            <div class="font-bold text-amber-950">စာအုပ်ပါ ဥပမာ — ချည်ထည် (စာမျက်နှာ ၂၀–၂၂)</div>
+            <div>• ဈေးနှုန်း: ၁၂၀၀ → ၁၃၀၀ ကျပ် (ΔP = +၁၀၀, <strong>၈.၃%</strong>)</div>
+            <div>• ရောင်းချမှု: ၂၅၀၀ → ၃၅၀၀ ကိုက် (ΔQ = +၁၀၀၀, <strong>၄၀%</strong>)</div>
+            <div class="font-mono bg-white border border-amber-200 rounded-lg p-2 text-amber-950">Es = (1000 / 100) × (1200 / 2500) = <strong>4.8</strong></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Interactive 5 Types of Supply Elasticity SVG -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+        <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">၁.၃.၂ • ပုံ (၁.၆)–(၁.၁၀)</span>
+        <h2 class="text-xl font-bold text-slate-900 mt-2 mb-3">ရောင်းလိုအားအလျော့အတင်း (၅) မျိုး Interactive Diagram</h2>
+
+        <div class="flex flex-wrap gap-2 mb-5" id="supplyTypeBtns"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+          <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 flex items-center justify-center">
+            <svg id="supplyTypeSvg" class="svg-diagram w-full max-w-[360px] h-auto" viewBox="0 0 340 240" xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+          <div id="supplyTypeInfo" class="space-y-3"></div>
+        </div>
+      </article>
+
+      <!-- Determinants + Intercept Rule -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+          <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="ruler" class="w-4 h-4 text-amber-600"></i>
+            အရေးကြီး စည်းမျဉ်း — ဝင်ရိုးဖြတ်အမှတ် (Intercept Rule)
+          </h3>
+          <p class="text-sm text-slate-700 myanmar-leading">ရောင်းလိုအားမျဉ်းသည် မျဉ်းဖြောင့်ဖြစ်ပါက လျှောစောက်မကြည့်ဘဲ <strong>မူရင်းအမှတ် (O)</strong> သို့ ဆက်ဆွဲသည့်နေရာကို ကြည့်၍ ဆုံးဖြတ်ရသည် —</p>
+          <ul class="space-y-2 text-sm text-slate-700">
+            <li class="p-2.5 rounded-xl bg-amber-50 border border-amber-200"><strong>အရေအတွက်ဝင်ရိုး (X-axis)</strong> ကိုဖြတ်လျှင် → <strong>Es &lt; 1</strong> (အလျော့အတင်းနည်း)</li>
+            <li class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200"><strong>ဈေးနှုန်းဝင်ရိုး (Y-axis)</strong> ကိုဖြတ်လျှင် → <strong>Es &gt; 1</strong> (အလျော့အတင်းများ)</li>
+            <li class="p-2.5 rounded-xl bg-indigo-50 border border-indigo-200"><strong>မူရင်းအမှတ် (O)</strong> ကိုဖြတ်လျှင် → <strong>Es = 1</strong> (ယူနစ်အလျော့အတင်း)</li>
+          </ul>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-3">
+          <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+            <i data-lucide="layers" class="w-4 h-4 text-amber-600"></i>
+            ၁.၃.၃ ရောင်းလိုအားအလျော့အတင်း ပြဋ္ဌာန်းသောအချက် (၃) ချက်
+          </h3>
+          <ul class="space-y-2 text-sm text-slate-700 myanmar-leading">
+            <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-100"><strong>၁။ အချိန်ကာလ (Time Period):</strong> ကာလတိုတွင် ရောင်းလိုအား ပုံသေဖြစ်ပြီး ကာလရှည်လေ Es များလေဖြစ်သည်။</li>
+            <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-100"><strong>၂။ လက်ကျန်ကုန်စည် (Inventory Hold):</strong> လက်ကျန်ကုန်စည်ရှိပါက ဝယ်လိုအားတိုးချိန်တွင် ချက်ချင်းဖြည့်ဆည်းနိုင်သဖြင့် Es များသည်။</li>
+            <li class="p-2.5 rounded-xl bg-slate-50 border border-slate-100"><strong>၃။ ကုန်ထုတ်အင်အားစုရရှိနိုင်မှု:</strong> အင်အားစုများကို အပြည့်အဝသုံးပြီးသားဖြစ်ပါက Es နည်းပြီး၊ ပိုလျှံနေပါက Es ပိုများသည်။</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: CALCULATOR & QUIZ LAB ==================== -->
+    <section id="tab-lab" class="tab-panel hidden space-y-6">
+      <!-- Live Elasticity Calculator -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+              <i data-lucide="calculator" class="w-5 h-5 text-emerald-700"></i>
+              Elasticity တွက်ချက်စက် (Live Step-by-Step Calculator)
+            </h2>
+            <p class="text-xs text-slate-500 mt-0.5">ကျောင်းသုံးစာအုပ် ပုံသေနည်း (ΔQ/ΔP) × (P/Q) အတိုင်း အဆင့်ဆင့်တွက်ပြပေးပါသည်။</p>
+          </div>
+          <select id="calcType" class="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs sm:text-sm font-semibold">
+            <option value="Ed">Ed — ဝယ်လိုအား ဈေးနှုန်းအလျော့အတင်း</option>
+            <option value="Es">Es — ရောင်းလိုအား ဈေးနှုန်းအလျော့အတင်း</option>
+            <option value="Expy">Expy — အပြန်အလှန်အလျော့အတင်း</option>
+            <option value="Ey">Ey — ဝင်ငွေအလျော့အတင်း</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <label class="block">
+            <span id="lblBase1" class="block text-xs font-semibold text-slate-600 mb-1">မူလဈေး (P)</span>
+            <input id="inP1" type="number" value="1500" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
+          </label>
+          <label class="block">
+            <span id="lblNew1" class="block text-xs font-semibold text-slate-600 mb-1">ဈေးသစ် (P′)</span>
+            <input id="inP2" type="number" value="1400" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
+          </label>
+          <label class="block">
+            <span class="block text-xs font-semibold text-slate-600 mb-1">မူလအရေအတွက် (Q)</span>
+            <input id="inQ1" type="number" value="2500" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
+          </label>
+          <label class="block">
+            <span class="block text-xs font-semibold text-slate-600 mb-1">အရေအတွက်သစ် (Q′)</span>
+            <input id="inQ2" type="number" value="3000" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/30">
+          </label>
+        </div>
+
+        <div id="calcOutput" class="rounded-xl bg-slate-900 text-slate-100 p-4 space-y-2 text-sm"></div>
+      </article>
+
+      <!-- Worked Textbook Table 5(က) -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">လေ့ကျင့်ခန်း ၅(က) • စာမျက်နှာ ၂၉ (PDF ၃၇)</span>
+          <h2 class="text-lg font-bold text-slate-900 mt-1.5">TR နှင့် Ed အပြည့်အစုံ တွက်ချက်မှုအဖြေဇယား</h2>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm border border-slate-200 rounded-xl overflow-hidden">
+            <thead class="bg-emerald-800 text-white">
+              <tr>
+                <th class="px-3 py-2 text-center">ဈေးနှုန်း (ကျပ်)</th>
+                <th class="px-3 py-2 text-center">အရေအတွက်</th>
+                <th class="px-3 py-2 text-center">TR = P × Q</th>
+                <th class="px-3 py-2 text-center">Ed</th>
+                <th class="px-3 py-2 text-left">မှတ်ချက်</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-center">
+              <tr><td class="py-2">၇၀</td><td>၂</td><td class="font-semibold">၁၄၀</td><td>—</td><td class="text-left px-3 text-slate-500">စတင်အမှတ်</td></tr>
+              <tr class="bg-slate-50"><td class="py-2">၆၀</td><td>၄</td><td class="font-semibold">၂၄၀</td><td class="font-mono font-bold text-emerald-700">−7.00</td><td class="text-left px-3">အလျော့အတင်းများ (TR ↑)</td></tr>
+              <tr><td class="py-2">၅၀</td><td>၆</td><td class="font-semibold">၃၀၀</td><td class="font-mono font-bold text-emerald-700">−3.00</td><td class="text-left px-3">အလျော့အတင်းများ (TR ↑)</td></tr>
+              <tr class="bg-slate-50"><td class="py-2">၄၀</td><td>၈</td><td class="font-semibold">၃၂၀</td><td class="font-mono font-bold text-emerald-700">−1.67</td><td class="text-left px-3">အလျော့အတင်းများ (TR ↑)</td></tr>
+              <tr><td class="py-2">၃၀</td><td>၁၀</td><td class="font-semibold">၃၀၀</td><td class="font-mono font-bold text-indigo-700">−1.00</td><td class="text-left px-3">ယူနစ်အလျော့အတင်း</td></tr>
+              <tr class="bg-slate-50"><td class="py-2">၂၀</td><td>၁၂</td><td class="font-semibold">၂၄၀</td><td class="font-mono font-bold text-amber-700">−0.60</td><td class="text-left px-3">အလျော့အတင်းနည်း (TR ↓)</td></tr>
+              <tr><td class="py-2">၁၀</td><td>၁၄</td><td class="font-semibold">၁၄၀</td><td class="font-mono font-bold text-amber-700">−0.33</td><td class="text-left px-3">အလျော့အတင်းနည်း (TR ↓)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs pt-1">
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>၅(ဂ) ကိတ်မုန့်:</strong> Ed = 1.5။ ဈေး 10% တက် → ဝယ်လိုအား <strong>15% ကျ</strong>။ ဈေး 5% ကျ → ဝယ်လိုအား <strong>7.5% တိုး</strong>။</div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>၅(ဃ) ပန်းသီး/လိမ္မော်သီး:</strong> Expy = 18.75% / 50% = <strong>+0.375</strong> (အစားထိုးကုန်)။</div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><strong>၅(င) ဝင်ငွေ/ခေါက်ဆွဲခြောက်:</strong> Ey = −50% / 10% = <strong>−5</strong> (ကုန်ညံ့)။</div>
+        </div>
+      </article>
+
+      <!-- Self-Check Quiz -->
+      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-lg font-bold text-slate-900">လေ့ကျင့်ခန်း ဉာဏ်စမ်း (Self-Check Quiz)</h2>
+          <span id="quizScore" class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">ရမှတ်: 0 / 5</span>
+        </div>
+        <div id="quizWrap" class="space-y-4"></div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <span>Grade 12 Economics — chapter1.html (အခန်း ၁)</span>
+      <span>နောက်ဆက်တွဲ: အခန်း (၂) ထုတ်လုပ်မှုသီအိုရီ (chapter2.html)</span>
+    </div>
+  </footer>
+
+  <script>
+    // ==================== TAB NAVIGATION ====================
+    function showTab(tab) {
+      ["overview", "demand", "other", "supply", "lab"].forEach(id => {
+        document.getElementById(`tab-${id}`).classList.toggle("hidden", id !== tab);
+      });
+      document.querySelectorAll(".ch-tab").forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = "ch-tab px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition " +
+          (active ? "bg-emerald-700 text-white shadow-sm" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900");
+      });
+      document.querySelectorAll(".menu-tab-btn").forEach(b => {
+        const active = b.dataset.menuTab === tab;
+        b.classList.toggle("bg-emerald-50", active);
+        b.classList.toggle("text-emerald-800", active);
+        b.classList.toggle("font-bold", active);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.querySelectorAll(".ch-tab").forEach(btn => {
+      btn.addEventListener("click", () => showTab(btn.dataset.tab));
+    });
+    document.querySelectorAll("[data-go-tab]").forEach(btn => {
+      btn.addEventListener("click", () => showTab(btn.dataset.goTab));
+    });
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add("hidden"), 2800);
+    }
+
+    // Three-dots article switcher dropdown
+    const articleMenuBtn = document.getElementById("articleMenuBtn");
+    const articleMenuDropdown = document.getElementById("articleMenuDropdown");
+    articleMenuBtn.addEventListener("click", e => {
+      e.stopPropagation();
+      const willOpen = articleMenuDropdown.classList.contains("hidden");
+      articleMenuDropdown.classList.toggle("hidden");
+      articleMenuBtn.setAttribute("aria-expanded", String(willOpen));
+    });
+    document.querySelectorAll("[data-menu-tab]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        articleMenuDropdown.classList.add("hidden");
+        articleMenuBtn.setAttribute("aria-expanded", "false");
+        showTab(btn.dataset.menuTab);
+      });
+    });
+    document.addEventListener("click", e => {
+      if (!articleMenuDropdown.contains(e.target) && !articleMenuBtn.contains(e.target)) {
+        articleMenuDropdown.classList.add("hidden");
+        articleMenuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    // ==================== DEMAND ELASTICITY 5 TYPES ====================
+    const DEMAND_TYPES = [
+      {
+        id: "inf",
+        label: "Ed = ∞",
+        title: "အလျော့အတင်း အပြည့်ရှိခြင်း (Perfectly Elastic)",
+        shape: "အရေအတွက်ဝင်ရိုး (X-axis) နှင့် အပြိုင် အလျားလိုက်မျဉ်းဖြောင့်",
+        desc: "ဈေးနှုန်းအနည်းငယ်မျှပြောင်းလဲရုံဖြင့် ဝယ်လိုအားသည် အတိုင်းအဆမရှိ တုံ့ပြန်ပြောင်းလဲခြင်း။ (ပုံ ၁.၁)",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="100" x2="290" y2="100" stroke="#059669" stroke-width="3.5"/>
+          <text x="170" y="84" text-anchor="middle" fill="#065f46" font-size="14" font-weight="700">Ed = ∞</text>
+          <text x="295" y="104" fill="#065f46" font-size="13" font-weight="700">D</text>
+          <text x="34" y="104" fill="#334155" font-size="12" font-weight="700">P̄</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "zero",
+        label: "Ed = 0",
+        title: "အလျော့အတင်း ကင်းခြင်း (Perfectly Inelastic)",
+        shape: "ဈေးနှုန်းဝင်ရိုး (Y-axis) နှင့် အပြိုင် ဒေါင်လိုက်မျဉ်းဖြောင့်",
+        desc: "ဈေးနှုန်းမည်မျှပြောင်းလဲစေကာမူ ဝယ်ယူမည့်အရေအတွက်သည် မူလအတိုင်း မပြောင်းလဲဘဲ တည်ရှိခြင်း။ (ပုံ ၁.၂)",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="165" y1="35" x2="165" y2="195" stroke="#e11d48" stroke-width="3.5"/>
+          <text x="206" y="102" fill="#be123c" font-size="14" font-weight="700">Ed = 0</text>
+          <text x="165" y="28" text-anchor="middle" fill="#be123c" font-size="13" font-weight="700">D</text>
+          <text x="165" y="214" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">Q̄₀</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "one",
+        label: "|Ed| = 1",
+        title: "ယူနစ်အလျော့အတင်း (Unit Elasticity)",
+        shape: "ထောင့်မှန်ဟိုက်ပါဘိုလာမျဉ်းကွေး (Rectangular Hyperbola)",
+        desc: "ဈေးနှုန်းပြောင်းလဲမှုရာခိုင်နှုန်းနှင့် ဝယ်လိုအားပြောင်းလဲမှုရာခိုင်နှုန်း အချိုးတူညီစွာ ပြောင်းလဲခြင်း။ (ပုံ ၁.၃)",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <path d="M90 36 Q118 140 275 162" fill="none" stroke="#4338ca" stroke-width="3.5"/>
+          <text x="180" y="95" fill="#312e81" font-size="14" font-weight="700">Ed = 1</text>
+          <text x="282" y="166" fill="#312e81" font-size="13" font-weight="700">D</text>
+          <circle cx="115" cy="90" r="4" fill="#4338ca"/>
+          <circle cx="195" cy="144" r="4" fill="#4338ca"/>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "gt1",
+        label: "|Ed| > 1",
+        title: "အလျော့အတင်းများခြင်း (Elastic Demand)",
+        shape: "ယေဘုယျအားဖြင့် ပြေလျော့သော မျဉ်းဖြောင့် (D₁D₁)",
+        desc: "ဈေးနှုန်းပြောင်းလဲမှုအချိုးထက် ဝယ်လိုအားတုံ့ပြန်ပြောင်းလဲမှုအချိုး ပိုမိုကြီးမားသည်။ (ပုံ ၁.၄)",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="70" y1="70" x2="290" y2="165" stroke="#059669" stroke-width="3.5"/>
+          <line x1="120" y1="35" x2="215" y2="188" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 4"/>
+          <text x="255" y="138" fill="#065f46" font-size="13" font-weight="700">D₁ (ပြေလျော့)</text>
+          <text x="155" y="75" fill="#065f46" font-size="12" font-weight="700">|Ed| &gt; 1</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "lt1",
+        label: "|Ed| < 1",
+        title: "အလျော့အတင်းနည်းခြင်း (Inelastic Demand)",
+        shape: "ယေဘုယျအားဖြင့် မတ်စောက်သော မျဉ်းဖြောင့် (D₂D₂)",
+        desc: "ဈေးနှုန်းပြောင်းလဲမှုအချိုးထက် ဝယ်လိုအားတုံ့ပြန်ပြောင်းလဲမှုအချိုး ပိုမိုနည်းပါးသည်။ (ပုံ ၁.၄)",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="120" y1="35" x2="215" y2="188" stroke="#d97706" stroke-width="3.5"/>
+          <line x1="70" y1="70" x2="290" y2="165" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 4"/>
+          <text x="175" y="88" fill="#92400e" font-size="13" font-weight="700">D₂ (မတ်စောက်)</text>
+          <text x="175" y="108" fill="#92400e" font-size="12" font-weight="700">|Ed| &lt; 1</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      }
+    ];
+
+    let activeDemandType = "inf";
+    function renderDemandType() {
+      document.getElementById("demandTypeBtns").innerHTML = DEMAND_TYPES.map(t => `
+        <button type="button" data-dt="${t.id}" class="px-3 py-1.5 rounded-full text-xs font-bold border transition ${
+          t.id === activeDemandType ? "bg-emerald-700 text-white border-emerald-700" : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+        }">${t.label}</button>
+      `).join("");
+
+      const t = DEMAND_TYPES.find(x => x.id === activeDemandType);
+      document.getElementById("demandTypeSvg").innerHTML = t.draw();
+      document.getElementById("demandTypeInfo").innerHTML = `
+        <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-emerald-300 font-mono text-sm font-bold">${t.label}</div>
+        <h3 class="text-lg font-bold text-slate-900">${t.title}</h3>
+        <div class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2">ပုံသဏ္ဌာန်: ${t.shape}</div>
+        <p class="text-sm text-slate-700 myanmar-leading">${t.desc}</p>
+      `;
+
+      document.querySelectorAll("[data-dt]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeDemandType = btn.dataset.dt;
+          renderDemandType();
+        });
+      });
+    }
+
+    // ==================== SUPPLY ELASTICITY 5 TYPES ====================
+    const SUPPLY_TYPES = [
+      {
+        id: "zero", label: "Es = 0", title: "အလျော့အတင်းကင်းသော ရောင်းလိုအား (ပုံ ၁.၆)",
+        desc: "ဈေးနှုန်းမည်မျှပြောင်းသော်လည်း ပုံသေအရေအတွက် Q₀ ကိုသာ ရောင်းချနိုင်သည်။ ဈေးနှုန်းဝင်ရိုးနှင့် ဒေါင်လိုက်ပြိုင်နေသည်။",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="165" y1="35" x2="165" y2="195" stroke="#d97706" stroke-width="3.5"/>
+          <text x="195" y="100" fill="#92400e" font-size="14" font-weight="700">Es = 0</text>
+          <text x="165" y="214" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">Q₀</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "inf", label: "Es = ∞", title: "အလျော့အတင်းအပြည့်ရှိ ရောင်းလိုအား (ပုံ ၁.၇)",
+        desc: "လက်ရှိဈေးနှုန်း P̄ တွင် အရေအတွက် မည်မျှမဆို ထုတ်လုပ်ရောင်းချနိုင်သည်။ အလျားလိုက်မျဉ်းဖြောင့်ဖြစ်သည်။",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="100" x2="290" y2="100" stroke="#d97706" stroke-width="3.5"/>
+          <text x="170" y="84" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">Es = ∞</text>
+          <text x="34" y="104" fill="#334155" font-size="12" font-weight="700">P̄</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "one", label: "Es = 1", title: "ယူနစ်အလျော့အတင်းရှိ ရောင်းလိုအား (ပုံ ၁.၈)",
+        desc: "မျဉ်းဖြောင့်သည် မူရင်းအမှတ် (O) ကို ဖြတ်သွားသည်။ ဈေးနှုန်းနှင့် ရောင်းချမှု အချိုးတူညီစွာ ပြောင်းလဲသည်။",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="195" x2="245" y2="40" stroke="#4338ca" stroke-width="3.5"/>
+          <circle cx="50" cy="195" r="4" fill="#4338ca"/>
+          <text x="180" y="128" fill="#312e81" font-size="14" font-weight="700">Es = 1</text>
+          <text x="35" y="210" fill="#334155" font-size="11" font-weight="700">O</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "gt1", label: "Es > 1", title: "အလျော့အတင်းများသော ရောင်းလိုအား (ပုံ ၁.၉)",
+        desc: "ရောင်းလိုအားမျဉ်းဖြောင့်ကို မူရင်းဘက်ဆက်ဆွဲလျှင် ဈေးနှုန်းဝင်ရိုး (Y-axis) ကို ဖြတ်သွားသည်။",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="135" x2="255" y2="42" stroke="#059669" stroke-width="3.5"/>
+          <circle cx="50" cy="135" r="4" fill="#059669"/>
+          <text x="185" y="110" fill="#065f46" font-size="13" font-weight="700">Es &gt; 1 (Y-ဖြတ်)</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      },
+      {
+        id: "lt1", label: "Es < 1", title: "အလျော့အတင်းနည်းသော ရောင်းလိုအား (ပုံ ၁.၉)",
+        desc: "ရောင်းလိုအားမျဉ်းဖြောင့်ကို မူရင်းဘက်ဆက်ဆွဲလျှင် အရေအတွက်ဝင်ရိုး (X-axis) ကို ဖြတ်သွားသည်။",
+        draw: () => `
+          <line x1="50" y1="195" x2="310" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="50" y1="25" x2="50" y2="195" stroke="#334155" stroke-width="2"/>
+          <line x1="125" y1="195" x2="265" y2="45" stroke="#e11d48" stroke-width="3.5"/>
+          <circle cx="125" cy="195" r="4" fill="#e11d48"/>
+          <text x="175" y="150" fill="#be123c" font-size="13" font-weight="700">Es &lt; 1 (X-ဖြတ်)</text>
+          <text x="24" y="22" fill="#475569" font-size="11">ဈေးနှုန်း</text>
+          <text x="255" y="218" fill="#475569" font-size="11">အရေအတွက်</text>
+        `
+      }
+    ];
+
+    let activeSupplyType = "zero";
+    function renderSupplyType() {
+      document.getElementById("supplyTypeBtns").innerHTML = SUPPLY_TYPES.map(t => `
+        <button type="button" data-st="${t.id}" class="px-3 py-1.5 rounded-full text-xs font-bold border transition ${
+          t.id === activeSupplyType ? "bg-amber-600 text-white border-amber-600" : "bg-white text-slate-600 border-slate-200 hover:border-slate-300"
+        }">${t.label}</button>
+      `).join("");
+
+      const t = SUPPLY_TYPES.find(x => x.id === activeSupplyType);
+      document.getElementById("supplyTypeSvg").innerHTML = t.draw();
+      document.getElementById("supplyTypeInfo").innerHTML = `
+        <div class="inline-block px-3 py-1 rounded-lg bg-slate-900 text-amber-300 font-mono text-sm font-bold">${t.label}</div>
+        <h3 class="text-lg font-bold text-slate-900">${t.title}</h3>
+        <p class="text-sm text-slate-700 myanmar-leading">${t.desc}</p>
+      `;
+
+      document.querySelectorAll("[data-st]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeSupplyType = btn.dataset.st;
+          renderSupplyType();
+        });
+      });
+    }
+
+    // ==================== LIVE CALCULATOR ====================
+    function updateCalcLabels() {
+      const mode = document.getElementById("calcType").value;
+      const b1 = document.getElementById("lblBase1");
+      const n1 = document.getElementById("lblNew1");
+      if (mode === "Ey") {
+        b1.textContent = "မူလဝင်ငွေ (Y)";
+        n1.textContent = "ဝင်ငွေသစ် (Y′)";
+      } else if (mode === "Expy") {
+        b1.textContent = "ကုန်စည် Y မူလဈေး (Py)";
+        n1.textContent = "ကုန်စည် Y ဈေးသစ် (Py′)";
+      } else {
+        b1.textContent = "မူလဈေး (P)";
+        n1.textContent = "ဈေးသစ် (P′)";
+      }
+      calculateElasticity();
+    }
+
+    function calculateElasticity() {
+      const mode = document.getElementById("calcType").value;
+      const p1 = Number(document.getElementById("inP1").value);
+      const p2 = Number(document.getElementById("inP2").value);
+      const q1 = Number(document.getElementById("inQ1").value);
+      const q2 = Number(document.getElementById("inQ2").value);
+      const out = document.getElementById("calcOutput");
+
+      const dP = p2 - p1;
+      const dQ = q2 - q1;
+
+      if (!p1 || !q1 || dP === 0) {
+        out.innerHTML = `<div class="text-amber-300 text-xs">မူလတန်ဖိုးများ သုညမဖြစ်ရပါ၊ ΔP/ΔY သည် သုညမဖြစ်ရပါ (သုညဖြင့်စား၍မရပါ)။</div>`;
+        return;
+      }
+
+      const pctP = (dP / p1) * 100;
+      const pctQ = (dQ / q1) * 100;
+      const e = (dQ / dP) * (p1 / q1);
+      const absE = Math.abs(e);
+
+      let interpret = "";
+      if (mode === "Ed") {
+        if (absE > 1) interpret = "အလျော့အတင်းများသည် (Elastic: |Ed| > 1)";
+        else if (absE < 1) interpret = "အလျော့အတင်းနည်းသည် (Inelastic: |Ed| < 1)";
+        else interpret = "ယူနစ်အလျော့အတင်း (Unit Elastic: |Ed| = 1)";
+      } else if (mode === "Es") {
+        if (e > 1) interpret = "အလျော့အတင်းများသည် (Elastic Supply)";
+        else if (e < 1 && e > 0) interpret = "အလျော့အတင်းနည်းသည် (Inelastic Supply)";
+        else if (e === 1) interpret = "ယူနစ်အလျော့အတင်း (Unit Elastic Supply)";
+        else interpret = "အလျော့အတင်းကင်း/မူမမှန် (Es ≤ 0)";
+      } else if (mode === "Expy") {
+        interpret = e > 0 ? "အစားထိုးကုန်စည် (Substitute)" : e < 0 ? "တွဲဖက်ကုန်စည် (Complement)" : "မသက်ဆိုင်သောကုန်စည် (Unrelated)";
+      } else {
+        interpret = e > 0 ? "သာမန်ကုန်စည် (Normal Good)" : e < 0 ? "ကုန်ညံ့ (Inferior Good)" : "အခြေခံမရှိမဖြစ်ကုန် (Neutral)";
+      }
+
+      const trLine = (mode === "Ed")
+        ? `<div class="text-xs text-slate-300 pt-1">စုစုပေါင်းရောင်းရငွေ (TR): ${(p1 * q1).toLocaleString()} → <strong>${(p2 * q2).toLocaleString()}</strong></div>`
+        : "";
+
+      out.innerHTML = `
+        <div class="font-mono text-xs text-emerald-300">
+          ΔQ = ${dQ} (${pctQ.toFixed(2)}%) &nbsp;|&nbsp; ΔP/ΔY = ${dP} (${pctP.toFixed(2)}%)
+        </div>
+        <div class="font-mono text-base font-bold text-white">
+          ${mode} = (${dQ} / ${dP}) × (${p1} / ${q1}) = <span class="text-emerald-300">${e.toFixed(2)}</span>
+        </div>
+        <div class="text-xs text-amber-200 font-semibold">သုံးသပ်ချက်: ${interpret}</div>
+        ${trLine}
+      `;
+    }
+
+    document.getElementById("calcType").addEventListener("change", updateCalcLabels);
+    ["inP1", "inP2", "inQ1", "inQ2"].forEach(id => {
+      document.getElementById(id).addEventListener("input", calculateElasticity);
+    });
+
+    // ==================== SELF-CHECK QUIZ ====================
+    const QUIZ = [
+      { q: "ဝယ်လိုအားအလျော့အတင်း အနည်း/အများ သုံးသပ်လျှင် Ed တန်ဖိုး၏ အနုတ်လက္ခဏာကို လျစ်လျူရှု၍ ပကတိတန်ဖိုးဖြင့် သုံးသပ်ရမည်။", opts: ["မှန်", "မှား"], ans: 0 },
+      { q: "အလျော့အတင်းနည်းသော ကုန်စည်တွင် ဈေးနှုန်းမြှင့်တင်ခြင်းသည် စုစုပေါင်းရောင်းရငွေ (TR) ကို မည်သို့ပြောင်းလဲစေသနည်း။", opts: ["တိုးလာစေသည်", "ကျဆင်းစေသည်", "မပြောင်းလဲပါ"], ans: 0 },
+      { q: "တွဲဖက်ကုန်စည်များ (ဥပမာ-ကားနှင့်ဓာတ်ဆီ) အတွက် အပြန်အလှန်အလျော့အတင်း (Expy) သည် —", opts: ["အပေါင်းလက္ခဏာ", "အနုတ်လက္ခဏာ", "သုည"], ans: 1 },
+      { q: "စားသုံးသူများ ဝင်ငွေတိုးလာသောအခါ ဝယ်လိုအားကျဆင်းသွားသော ကုန်စည်ကို မည်သို့ခေါ်သနည်း။", opts: ["သာမန်ကုန်", "ကုန်ညံ့ (Inferior)", "အစားထိုးကုန်"], ans: 1 },
+      { q: "ရောင်းလိုအားမျဉ်းဖြောင့်သည် မူရင်းအမှတ် (O) ကို ဖြတ်သွားပါက Es တန်ဖိုးမှာ —", opts: ["Es = 0", "Es = 1", "Es = ∞"], ans: 1 }
+    ];
+
+    const quizAnswers = {};
+    function renderQuiz() {
+      const score = QUIZ.reduce((s, item, i) => s + (quizAnswers[i] === item.ans ? 1 : 0), 0);
+      document.getElementById("quizScore").textContent = `ရမှတ်: ${score} / ${QUIZ.length}`;
+      document.getElementById("quizWrap").innerHTML = QUIZ.map((item, i) => `
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+          <div class="text-sm font-semibold text-slate-900 myanmar-leading">${i + 1}။ ${item.q}</div>
+          <div class="flex flex-wrap gap-2">
+            ${item.opts.map((opt, oi) => {
+              const picked = quizAnswers[i] === oi;
+              const correct = oi === item.ans;
+              let cls = "bg-white border-slate-300 text-slate-700 hover:border-slate-400";
+              if (quizAnswers[i] !== undefined) {
+                if (picked && correct) cls = "bg-emerald-600 border-emerald-600 text-white";
+                else if (picked && !correct) cls = "bg-rose-600 border-rose-600 text-white";
+                else if (correct) cls = "bg-emerald-50 border-emerald-500 text-emerald-800";
+              }
+              return `<button type="button" data-q="${i}" data-o="${oi}" class="px-3 py-1.5 rounded-lg border text-xs font-semibold transition ${cls}">${opt}</button>`;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll("[data-q]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          quizAnswers[Number(btn.dataset.q)] = Number(btn.dataset.o);
+          renderQuiz();
+        });
+      });
+    }
+
+    // ==================== INIT ====================
+    renderDemandType();
+    renderSupplyType();
+    updateCalcLabels();
+    renderQuiz();
+    showTab("overview");
+  </script>
+</body>
+</html>
