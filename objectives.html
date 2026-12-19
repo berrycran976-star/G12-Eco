@@ -24,33 +24,41 @@
       -webkit-font-smoothing: antialiased;
     }
     .myanmar-leading { line-height: 1.9; }
-    .hero-pattern {
-      background-color: #064e3b;
-      background-image:
-        radial-gradient(at 15% 20%, rgba(16, 185, 129, 0.30) 0px, transparent 50%),
-        radial-gradient(at 85% 15%, rgba(99, 102, 241, 0.24) 0px, transparent 45%);
+    .ch-pill {
+      background: #ffffff;
+      border-color: #e2e8f0;
+      color: #334155;
     }
-    .menu-card {
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    .ch-pill:hover {
+      border-color: #047857;
+      color: #047857;
     }
-    .menu-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 28px -8px rgba(15, 23, 42, 0.12);
+    .ch-pill.active {
+      background: #047857;
+      border-color: #047857;
+      color: #ffffff;
+      box-shadow: 0 4px 12px -4px rgba(4, 120, 87, 0.45);
+    }
+    .obj-section.is-done {
+      border-color: #a7f3d0;
+      background: #f0fdf4;
+    }
+    .obj-section.is-done h3 {
+      color: #065f46;
     }
   </style>
-  <title>ရည်ရွယ်ချက်များ &amp; 5Cs — Grade 12 Economics</title>
+  <title>Objectives မှတ်စုများ (အခန်း ၁–၈) — Grade 12 Economics</title>
 </head>
 <body class="min-h-screen flex flex-col">
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
       <div class="flex items-center gap-2.5 min-w-0">
-        <a href="index.html" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700 flex items-center gap-1.5 shrink-0 transition">
-          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
-          <span>ပင်မ</span>
+        <a href="index.html" class="px-3 py-1.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-xs sm:text-sm font-bold text-slate-700 inline-flex items-center gap-1.5 shrink-0 transition">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> ပင်မ
         </a>
         <div class="min-w-0">
-          <div class="text-xs sm:text-sm font-bold text-slate-900 truncate">ရည်ရွယ်ချက်များ &amp; 5Cs</div>
-          <div class="text-[11px] text-slate-500 truncate">Learning Objectives Tracker</div>
+          <div class="text-xs sm:text-sm font-bold text-slate-900 truncate">Objectives မှတ်စုများ</div>
+          <div class="text-[11px] text-slate-500 truncate">အခန်း (၁–၈) • ဆရာသက်မျိုးထက် (ဘောဂဗေဒ)</div>
         </div>
       </div>
 
@@ -58,63 +66,1024 @@
         <button type="button" id="topMenuBtn" class="w-9 h-9 rounded-xl border border-slate-200 hover:bg-slate-100 flex items-center justify-center text-slate-700 transition" aria-label="Menu" aria-expanded="false" aria-haspopup="menu">
           <i data-lucide="more-vertical" class="w-5 h-5"></i>
         </button>
-        <div id="topMenuDrop" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-slate-200 shadow-xl py-2 z-50" role="menu">
+        <div id="topMenuDrop" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-slate-200 shadow-xl py-2 z-50 max-h-[80vh] overflow-y-auto" role="menu">
           <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">ပင်မ Menu</div>
           <a href="index.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="home" class="w-4 h-4"></i> ပင်မစာမျက်နှာ</a>
           <a href="lesson.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="layers" class="w-4 h-4"></i> သင်ခန်းစာများ (အခန်း ၁–၈)</a>
-          <a href="definitions.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="book-marked" class="w-4 h-4"></i> အဓိပ္ပာယ်ဖွင့်ဆိုချက်</a>
-          <a href="objectives.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 bg-emerald-50 text-emerald-800 font-semibold"><i data-lucide="target" class="w-4 h-4"></i> ရည်ရွယ်ချက်များ &amp; 5Cs</a>
+          <a href="study-notes.html" class="px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="clipboard-list" class="w-4 h-4"></i> ကျက်စာများ (10/20 marks)</a>
+          <a href="definitions.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 text-slate-700 hover:bg-slate-100"><i data-lucide="book-marked" class="w-4 h-4"></i> Definition</a>
+          <a href="objectives.html" class="px-3.5 py-2 text-sm flex items-center gap-2.5 bg-amber-50 text-amber-800 font-semibold"><i data-lucide="target" class="w-4 h-4"></i> Objectives (အခန်း ၁–၈)</a>
           <div class="my-1.5 border-t border-slate-100"></div>
-          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">အသင့်ရှိ အခန်းများ</div>
-          <a href="chapter1.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="file-text" class="w-4 h-4"></i> အခန်း (၁) Elasticity</a>
-          <a href="chapter2.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="factory" class="w-4 h-4"></i> အခန်း (၂) Production</a>
-          <a href="chapter3.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="coins" class="w-4 h-4"></i> အခန်း (၃) Theory of Cost</a>
+          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">အခန်းအလိုက် ခုန်ကြည့်ရန်</div>
+          <button type="button" data-jump-ch="1" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၁) မှတ်စု</button><button type="button" data-jump-ch="2" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၂) မှတ်စု</button><button type="button" data-jump-ch="3" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၃) မှတ်စု</button><button type="button" data-jump-ch="4" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၄) မှတ်စု</button><button type="button" data-jump-ch="5" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၅) မှတ်စု</button><button type="button" data-jump-ch="6" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၆) မှတ်စု</button><button type="button" data-jump-ch="7" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၇) မှတ်စု</button><button type="button" data-jump-ch="8" class="jump-ch-btn w-full text-left px-3.5 py-2 text-sm text-slate-700 hover:bg-emerald-50 hover:text-emerald-800 flex items-center gap-2.5"><i data-lucide="bookmark" class="w-4 h-4"></i> အခန်း (၈) မှတ်စု</button>
         </div>
       </div>
     </div>
   </header>
 
-  <section class="hero-pattern text-white">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7">
-      <h1 class="text-2xl sm:text-3xl font-bold myanmar-leading">Objectives &amp; 5Cs</h1>
-      <p class="text-xs sm:text-sm text-emerald-100 mt-1">သင်ယူမှုရည်ရွယ်ချက်များကို အမှတ်ခြစ်ပြီး မိမိ၏ လေ့လာမှုတိုးတက်မှုကို မှတ်သားထားနိုင်ပါသည်</p>
-    </div>
-  </section>
-
-  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-7 space-y-6">
-    <!-- Progress Bar -->
-    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5">
-      <div class="flex items-center justify-between text-xs sm:text-sm">
-        <span class="font-bold text-slate-900">လေ့လာပြီးစီးမှု တိုးတက်နှုန်း</span>
-        <span id="objProgressText" class="font-bold text-emerald-700">0 / 0 (0%)</span>
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Hero Summary & Progress -->
+    <section class="rounded-3xl bg-gradient-to-br from-amber-700 via-amber-800 to-slate-900 text-white p-6 sm:p-8 shadow-md">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="px-2.5 py-0.5 rounded-full bg-white/15 border border-white/25 text-[11px] font-semibold">အခန်း ၁–၈ အပြည့်အစုံ</span>
+        <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/30 border border-emerald-300/40 text-emerald-100 text-[11px] font-semibold">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
       </div>
-      <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
-        <div id="objProgressBar" class="h-full bg-emerald-600 transition-all duration-300" style="width: 0%"></div>
-      </div>
-    </div>
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight myanmar-leading">Grade 12 ဘောဂဗေဒ Objectives မှတ်စုများ</h1>
+      <p class="text-xs sm:text-sm text-amber-100/95 mt-1.5 myanmar-leading">ခေါင်းစဉ် ၄၂ ခု၊ အဓိကမှတ်စု ၁၆၅ ချက်ပါဝင်ပါသည်။ ဖတ်ပြီးသောအပိုင်းများကို အမှတ်ခြစ်၍ လေ့လာမှုတိုးတက်မှုကို သိမ်းဆည်းနိုင်ပါသည်။</p>
 
-    <!-- 5Cs -->
-    <section class="space-y-3">
-      <h2 class="text-base font-bold text-slate-900">၂၁ ရာစု အရည်အချင်း ၅ ရပ် (5Cs)</h2>
-      <div id="fiveCsGrid" class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3"></div>
+      <div class="mt-5 bg-white/10 border border-white/20 rounded-2xl p-4">
+        <div class="flex items-center justify-between text-xs font-semibold mb-2">
+          <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-300"></i> လေ့လာမှုတိုးတက်မှု</span>
+          <span id="overallProgressText">0 / 42 (0%)</span>
+        </div>
+        <div class="w-full h-2.5 rounded-full bg-black/25 overflow-hidden">
+          <div id="overallProgressBar" class="h-full rounded-full bg-emerald-400 transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <div class="mt-2.5 flex justify-end">
+          <button type="button" id="resetProgressBtn" class="text-[11px] text-amber-100 hover:text-white underline underline-offset-2 transition">အမှတ်ခြစ်အားလုံး ပြန်ဖျက်ရန်</button>
+        </div>
+      </div>
     </section>
 
-    <!-- Chapter Objectives -->
-    <section class="space-y-4">
-      <h2 class="text-base font-bold text-slate-900">အခန်းအလိုက် သင်ယူမှုရည်ရွယ်ချက်များ</h2>
-      <div id="objectivesWrap" class="space-y-4"></div>
+    <!-- Search & Chapter Pills -->
+    <section class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3.5 sticky top-[68px] z-30">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input type="search" id="searchInput" placeholder="ခေါင်းစဉ် သို့မဟုတ် မှတ်စုစကားလုံးဖြင့် ရှာရန် (ဥပမာ- GDP, ASEAN, 4Ps, Elasticity)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100 text-sm">
+        </div>
+        <div class="text-xs font-semibold text-slate-500 shrink-0 px-1" id="matchCount">ခေါင်းစဉ် 42 ခု ပြသနေပါသည်</div>
+      </div>
+      <div class="flex items-center gap-2 overflow-x-auto pb-1" id="chapterPills">
+        <button type="button" data-ch="all" class="ch-pill active px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အားလုံး (၈ ခန်း)</button><button type="button" data-ch="1" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၁)</button><button type="button" data-ch="2" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၂)</button><button type="button" data-ch="3" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၃)</button><button type="button" data-ch="4" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၄)</button><button type="button" data-ch="5" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၅)</button><button type="button" data-ch="6" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၆)</button><button type="button" data-ch="7" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၇)</button><button type="button" data-ch="8" class="ch-pill px-3.5 py-1.5 rounded-full text-xs font-bold border transition whitespace-nowrap">အခန်း (၈)</button>
+      </div>
     </section>
+
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-2">
+      <i data-lucide="search-x" class="w-8 h-8 text-slate-300 mx-auto"></i>
+      <div class="text-sm font-bold text-slate-700">ရှာဖွေမှုနှင့် ကိုက်ညီသော မှတ်စုမတွေ့ပါ</div>
+      <div class="text-xs text-slate-500">အခြားစကားလုံးဖြင့် ပြန်လည်ရှာဖွေကြည့်ပါ သို့မဟုတ် အခန်းအားလုံးကို ပြန်ရွေးပါ။</div>
+    </div>
+
+    <!-- Chapters Content -->
+    <div id="chaptersContainer" class="space-y-8">
+      
+        <section class="chapter-group space-y-4" id="chapter-1" data-ch="1">
+          <div class="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-700 text-white text-[11px] font-bold">အခန်း (၁)</span>
+                <span class="text-[11px] font-semibold text-emerald-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၁) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="1">0 / 10 ပြီး</span>
+              <a href="chapter1.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-emerald-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s1" data-search="ဝယ်လိုအားအလျော့အတင်း ၁။ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအားအလျော့အတင်းဆိုသည်မှာ ထိုကုန်စည်အတွက် ဝယ်လိုအားကို ပြဋ္ဌာန်းသော အချက်တစ်ခုခု ပြောင်းလဲခြင်းကြောင့် ယင်းကုန်စည်၏ ဝယ်လိုအား မည်မျှတုံ့ပြန်ပြောင်းလဲကြောင်းကို ဖော်ပြသည့် အတိုင်းအတာဖြစ်သည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအားအလျော့အတင်း</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအားအလျော့အတင်းဆိုသည်မှာ ထိုကုန်စည်အတွက် ဝယ်လိုအားကို ပြဋ္ဌာန်းသော အချက်တစ်ခုခု ပြောင်းလဲခြင်းကြောင့် ယင်းကုန်စည်၏ ဝယ်လိုအား မည်မျှတုံ့ပြန်ပြောင်းလဲကြောင်းကို ဖော်ပြသည့် အတိုင်းအတာဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s2" data-search="ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း ၁။ ဝယ်လိုအားအလျော့အတင်း အမျိုးမျိုးရှိသည့်အနက် ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းသည် ယေဘုယျအကျဆုံးဖြစ်ပြီး ၎င်းကို “ဝယ်လိုအားအလျော့အတင်း” ဟူ၍ပင် လွယ်လင့်တကူ ခေါ်ဝေါ်သုံးစွဲကြသည်။ ၂။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းဆိုသည်မှာ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအားကို ပြဋ္ဌာန်းသော အခြားအချက်များ မပြောင်းလဲသည့် အခြေအနေတွင် ထိုကုန်စည်၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်ပေါ်လာသည့် ဝယ်ယူသောအရေအတွက် ပြောင်းလဲမှုအချိုးအစား ဖြစ်သည်။ ၃။ ပထမသတိပြုရမည့်အချက်မှာ ဈေးနှုန်းနှင့် ကုန်စည်အရေအတွက်တို့၏ ပြောင်းလဲသွားသော ပကတိတန်ဖိုးများကို အသုံးမပြုဘဲ ၎င်းတို့၏ ပြောင်းလဲသွားသော အချိုးအစား (ရာခိုင်နှုန်း) များကိုသာ နှိုင်းယှဉ်ထားခြင်းဖြစ်သည်။ ၄။ ဒုတိယသတိပြုရမည့်အချက်မှာ ကုန်စည်တစ်ခုအတွက် ဈေးနှုန်းနှင့် ဝယ်ယူသောအရေအတွက်တို့သည် ပြောင်းပြန်ဆက်စပ်နေသည်ဖြစ်၍ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းတန်ဖိုးသည်လည်း အမြဲလို အနုတ်တန်ဖိုးရှိမည်။ သို့ဖြစ်၍ အလျော့အတင်းအနည်းအများကို ပြောလျှင် eᵈ တန်ဖိုး၏ အနုတ်လက္ခဏာကို လျစ်လျူရှုပြီး ပကတိတန်ဖိုးဖြင့်သာ ပြောလေ့ရှိသည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဝယ်လိုအားအလျော့အတင်း အမျိုးမျိုးရှိသည့်အနက် ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းသည် ယေဘုယျအကျဆုံးဖြစ်ပြီး ၎င်းကို “ဝယ်လိုအားအလျော့အတင်း” ဟူ၍ပင် လွယ်လင့်တကူ ခေါ်ဝေါ်သုံးစွဲကြသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းဆိုသည်မှာ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအားကို ပြဋ္ဌာန်းသော အခြားအချက်များ မပြောင်းလဲသည့် အခြေအနေတွင် ထိုကုန်စည်၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်ပေါ်လာသည့် ဝယ်ယူသောအရေအတွက် ပြောင်းလဲမှုအချိုးအစား ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ပထမသတိပြုရမည့်အချက်မှာ ဈေးနှုန်းနှင့် ကုန်စည်အရေအတွက်တို့၏ ပြောင်းလဲသွားသော ပကတိတန်ဖိုးများကို အသုံးမပြုဘဲ ၎င်းတို့၏ ပြောင်းလဲသွားသော အချိုးအစား (ရာခိုင်နှုန်း) များကိုသာ နှိုင်းယှဉ်ထားခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဒုတိယသတိပြုရမည့်အချက်မှာ ကုန်စည်တစ်ခုအတွက် ဈေးနှုန်းနှင့် ဝယ်ယူသောအရေအတွက်တို့သည် ပြောင်းပြန်ဆက်စပ်နေသည်ဖြစ်၍ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းတန်ဖိုးသည်လည်း အမြဲလို အနုတ်တန်ဖိုးရှိမည်။ သို့ဖြစ်၍ အလျော့အတင်းအနည်းအများကို ပြောလျှင် Eᵈ တန်ဖိုး၏ အနုတ်လက္ခဏာကို လျစ်လျူရှုပြီး ပကတိတန်ဖိုးဖြင့်သာ ပြောလေ့ရှိသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s3" data-search="ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းအမျိုးမျိုး ၁။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းတန်ဖိုးသည် သုညနှင့် အနန္တကိန်း (∞) ကြားတွင်ရှိမည်ဖြစ်ပြီး ၎င်းတန်ဖိုးပေါ်မူတည်၍ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းကို ၅ မျိုးခွဲခြားဖော်ပြလေ့ရှိသည်။ ၂။ ဝယ်လိုအားအလျော့အတင်းအပြည့် (eᵈ = ∞) = အလျားလိုက်မျဉ်းနှင့်အပြိုင် (အရေအတွက်ဝင်ရိုး) — ဈေးနှုန်းပြောင်းလဲမှု အနည်းငယ်ဖြစ်ပေါ်ရုံမျှဖြင့် ဝယ်ယူမည့်အရေအတွက်သည် အတောမသတ် ကြီးမားစွာ တုံ့ပြန်ပြောင်းလဲခြင်းပင်ဖြစ်သည်။ ၃။ ဝယ်လိုအားအလျော့အတင်းကင်း (eᵈ = 0) = ဒေါင်လိုက်မျဉ်းနှင့်အပြိုင် (ဈေးနှုန်းဝင်ရိုး) — ကုန်စည်တစ်ခု၏ဈေးနှုန်း မည်မျှပင်လှုပ်ရှားပြောင်းလဲစေကာမူ ထိုကုန်စည်ကိုဝယ်ယူသည့်အရေအတွက်သည် တုံ့ပြန်ပြောင်းလဲမှုမရှိဘဲ မူလအတိုင်းတည်ရှိနေခြင်းဖြစ်သည်။ ၄။ ဝယ်လိုအားယူနစ်အလျော့အတင်း (eᵈ = 1) = ထောင့်မှန်ဟိုက်ပါဘိုလာမျဉ်းကွေး — ကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲမှုအပေါ် ထိုကုန်စည်ကိုဝယ်ယူသောအရေအတွက်သည် အချိုးတူညီစွာ တုံ့ပြန်ပြောင်းလဲခြင်းပင်ဖြစ်သည်။ ၅။ ဝယ်လိုအားအလျော့အတင်းများ (|eᵈ| &gt; 1) = ပြေလျောသောမျဉ်း — တစ်စုံတစ်ရာသော ဈေးနှုန်းပြောင်းလဲမှုသည် ၎င်းထက်ပို၍ကြီးမားသောပြောင်းလဲမှုနှုန်းဖြင့် ဝယ်ယူမည့်အရေအတွက်ကို ပြောင်းလဲစေခြင်းပင်ဖြစ်သည်။ ၆။ ဝယ်လိုအားအလျော့အတင်းနည်း (|eᵈ| &lt; 1) = မတ်စောက်သောမျဉ်း — တစ်စုံတစ်ရာသော ဈေးနှုန်းပြောင်းလဲမှုသည် ယင်းထက်ပို၍နည်းသောနှုန်းဖြင့် ဝယ်ယူမည့်အရေအတွက် တုံ့ပြန်ပြောင်းလဲခြင်းကို ဖြစ်ပေါ်စေခြင်းပင်ဖြစ်သည်။ ၇။ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်း အနည်းအများကို ၎င်းကုန်စည်အတွက် ဝယ်လိုအားမျဉ်းကွေး၏လျှောစောက်ကို ကြည့်ခြင်းအားဖြင့် (အတိအကျမဟုတ်သော်လည်း) အကြမ်းဖျင်းသိနိုင်သည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းအမျိုးမျိုး</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းတန်ဖိုးသည် သုညနှင့် အနန္တကိန်း (∞) ကြားတွင်ရှိမည်ဖြစ်ပြီး ၎င်းတန်ဖိုးပေါ်မူတည်၍ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းကို ၅ မျိုးခွဲခြားဖော်ပြလေ့ရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဝယ်လိုအားအလျော့အတင်းအပြည့် (Eᵈ = ∞) = အလျားလိုက်မျဉ်းနှင့်အပြိုင် (အရေအတွက်ဝင်ရိုး) — ဈေးနှုန်းပြောင်းလဲမှု အနည်းငယ်ဖြစ်ပေါ်ရုံမျှဖြင့် ဝယ်ယူမည့်အရေအတွက်သည် အတောမသတ် ကြီးမားစွာ တုံ့ပြန်ပြောင်းလဲခြင်းပင်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဝယ်လိုအားအလျော့အတင်းကင်း (Eᵈ = 0) = ဒေါင်လိုက်မျဉ်းနှင့်အပြိုင် (ဈေးနှုန်းဝင်ရိုး) — ကုန်စည်တစ်ခု၏ဈေးနှုန်း မည်မျှပင်လှုပ်ရှားပြောင်းလဲစေကာမူ ထိုကုန်စည်ကိုဝယ်ယူသည့်အရေအတွက်သည် တုံ့ပြန်ပြောင်းလဲမှုမရှိဘဲ မူလအတိုင်းတည်ရှိနေခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဝယ်လိုအားယူနစ်အလျော့အတင်း (Eᵈ = 1) = ထောင့်မှန်ဟိုက်ပါဘိုလာမျဉ်းကွေး — ကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲမှုအပေါ် ထိုကုန်စည်ကိုဝယ်ယူသောအရေအတွက်သည် အချိုးတူညီစွာ တုံ့ပြန်ပြောင်းလဲခြင်းပင်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ဝယ်လိုအားအလျော့အတင်းများ (|Eᵈ| &gt; 1) = ပြေလျောသောမျဉ်း — တစ်စုံတစ်ရာသော ဈေးနှုန်းပြောင်းလဲမှုသည် ၎င်းထက်ပို၍ကြီးမားသောပြောင်းလဲမှုနှုန်းဖြင့် ဝယ်ယူမည့်အရေအတွက်ကို ပြောင်းလဲစေခြင်းပင်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၆။ ဝယ်လိုအားအလျော့အတင်းနည်း (|Eᵈ| &lt; 1) = မတ်စောက်သောမျဉ်း — တစ်စုံတစ်ရာသော ဈေးနှုန်းပြောင်းလဲမှုသည် ယင်းထက်ပို၍နည်းသောနှုန်းဖြင့် ဝယ်ယူမည့်အရေအတွက် တုံ့ပြန်ပြောင်းလဲခြင်းကို ဖြစ်ပေါ်စေခြင်းပင်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၇။ ကုန်စည်တစ်ခုအတွက် ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်း အနည်းအများကို ၎င်းကုန်စည်အတွက် ဝယ်လိုအားမျဉ်းကွေး၏လျှောစောက်ကို ကြည့်ခြင်းအားဖြင့် (အတိအကျမဟုတ်သော်လည်း) အကြမ်းဖျင်းသိနိုင်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s4" data-search="ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းကို ပြဋ္ဌာန်းသောအချက်များ ၁။ (၁) အစားထိုးနိုင်မှုအတိုင်းအတာ (၂) ကုန်စည်အပေါ်ကျသည့် အသုံးစရိတ်အရွယ်အစား (၃) စားသုံးမှုအလေ့အထပြောင်းလဲရန် လိုအပ်သည့်အချိန်ကာလ တို့ဖြစ်သည်။ ၂။ အစားထိုးနိုင်မှုအတိုင်းအတာ — ကုန်စည်တစ်မျိုးကို အခြားကုန်စည်တစ်မျိုးနှင့် ပိုမိုအစားထိုးနိုင်သည့်အခြေအနေရှိလေလေ ဝယ်လိုအားအလျော့အတင်းများလေလေ ဖြစ်သည်။ ၃။ ကုန်စည်အပေါ်ကျသည့်အသုံးစရိတ်အရွယ်အစား — အသုံးပြုရသည့် အသုံးစရိတ်အစိတ်အပိုင်းမှာ ကြီးမားလေလေ ထိုကုန်စည်၏ ဝယ်လိုအားအလျော့အတင်းမှာ များလေလေ ဖြစ်မည်။ ၄။ စားသုံးမှုအလေ့အထပြောင်းလဲရန်လိုအပ်သည့်အချိန်ကာလ — စားသုံးသူများသည် အရည်အသွေး၊ ဈေးနှုန်းနှင့် အစားထိုးနိုင်မှုတို့ကို သိရှိရန် အချိန်ယူစုံစမ်းကြရပြီး ဈေးနှုန်းပြောင်းလဲမှုအလိုက် အလေ့အထပြောင်းရန် အချိန်ယူရသည်။ ၅။ ကာလတိုနှင့်နှိုင်းစာလျှင် ကာလရှည်တွင် ဆပ်ပြာအတွက် ဝယ်လိုအားအလျော့အတင်း ပိုများဖွယ်ရာအကြောင်းရှိသည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းကို ပြဋ္ဌာန်းသောအချက်များ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ (၁) အစားထိုးနိုင်မှုအတိုင်းအတာ (၂) ကုန်စည်အပေါ်ကျသည့် အသုံးစရိတ်အရွယ်အစား (၃) စားသုံးမှုအလေ့အထပြောင်းလဲရန် လိုအပ်သည့်အချိန်ကာလ တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အစားထိုးနိုင်မှုအတိုင်းအတာ — ကုန်စည်တစ်မျိုးကို အခြားကုန်စည်တစ်မျိုးနှင့် ပိုမိုအစားထိုးနိုင်သည့်အခြေအနေရှိလေလေ ဝယ်လိုအားအလျော့အတင်းများလေလေ ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ကုန်စည်အပေါ်ကျသည့်အသုံးစရိတ်အရွယ်အစား — အသုံးပြုရသည့် အသုံးစရိတ်အစိတ်အပိုင်းမှာ ကြီးမားလေလေ ထိုကုန်စည်၏ ဝယ်လိုအားအလျော့အတင်းမှာ များလေလေ ဖြစ်မည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ စားသုံးမှုအလေ့အထပြောင်းလဲရန်လိုအပ်သည့်အချိန်ကာလ — စားသုံးသူများသည် အရည်အသွေး၊ ဈေးနှုန်းနှင့် အစားထိုးနိုင်မှုတို့ကို သိရှိရန် အချိန်ယူစုံစမ်းကြရပြီး ဈေးနှုန်းပြောင်းလဲမှုအလိုက် အလေ့အထပြောင်းရန် အချိန်ယူရသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ကာလတိုနှင့်နှိုင်းစာလျှင် ကာလရှည်တွင် ဆပ်ပြာအတွက် ဝယ်လိုအားအလျော့အတင်း ပိုများဖွယ်ရာအကြောင်းရှိသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s5" data-search="ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း အသုံးဝင်ပုံ ၁။ စုစုပေါင်းရောင်းရငွေဆိုသည်မှာ ဈေးနှုန်းနှင့် ဝယ်ယူသည့်အရေအတွက်တို့၏ မြှောက်လဒ်ဖြစ်သည်။ ၂။ ဝယ်လိုအားအလျော့အတင်းများလျှင် ဈေးနှုန်းတက်ခြင်းကြောင့် ရောင်းရငွေလျော့သွားမည်။ အပြန်အလှန်အားဖြင့် ဈေးနှုန်းကျလျှင် ရောင်းရငွေတိုးလာမည်။ ၃။ ဝယ်လိုအားအလျော့အတင်းနည်းလျှင် ဈေးနှုန်းတက်ခြင်းကြောင့် စုစုပေါင်းရောင်းရငွေတိုးလာမည်။ အပြန်အလှန်အားဖြင့် ဈေးနှုန်းကျလျှင် ရောင်းရငွေလျော့သွားမည်။ ၄။ ဝယ်လိုအားအလျော့အတင်းများလျှင် ဈေးနှုန်းနှင့်ရောင်းရငွေတို့ ပြောင်းပြန်ဆက်စပ်ပြောင်းလဲပြီး အလျော့အတင်းနည်းလျှင် တိုက်ရိုက်ဆက်စပ်ပြောင်းလဲသည်။ ၅။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းနည်းသောကြောင့် ဈေးနှုန်းမြှင့်တင်ခြင်းဖြင့် ရောင်းရငွေတိုးလာခြင်းဖြစ်သည်။ ၆။ အလားတူပင် ဝယ်လိုအားအလျော့အတင်းများသော လုပ်ငန်းများအနေဖြင့် ဈေးနှုန်းလျှော့ချပေးခြင်းဖြင့် ရောင်းရငွေတိုးအောင် ဆောင်ရွက်နိုင်သည်။ ၇။ လုပ်ငန်းများအနေနှင့် ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်းကို တွက်ချက်ခန့်မှန်းပြီး ရောင်းရငွေတိုးစေမည့် ဈေးနှုန်းမူဝါဒများ ချမှတ်ဆောင်ရွက်နိုင်သည်။ ၈။ အစိုးရအနေဖြင့် အခွန်မူဝါဒများချမှတ်ရာတွင် အခွန်စည်းကြပ်သောကုန်စည်အတွက် ဝယ်လိုအားအလျော့အတင်းနည်းလေလေ အခွန်မှရငွေပိုများလေလေဖြစ်ပြီး ဝယ်လိုအားအပေါ် အခွန်၏အကျိုးသက်ရောက်မှု နည်းလေလေဖြစ်မည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s5">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း အသုံးဝင်ပုံ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၅</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စုစုပေါင်းရောင်းရငွေဆိုသည်မှာ ဈေးနှုန်းနှင့် ဝယ်ယူသည့်အရေအတွက်တို့၏ မြှောက်လဒ်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဝယ်လိုအားအလျော့အတင်းများလျှင် ဈေးနှုန်းတက်ခြင်းကြောင့် ရောင်းရငွေလျော့သွားမည်။ အပြန်အလှန်အားဖြင့် ဈေးနှုန်းကျလျှင် ရောင်းရငွေတိုးလာမည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဝယ်လိုအားအလျော့အတင်းနည်းလျှင် ဈေးနှုန်းတက်ခြင်းကြောင့် စုစုပေါင်းရောင်းရငွေတိုးလာမည်။ အပြန်အလှန်အားဖြင့် ဈေးနှုန်းကျလျှင် ရောင်းရငွေလျော့သွားမည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဝယ်လိုအားအလျော့အတင်းများလျှင် ဈေးနှုန်းနှင့်ရောင်းရငွေတို့ ပြောင်းပြန်ဆက်စပ်ပြောင်းလဲပြီး အလျော့အတင်းနည်းလျှင် တိုက်ရိုက်ဆက်စပ်ပြောင်းလဲသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်းနည်းသောကြောင့် ဈေးနှုန်းမြှင့်တင်ခြင်းဖြင့် ရောင်းရငွေတိုးလာခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၆။ အလားတူပင် ဝယ်လိုအားအလျော့အတင်းများသော လုပ်ငန်းများအနေဖြင့် ဈေးနှုန်းလျှော့ချပေးခြင်းဖြင့် ရောင်းရငွေတိုးအောင် ဆောင်ရွက်နိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၇။ လုပ်ငန်းများအနေနှင့် ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်းကို တွက်ချက်ခန့်မှန်းပြီး ရောင်းရငွေတိုးစေမည့် ဈေးနှုန်းမူဝါဒများ ချမှတ်ဆောင်ရွက်နိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၈။ အစိုးရအနေဖြင့် အခွန်မူဝါဒများချမှတ်ရာတွင် အခွန်စည်းကြပ်သောကုန်စည်အတွက် ဝယ်လိုအားအလျော့အတင်းနည်းလေလေ အခွန်မှရငွေပိုများလေလေဖြစ်ပြီး ဝယ်လိုအားအပေါ် အခွန်၏အကျိုးသက်ရောက်မှု နည်းလေလေဖြစ်မည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s6" data-search="စုစုပေါင်းရောင်းရငွေနှင့် ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း ၁။ စုစုပေါင်းရောင်းရငွေ (total revenue) ဆိုသည်မှာ ဈေးနှုန်း (price) နှင့် ဝယ်ယူသည့်အရေအတွက် (quantity) တို့၏ မြှောက်လဒ်ဖြစ်သည်။ ဝယ်သူမှပေးရသောငွေပမာဏ သို့မဟုတ် ရောင်းသူမှရရှိသောငွေပမာဏဖြစ်သည်။ ၂။ ယေဘုယျအားဖြင့် စုစုပေါင်းရောင်းရငွေသည် ဝယ်လိုအားမျဉ်းကွေးတစ်လျှောက် ပြောင်းလဲမှုရှိပြီး ၎င်းပြောင်းလဲမှုမှာ ဝယ်လိုအားအလျော့အတင်းပေါ် မူတည်နေသည်။ ၃။ ဝယ်လိုအားဈေးနှုန်းအလျော့အတင်းနည်းသော ကုန်စည်အတွက် ဈေးနှုန်းတိုးမြှင့်ခြင်းသည် စုစုပေါင်းရောင်းရငွေကို တိုးစေသည်။ ၄။ ဝယ်လိုအားဈေးနှုန်းအလျော့အတင်းများသော ကုန်စည်အတွက် ဈေးနှုန်းတိုးမြှင့်ခြင်းသည် စုစုပေါင်းရောင်းရငွေကို ကျဆင်းစေသည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s6">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စုစုပေါင်းရောင်းရငွေနှင့် ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၆</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စုစုပေါင်းရောင်းရငွေ (Total Revenue) ဆိုသည်မှာ ဈေးနှုန်း (Price) နှင့် ဝယ်ယူသည့်အရေအတွက် (Quantity) တို့၏ မြှောက်လဒ်ဖြစ်သည်။ ဝယ်သူမှပေးရသောငွေပမာဏ သို့မဟုတ် ရောင်းသူမှရရှိသောငွေပမာဏဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ယေဘုယျအားဖြင့် စုစုပေါင်းရောင်းရငွေသည် ဝယ်လိုအားမျဉ်းကွေးတစ်လျှောက် ပြောင်းလဲမှုရှိပြီး ၎င်းပြောင်းလဲမှုမှာ ဝယ်လိုအားအလျော့အတင်းပေါ် မူတည်နေသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဝယ်လိုအားဈေးနှုန်းအလျော့အတင်းနည်းသော ကုန်စည်အတွက် ဈေးနှုန်းတိုးမြှင့်ခြင်းသည် စုစုပေါင်းရောင်းရငွေကို တိုးစေသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဝယ်လိုအားဈေးနှုန်းအလျော့အတင်းများသော ကုန်စည်အတွက် ဈေးနှုန်းတိုးမြှင့်ခြင်းသည် စုစုပေါင်းရောင်းရငွေကို ကျဆင်းစေသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s7" data-search="ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း (cross elasticity) ၁။ အခြားကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲခြင်းကြောင့် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက် မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို တိုင်းတာဖော်ပြသည်။ ၂။ ၃ မျိုးရှိသည် — (၁) အပေါင်းလက္ခဏာဆောင်သော (၂) အနုတ်လက္ခဏာဆောင်သော (၃) သုညတန်ဖိုးရှိသော ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း။ ၃။ အစားထိုးကုန်စည်များတွင် ကုန်စည်တစ်ခု၏ဈေးနှုန်းမြင့်တက်မှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက်ကို တိုးတက်စေသဖြင့် အပေါင်းလက္ခဏာဆောင်သည်။ ၄။ တွဲဖက်ကုန်စည်များတွင် ကုန်စည်တစ်ခု၏ဈေးနှုန်းမြင့်တက်မှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက်ကို လျော့နည်းကျဆင်းစေသဖြင့် အနုတ်လက္ခဏာဆောင်သည်။ ၅။ ကုန်စည်တစ်ခု၏ဈေးနှုန်းပြောင်းလဲမှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်လိုအားအပေါ် အကျိုးသက်ရောက်မှုမရှိပါက သုညတန်ဖိုးရှိသော အလျော့အတင်းကို ဖြစ်ပေါ်စေသည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s7">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း (Cross Elasticity)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၇</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ အခြားကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲခြင်းကြောင့် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက် မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို တိုင်းတာဖော်ပြသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ၃ မျိုးရှိသည် — (၁) အပေါင်းလက္ခဏာဆောင်သော (၂) အနုတ်လက္ခဏာဆောင်သော (၃) သုညတန်ဖိုးရှိသော ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အစားထိုးကုန်စည်များတွင် ကုန်စည်တစ်ခု၏ဈေးနှုန်းမြင့်တက်မှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက်ကို တိုးတက်စေသဖြင့် အပေါင်းလက္ခဏာဆောင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ တွဲဖက်ကုန်စည်များတွင် ကုန်စည်တစ်ခု၏ဈေးနှုန်းမြင့်တက်မှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်ယူသည့်အရေအတွက်ကို လျော့နည်းကျဆင်းစေသဖြင့် အနုတ်လက္ခဏာဆောင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ကုန်စည်တစ်ခု၏ဈေးနှုန်းပြောင်းလဲမှုသည် လေ့လာနေသောကုန်စည်၏ ဝယ်လိုအားအပေါ် အကျိုးသက်ရောက်မှုမရှိပါက သုညတန်ဖိုးရှိသော အလျော့အတင်းကို ဖြစ်ပေါ်စေသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s8" data-search="ဝယ်လိုအား၏ ဝင်ငွေအလျော့အတင်း (income elasticity) ၁။ စားသုံးသူတို့၏ ဝင်ငွေပြောင်းလဲမှုအပေါ် ကုန်စည်၏ဝယ်လိုအား မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို တိုင်းတာသည်။ ၂။ ၃ မျိုးရှိသည် — (၁) အပေါင်းလက္ခဏာဆောင်သော (၂) အနုတ်လက္ခဏာဆောင်သော (၃) သုညတန်ဖိုးရှိသော ဝယ်လိုအား၏ဝင်ငွေအလျော့အတင်း။ ၃။ စားသုံးသူတို့၏ဝင်ငွေတိုးလာသောအခါ ကုန်စည်အများစု၏ ဝယ်လိုအားတိုးတက်လာပြီး အပေါင်းလက္ခဏာဆောင်သည့် သာမန်ကုန်စည် (normal goods) ဟုခေါ်သည်။ ၄။ ငစိန်ဆန်၊ ဖွဲနုဆီကဲ့သို့ ကုန်ညံ့ (inferior goods) များမှာမူ ဝင်ငွေတိုးလာသောအခါ ဝယ်လိုအားကျဆင်းသွားတတ်ပြီး အနုတ်လက္ခဏာဆောင်သည်။ ၅။ ဆားကဲ့သို့ မရှိမဖြစ်လိုအပ်သော အခြေခံကုန်စည်များ၏ ဝယ်လိုအားသည် ဝင်ငွေပြောင်းလဲစေကာမူ ပုံသေဖြစ်ရာ ဝင်ငွေအလျော့အတင်းသည် သုညအလျော့အတင်းဖြစ်သည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s8">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဝယ်လိုအား၏ ဝင်ငွေအလျော့အတင်း (Income Elasticity)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၈</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စားသုံးသူတို့၏ ဝင်ငွေပြောင်းလဲမှုအပေါ် ကုန်စည်၏ဝယ်လိုအား မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို တိုင်းတာသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ၃ မျိုးရှိသည် — (၁) အပေါင်းလက္ခဏာဆောင်သော (၂) အနုတ်လက္ခဏာဆောင်သော (၃) သုညတန်ဖိုးရှိသော ဝယ်လိုအား၏ဝင်ငွေအလျော့အတင်း။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ စားသုံးသူတို့၏ဝင်ငွေတိုးလာသောအခါ ကုန်စည်အများစု၏ ဝယ်လိုအားတိုးတက်လာပြီး အပေါင်းလက္ခဏာဆောင်သည့် သာမန်ကုန်စည် (Normal Goods) ဟုခေါ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ငစိန်ဆန်၊ ဖွဲနုဆီကဲ့သို့ ကုန်ညံ့ (Inferior Goods) များမှာမူ ဝင်ငွေတိုးလာသောအခါ ဝယ်လိုအားကျဆင်းသွားတတ်ပြီး အနုတ်လက္ခဏာဆောင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ဆားကဲ့သို့ မရှိမဖြစ်လိုအပ်သော အခြေခံကုန်စည်များ၏ ဝယ်လိုအားသည် ဝင်ငွေပြောင်းလဲစေကာမူ ပုံသေဖြစ်ရာ ဝင်ငွေအလျော့အတင်းသည် သုညအလျော့အတင်းဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s9" data-search="ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း ၁။ ကုန်စည်တစ်ခု၏ ရောင်းလိုအားကိုပြဋ္ဌာန်းသော အခြားအချက်များမပြောင်းလဲသည့်အခြေအနေတွင် ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်ပေါ်လာသော ရောင်းချသည့်အရေအတွက်ပြောင်းလဲမှု အချိုးအစားဖြစ်သည်။ ၂။ ရောင်းလိုအားဥပဒေသအရ ဈေးနှုန်းနှင့်ရောင်းချသည့်အရေအတွက်တို့ တိုက်ရိုက်ဆက်စပ်နေခြင်းကြောင့် အမြဲတမ်း အပေါင်းကိန်းတစ်ခုသာဖြစ်သည်။ ၃။ အမျိုးမျိုး (၅ မျိုး) — (၁) ရောင်းလိုအားအလျော့အတင်းကင်း (eˢ = 0၊ ဒေါင်လိုက်မျဉ်း) (၂) အလျော့အတင်းအပြည့် (eˢ = ∞၊ အလျားလိုက်မျဉ်း) (၃) ယူနစ်အလျော့အတင်း (eˢ = 1၊ မူရင်းအမှတ် o ကိုဖြတ်) (၄) အလျော့အတင်းများ (eˢ &gt; 1၊ မူရင်းအမှတ်သို့ဆက်ဆွဲမျဉ်းက ဈေးနှုန်းဝင်ရိုးကိုဖြတ်) (၅) အလျော့အတင်းနည်း (eˢ &lt; 1၊ မူရင်းအမှတ်သို့ဆက်ဆွဲမျဉ်းက အရေအတွက်ဝင်ရိုးကိုဖြတ်)။ ၄။ သတိပြုရမည့်အချက်မှာ ဝယ်လိုအားမျဉ်းကွေးနှင့်မတူဘဲ ရောင်းလိုအားအလျော့အတင်း အနည်းအများကို လျှောစောက်ပေါ်မူတည်၍ မပြောနိုင်ဘဲ မျဉ်းကွေး၏အနေအထားပေါ်သာ မူတည်၍ ပြောဆိုနိုင်သည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s9">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၉</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ကုန်စည်တစ်ခု၏ ရောင်းလိုအားကိုပြဋ္ဌာန်းသော အခြားအချက်များမပြောင်းလဲသည့်အခြေအနေတွင် ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဖြစ်ပေါ်လာသော ရောင်းချသည့်အရေအတွက်ပြောင်းလဲမှု အချိုးအစားဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ရောင်းလိုအားဥပဒေသအရ ဈေးနှုန်းနှင့်ရောင်းချသည့်အရေအတွက်တို့ တိုက်ရိုက်ဆက်စပ်နေခြင်းကြောင့် အမြဲတမ်း အပေါင်းကိန်းတစ်ခုသာဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အမျိုးမျိုး (၅ မျိုး) — (၁) ရောင်းလိုအားအလျော့အတင်းကင်း (Eˢ = 0၊ ဒေါင်လိုက်မျဉ်း) (၂) အလျော့အတင်းအပြည့် (Eˢ = ∞၊ အလျားလိုက်မျဉ်း) (၃) ယူနစ်အလျော့အတင်း (Eˢ = 1၊ မူရင်းအမှတ် O ကိုဖြတ်) (၄) အလျော့အတင်းများ (Eˢ &gt; 1၊ မူရင်းအမှတ်သို့ဆက်ဆွဲမျဉ်းက ဈေးနှုန်းဝင်ရိုးကိုဖြတ်) (၅) အလျော့အတင်းနည်း (Eˢ &lt; 1၊ မူရင်းအမှတ်သို့ဆက်ဆွဲမျဉ်းက အရေအတွက်ဝင်ရိုးကိုဖြတ်)။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ သတိပြုရမည့်အချက်မှာ ဝယ်လိုအားမျဉ်းကွေးနှင့်မတူဘဲ ရောင်းလိုအားအလျော့အတင်း အနည်းအများကို လျှောစောက်ပေါ်မူတည်၍ မပြောနိုင်ဘဲ မျဉ်းကွေး၏အနေအထားပေါ်သာ မူတည်၍ ပြောဆိုနိုင်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="1" data-sec-id="ch1_s10" data-search="ရောင်းလိုအားအလျော့အတင်းကို ပြဋ္ဌာန်းသောအချက်များ ၁။ (၁) အချိန်ကာလ (၂) လက်ကျန်ကုန်စည်ရရှိနိုင်မှုအခြေအနေ (၃) ကုန်ထုတ်အင်အားစုများရရှိနိုင်မှု တို့ဖြစ်သည်။ ၂။ အချိန်ကာလသည် ဝယ်လိုအားအလျော့အတင်းထက် ရောင်းလိုအားအလျော့အတင်းအပေါ် ပိုမိုအကျိုးသက်ရောက်မှုရှိသည်။ အချိန်ကြာရှည်လေ ရောင်းလိုအားအလျော့အတင်းများလာလေဖြစ်သည်။ ၃။ ဝယ်လိုအားတိုးပွားမှုသည် ယာယီဖြစ်ပါက လက်ကျန်ကုန်စည်များဖြင့် ဖြည့်ဆည်းနိုင်သည်။ လက်ကျန်ကုန်စည်များပါက ရောင်းလိုအားအလျော့အတင်းများမည်။ ၄။ စွမ်းအားစုအရင်းအမြစ်များ အပြည့်အဝအသုံးပြုပြီးဖြစ်ပါက ရောင်းလိုအားအလျော့အတင်းနည်းမည်ဖြစ်ပြီး အပြည့်အဝအသုံးမပြုရသေးပါက ပို၍များပေမည်။ အခန်း (၁) objectives မှတ်စုများ ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch1_s10">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ရောင်းလိုအားအလျော့အတင်းကို ပြဋ္ဌာန်းသောအချက်များ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၁) • ၁၀</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ (၁) အချိန်ကာလ (၂) လက်ကျန်ကုန်စည်ရရှိနိုင်မှုအခြေအနေ (၃) ကုန်ထုတ်အင်အားစုများရရှိနိုင်မှု တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အချိန်ကာလသည် ဝယ်လိုအားအလျော့အတင်းထက် ရောင်းလိုအားအလျော့အတင်းအပေါ် ပိုမိုအကျိုးသက်ရောက်မှုရှိသည်။ အချိန်ကြာရှည်လေ ရောင်းလိုအားအလျော့အတင်းများလာလေဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဝယ်လိုအားတိုးပွားမှုသည် ယာယီဖြစ်ပါက လက်ကျန်ကုန်စည်များဖြင့် ဖြည့်ဆည်းနိုင်သည်။ လက်ကျန်ကုန်စည်များပါက ရောင်းလိုအားအလျော့အတင်းများမည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ စွမ်းအားစုအရင်းအမြစ်များ အပြည့်အဝအသုံးပြုပြီးဖြစ်ပါက ရောင်းလိုအားအလျော့အတင်းနည်းမည်ဖြစ်ပြီး အပြည့်အဝအသုံးမပြုရသေးပါက ပို၍များပေမည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-2" data-ch="2">
+          <div class="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-700 text-white text-[11px] font-bold">အခန်း (၂)</span>
+                <span class="text-[11px] font-semibold text-emerald-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၂) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">ထုတ်လုပ်မှုသီအိုရီ • ၆ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="2">0 / 4 ပြီး</span>
+              <a href="chapter2.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-emerald-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="2" data-sec-id="ch2_s1" data-search="ထုတ်လုပ်မှုဖန်ရှင် (production function) ၁။ ကုန်စည်ထုတ်လုပ်ခြင်းဆိုသည်မှာ သွင်းအားစုဖြစ်သော ကုန်ကြမ်းများကိုအသုံးပြု၍ ထုတ်လုပ်သူအလိုရှိသော ကုန်စည်အသွင်သို့ ပြောင်းခြင်းဖြစ်သည်။ ၂။ ထုတ်လုပ်မှုတွင် သွင်းအားစုများနှင့် ကုန်ထွက်များသည် အရည်အသွေးအရရော အရေအတွက်အရပါ ဆက်သွယ်လျက်ရှိသည်။ ၃။ ထုတ်လုပ်မှုဖန်ရှင်ဆိုသည်မှာ လုပ်ငန်းတစ်ခု၏ထုတ်ကုန်သည် ယင်းလုပ်ငန်းကအသုံးပြုသော သွင်းအားစုများအပေါ်တွင် တည်မှီနေကြောင်းကို ဖော်ပြသည့် နည်းပညာဆိုင်ရာဆက်စပ်မှုဖြစ်သည်။ ၄။ ညီမျှခြင်း: x = f(a, b, ..., n) — စုစုပေါင်းကုန်ထွက် (x) သည် သွင်းအားစုအမျိုးမျိုး (a, b, ..., n) တို့၏အရေအတွက်ပေါ်တွင် မူတည်သည်။ ၅။ ထုတ်လုပ်မှုကိုလေ့လာရာတွင် ကာလတိုနှင့် ကာလရှည်ဟူ၍ ခွဲခြားလေ့လာနိုင်သည်။ ၆။ ကာလတို (short-run) — အနည်းဆုံးသွင်းအားစုတစ်မျိုးသည် ပုံသေဖြစ်နေပြီး ပြောင်းလဲမှုမပြုလုပ်နိုင်သည့် အချိန်ကာလဖြစ်သည်။ ပမာဏမပြောင်းဘဲသုံးသောသွင်းအားစုကို ပုံသေသွင်းအားစု (fixed input)၊ ပြောင်းလဲသုံးသောသွင်းအားစုကို သွင်းအားစုရှင် (variable input) ဟုခေါ်သည်။ ၇။ ကာလရှည် (long-run) — ကုန်ထုတ်အင်အားစု (သွင်းအားစု) အားလုံးကို ပြောင်းလဲနိုင်သည့် အချိန်ကာလတစ်ခုဖြစ်သည်။ အခန်း (၂) objectives မှတ်စုများ ထုတ်လုပ်မှုသီအိုရီ • ၆ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch2_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ထုတ်လုပ်မှုဖန်ရှင် (Production Function)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၂) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ကုန်စည်ထုတ်လုပ်ခြင်းဆိုသည်မှာ သွင်းအားစုဖြစ်သော ကုန်ကြမ်းများကိုအသုံးပြု၍ ထုတ်လုပ်သူအလိုရှိသော ကုန်စည်အသွင်သို့ ပြောင်းခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ထုတ်လုပ်မှုတွင် သွင်းအားစုများနှင့် ကုန်ထွက်များသည် အရည်အသွေးအရရော အရေအတွက်အရပါ ဆက်သွယ်လျက်ရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ထုတ်လုပ်မှုဖန်ရှင်ဆိုသည်မှာ လုပ်ငန်းတစ်ခု၏ထုတ်ကုန်သည် ယင်းလုပ်ငန်းကအသုံးပြုသော သွင်းအားစုများအပေါ်တွင် တည်မှီနေကြောင်းကို ဖော်ပြသည့် နည်းပညာဆိုင်ရာဆက်စပ်မှုဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ညီမျှခြင်း: X = f(a, b, ..., n) — စုစုပေါင်းကုန်ထွက် (X) သည် သွင်းအားစုအမျိုးမျိုး (a, b, ..., n) တို့၏အရေအတွက်ပေါ်တွင် မူတည်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ထုတ်လုပ်မှုကိုလေ့လာရာတွင် ကာလတိုနှင့် ကာလရှည်ဟူ၍ ခွဲခြားလေ့လာနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၆။ ကာလတို (Short-run) — အနည်းဆုံးသွင်းအားစုတစ်မျိုးသည် ပုံသေဖြစ်နေပြီး ပြောင်းလဲမှုမပြုလုပ်နိုင်သည့် အချိန်ကာလဖြစ်သည်။ ပမာဏမပြောင်းဘဲသုံးသောသွင်းအားစုကို ပုံသေသွင်းအားစု (Fixed Input)၊ ပြောင်းလဲသုံးသောသွင်းအားစုကို သွင်းအားစုရှင် (Variable Input) ဟုခေါ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၇။ ကာလရှည် (Long-run) — ကုန်ထုတ်အင်အားစု (သွင်းအားစု) အားလုံးကို ပြောင်းလဲနိုင်သည့် အချိန်ကာလတစ်ခုဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="2" data-sec-id="ch2_s2" data-search="စုစုပေါင်း၊ ပျမ်းမျှနှင့် အစွန်းထွက်ထုတ်ကုန် (tp, ap, mp) ၁။ စုစုပေါင်းထုတ်ကုန် (tp) — သွင်းအားစုများကို ပေါင်းစပ်အသုံးပြုပြီး ထုတ်လုပ်ခြင်းမှရရှိသည့် စုစုပေါင်းကုန်ထွက်ပမာဏဖြစ်သည်။ ၂။ ပျမ်းမျှထုတ်ကုန် (ap = tp / l) — စုစုပေါင်းထုတ်ကုန်ကိုတည်၍ အသုံးပြုရသော သွင်းအားစုရှင်အရေအတွက်ဖြင့် စား၍ရသော ရလဒ်ဖြစ်သည်။ ၃။ အစွန်းထွက်ထုတ်ကုန် (mp = δtp / δl) — သွင်းအားစုရှင် တစ်ယူနစ်စီတိုး၍သုံးတိုင်း ထပ်တိုးရရှိလာသော ထုတ်ကုန်အရေအတွက်ဖြစ်သည်။ ၄။ tp, ap, mp မျဉ်းကွေးဆက်စပ်ပုံ — ap တက်နေသည့်အပိုင်းတွင် mp &gt; ap ၊ ap အမြင့်ဆုံးအမှတ်တွင် mp = ap ၊ ap ဆင်းနေသည့်အပိုင်းတွင် mp &lt; ap ဖြစ်သည်။ tp အမြင့်ဆုံးတွင် mp = 0 ဖြစ်ပြီး ဆက်လက်ကျဆင်းကာ mp အနုတ်လက္ခဏာဖြစ်ပေါ်သည်။ အခန်း (၂) objectives မှတ်စုများ ထုတ်လုပ်မှုသီအိုရီ • ၆ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch2_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စုစုပေါင်း၊ ပျမ်းမျှနှင့် အစွန်းထွက်ထုတ်ကုန် (TP, AP, MP)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၂) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စုစုပေါင်းထုတ်ကုန် (TP) — သွင်းအားစုများကို ပေါင်းစပ်အသုံးပြုပြီး ထုတ်လုပ်ခြင်းမှရရှိသည့် စုစုပေါင်းကုန်ထွက်ပမာဏဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ပျမ်းမျှထုတ်ကုန် (AP = TP / L) — စုစုပေါင်းထုတ်ကုန်ကိုတည်၍ အသုံးပြုရသော သွင်းအားစုရှင်အရေအတွက်ဖြင့် စား၍ရသော ရလဒ်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အစွန်းထွက်ထုတ်ကုန် (MP = ΔTP / ΔL) — သွင်းအားစုရှင် တစ်ယူနစ်စီတိုး၍သုံးတိုင်း ထပ်တိုးရရှိလာသော ထုတ်ကုန်အရေအတွက်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ TP, AP, MP မျဉ်းကွေးဆက်စပ်ပုံ — AP တက်နေသည့်အပိုင်းတွင် MP &gt; AP ၊ AP အမြင့်ဆုံးအမှတ်တွင် MP = AP ၊ AP ဆင်းနေသည့်အပိုင်းတွင် MP &lt; AP ဖြစ်သည်။ TP အမြင့်ဆုံးတွင် MP = 0 ဖြစ်ပြီး ဆက်လက်ကျဆင်းကာ MP အနုတ်လက္ခဏာဖြစ်ပေါ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="2" data-sec-id="ch2_s3" data-search="လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသ ၁။ ပုံသေသွင်းအားစုများနှင့်တွဲဖက်အသုံးပြုသော သွင်းအားစုရှင်များ၏ အရေအတွက်ကိုတိုး၍အသုံးပြုခြင်းကြောင့် ထုတ်လုပ်မှုအဆင့်တစ်ခုသို့ ရောက်ရှိပြီးသည့်နောက်ပိုင်းတွင် အစွန်းထွက်ထုတ်ကုန် (mp) ကျဆင်းလာခြင်းဖြစ်သည်။ ၂။ ယူဆချက် ၄ ချက် — (၁) ကာလတိုဖြစ်သည် (၂) ပုံသေသွင်းအားစု မပြောင်းလဲ၊ သွင်းအားစုရှင်များကိုသာ ပြောင်းလဲသုံးနိုင်သည် (၃) သွင်းအားစုရှင်များသည် အရွယ်အစားနှင့် အရည်အသွေး ထပ်တူညီကြသည် (၄) ထုတ်လုပ်မှုနည်းပညာ ပြောင်းလဲခြင်းမရှိပါ။ အခန်း (၂) objectives မှတ်စုများ ထုတ်လုပ်မှုသီအိုရီ • ၆ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch2_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၂) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ပုံသေသွင်းအားစုများနှင့်တွဲဖက်အသုံးပြုသော သွင်းအားစုရှင်များ၏ အရေအတွက်ကိုတိုး၍အသုံးပြုခြင်းကြောင့် ထုတ်လုပ်မှုအဆင့်တစ်ခုသို့ ရောက်ရှိပြီးသည့်နောက်ပိုင်းတွင် အစွန်းထွက်ထုတ်ကုန် (MP) ကျဆင်းလာခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ယူဆချက် ၄ ချက် — (၁) ကာလတိုဖြစ်သည် (၂) ပုံသေသွင်းအားစု မပြောင်းလဲ၊ သွင်းအားစုရှင်များကိုသာ ပြောင်းလဲသုံးနိုင်သည် (၃) သွင်းအားစုရှင်များသည် အရွယ်အစားနှင့် အရည်အသွေး ထပ်တူညီကြသည် (၄) ထုတ်လုပ်မှုနည်းပညာ ပြောင်းလဲခြင်းမရှိပါ။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="2" data-sec-id="ch2_s4" data-search="ထုတ်လုပ်မှုအဆင့် ၃ ဆင့် (3 stages of production) ၁။ အဆင့် (၁) — မူရင်းအမှတ်မှ ap အမြင့်ဆုံးအမှတ်ထိ (increasing returns)။ တိုးချဲ့ထုတ်လုပ်ခြင်းဖြင့် ပျမ်းမျှကုန်ကျစရိတ်လျော့ကျစေသဖြင့် ဤအဆင့်တွင် ရပ်တန့်မည်မဟုတ်ပါ။ ၂။ အဆင့် (၂) — ap အမြင့်ဆုံးအမှတ်မှ mp = 0 အမှတ်ထိ (decreasing returns)။ ap နှင့် mp နှစ်မျိုးလုံး အပေါင်းလက္ခဏာရှိပြီး လုပ်ငန်းလည်ပတ်ရန် အသင့်လျော်ဆုံးအဆင့်ဖြစ်သည်။ ထုတ်လုပ်သူသည် အဆင့် (၂) အတွင်း၌သာ ရွေးချယ်ထုတ်လုပ်မည်။ ၃။ အဆင့် (၃) — mp အနုတ်လက္ခဏာဖြစ်သွားသည့်အပိုင်း (negative returns)။ သွင်းအားစုရှင်ထပ်တိုးခြင်းက tp ကိုကျဆင်းစေသဖြင့် စီးပွားရေးအရ တွက်ခြေမကိုက်ဘဲ ထုတ်လုပ်မည်မဟုတ်ပါ။ အခန်း (၂) objectives မှတ်စုများ ထုတ်လုပ်မှုသီအိုရီ • ၆ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch2_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ထုတ်လုပ်မှုအဆင့် ၃ ဆင့် (3 Stages of Production)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၂) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ အဆင့် (၁) — မူရင်းအမှတ်မှ AP အမြင့်ဆုံးအမှတ်ထိ (Increasing Returns)။ တိုးချဲ့ထုတ်လုပ်ခြင်းဖြင့် ပျမ်းမျှကုန်ကျစရိတ်လျော့ကျစေသဖြင့် ဤအဆင့်တွင် ရပ်တန့်မည်မဟုတ်ပါ။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အဆင့် (၂) — AP အမြင့်ဆုံးအမှတ်မှ MP = 0 အမှတ်ထိ (Decreasing Returns)။ AP နှင့် MP နှစ်မျိုးလုံး အပေါင်းလက္ခဏာရှိပြီး လုပ်ငန်းလည်ပတ်ရန် အသင့်လျော်ဆုံးအဆင့်ဖြစ်သည်။ ထုတ်လုပ်သူသည် အဆင့် (၂) အတွင်း၌သာ ရွေးချယ်ထုတ်လုပ်မည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အဆင့် (၃) — MP အနုတ်လက္ခဏာဖြစ်သွားသည့်အပိုင်း (Negative Returns)။ သွင်းအားစုရှင်ထပ်တိုးခြင်းက TP ကိုကျဆင်းစေသဖြင့် စီးပွားရေးအရ တွက်ခြေမကိုက်ဘဲ ထုတ်လုပ်မည်မဟုတ်ပါ။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-3" data-ch="3">
+          <div class="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-700 text-white text-[11px] font-bold">အခန်း (၃)</span>
+                <span class="text-[11px] font-semibold text-emerald-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၃) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">စရိတ်သီအိုရီ • ၇ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="3">0 / 4 ပြီး</span>
+              <a href="chapter3.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-emerald-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="3" data-sec-id="ch3_s1" data-search="အချိန်ကာလပိုင်းခြားခြင်း (short-run vs long-run) ၁။ ကာလတို (short-run) — အနည်းဆုံးသွင်းအားစုတစ်မျိုးသည် ပုံသေဖြစ်နေပြီး ပြောင်းလဲမှုမပြုလုပ်နိုင်သည့် အချိန်ကာလဖြစ်သည်။ ၂။ ကာလရှည် (long-run) — ကုန်ထုတ်အင်အားစု (သွင်းအားစု) အားလုံးကို ပြောင်းလဲနိုင်သည့် အချိန်ကာလဖြစ်သဖြင့် ပုံသေသွင်းအားစု မရှိပါ။ အခန်း (၃) objectives မှတ်စုများ စရိတ်သီအိုရီ • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch3_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အချိန်ကာလပိုင်းခြားခြင်း (Short-run vs Long-run)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၃) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ကာလတို (Short-run) — အနည်းဆုံးသွင်းအားစုတစ်မျိုးသည် ပုံသေဖြစ်နေပြီး ပြောင်းလဲမှုမပြုလုပ်နိုင်သည့် အချိန်ကာလဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ကာလရှည် (Long-run) — ကုန်ထုတ်အင်အားစု (သွင်းအားစု) အားလုံးကို ပြောင်းလဲနိုင်သည့် အချိန်ကာလဖြစ်သဖြင့် ပုံသေသွင်းအားစု မရှိပါ။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="3" data-sec-id="ch3_s2" data-search="ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် (explicit &amp; implicit cost) ၁။ ပေါ်လွင်စရိတ် (explicit / actual cost) — လုပ်ငန်းကမပိုင်ဆိုင်သော သွင်းအားစုများအတွက် အခြားသူများအား အမှန်တကယ်ငွေပေးချေရသည့် စရိတ်ဖြစ်သည် (ဥပမာ — လုပ်အားခ၊ အတိုး၊ ငှားခ၊ လျှပ်စစ်ခ)။ ၂။ မပေါ်လွင်စရိတ် (implicit / imputed cost) — လုပ်ငန်းကပိုင်ဆိုင်သည့် စက်ကိရိယာ၊ အဆောက်အအုံ၊ ရင်းနှီးငွေ၊ ပိုင်ရှင်ကိုယ်တိုင်မန်နေဂျာလုပ်အားတို့၏ ထိုက်သင့်တန်ဖိုး (normal profit အပါအဝင်) ဖြစ်သည်။ ၃။ ဘောဂဗေဒဘာသာရပ်တွင် စုစုပေါင်းစရိတ်၌ ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် နှစ်မျိုးစလုံး ပါဝင်သည်။ အခန်း (၃) objectives မှတ်စုများ စရိတ်သီအိုရီ • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch3_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် (Explicit &amp; Implicit Cost)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၃) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ပေါ်လွင်စရိတ် (Explicit / Actual Cost) — လုပ်ငန်းကမပိုင်ဆိုင်သော သွင်းအားစုများအတွက် အခြားသူများအား အမှန်တကယ်ငွေပေးချေရသည့် စရိတ်ဖြစ်သည် (ဥပမာ — လုပ်အားခ၊ အတိုး၊ ငှားခ၊ လျှပ်စစ်ခ)။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ မပေါ်လွင်စရိတ် (Implicit / Imputed Cost) — လုပ်ငန်းကပိုင်ဆိုင်သည့် စက်ကိရိယာ၊ အဆောက်အအုံ၊ ရင်းနှီးငွေ၊ ပိုင်ရှင်ကိုယ်တိုင်မန်နေဂျာလုပ်အားတို့၏ ထိုက်သင့်တန်ဖိုး (Normal Profit အပါအဝင်) ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဘောဂဗေဒဘာသာရပ်တွင် စုစုပေါင်းစရိတ်၌ ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် နှစ်မျိုးစလုံး ပါဝင်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="3" data-sec-id="ch3_s3" data-search="ကာလတိုစရိတ်များ (tfc, tvc, tc) ၁။ စုစုပေါင်းစရိတ်: tc = tfc + tvc = f(pᶠ) + v(pᵛ)။ ၂။ ပုံသေစရိတ် (fixed cost) — ကုန်ထွက်ပမာဏ မည်မျှပင်ထုတ်လုပ်သော်လည်း မပြောင်းလဲသည့်စရိတ်ဖြစ်သည်။ tfc မျဉ်းကွေးသည် အလျားလိုက်ဝင်ရိုးနှင့် မျဉ်းပြိုင်ဖြစ်သည်။ ၃။ စရိတ်ရှင် (variable cost) — တိုက်ရိုက်ကုန်ကျစရိတ်ဟုလည်းခေါ်ပြီး ကုန်ထွက်ပြောင်းလဲမှုနှင့်အတူ တိုက်ရိုက်ပြောင်းလဲသည်။ tvc နှင့် tc မျဉ်းကွေးများသည် အပြိုင်ဖြစ်ပြီး ဒေါင်လိုက်အကွာအဝေးမှာ tfc ဖြစ်သည်။ အခန်း (၃) objectives မှတ်စုများ စရိတ်သီအိုရီ • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch3_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ကာလတိုစရိတ်များ (TFC, TVC, TC)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၃) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စုစုပေါင်းစရိတ်: TC = TFC + TVC = F(Pᶠ) + V(Pᵛ)။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ပုံသေစရိတ် (Fixed Cost) — ကုန်ထွက်ပမာဏ မည်မျှပင်ထုတ်လုပ်သော်လည်း မပြောင်းလဲသည့်စရိတ်ဖြစ်သည်။ TFC မျဉ်းကွေးသည် အလျားလိုက်ဝင်ရိုးနှင့် မျဉ်းပြိုင်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ စရိတ်ရှင် (Variable Cost) — တိုက်ရိုက်ကုန်ကျစရိတ်ဟုလည်းခေါ်ပြီး ကုန်ထွက်ပြောင်းလဲမှုနှင့်အတူ တိုက်ရိုက်ပြောင်းလဲသည်။ TVC နှင့် TC မျဉ်းကွေးများသည် အပြိုင်ဖြစ်ပြီး ဒေါင်လိုက်အကွာအဝေးမှာ TFC ဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="3" data-sec-id="ch3_s4" data-search="ပျမ်းမျှစရိတ်များနှင့် အစွန်းထွက်စရိတ် (afc, avc, ac, mc) ၁။ ပျမ်းမျှစုစုပေါင်းစရိတ်: atc (သို့) ac = tc / q = afc + avc။ ၁ ယူနစ်ကုန်ကျစရိတ်ဖြစ်ပြီး u ပုံသဏ္ဌာန်ရှိသည်။ ၂။ ပျမ်းမျှပုံသေစရိတ်: afc = tfc / q။ ကုန်ထွက်တိုးလာသည်နှင့်အမျှ တစ်သမတ်တည်းကျဆင်းသွားပြီး ထောင့်မှန်ဟိုက်ပါဘိုလာ ပုံသဏ္ဌာန်ဖြစ်သည်။ ၃။ ပျမ်းမျှစရိတ်ရှင်: avc = tvc / q။ u ပုံသဏ္ဌာန်ဖြစ်သည်။ ၄။ အစွန်းထွက်စရိတ်: mc = δtc / δq = δtvc / δq။ ကုန်ထွက်တစ်ယူနစ်တိုးထုတ်သည့်အတွက် စုစုပေါင်းစရိတ်တွင် တိုးလာသည့်ပမာဏဖြစ်ပြီး u ပုံသဏ္ဌာန်ရှိသည်။ ၅။ ac နှင့် mc ဆက်စပ်ပုံ — ac ကျဆင်းလာသောအခါ mc သည် ac အောက်တွင်ရှိသည်။ ac တက်လာသောအခါ mc သည် ac အထက်တွင်ရှိသည်။ mc မျဉ်းကွေးသည် ac ၏ အနိမ့်ဆုံးအမှတ်ကို အောက်မှဖြတ်တက်ပြီး ထိုအမှတ်တွင် mc = ac ဖြစ်သည်။ အခန်း (၃) objectives မှတ်စုများ စရိတ်သီအိုရီ • ၇ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch3_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ပျမ်းမျှစရိတ်များနှင့် အစွန်းထွက်စရိတ် (AFC, AVC, AC, MC)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၃) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ပျမ်းမျှစုစုပေါင်းစရိတ်: ATC (သို့) AC = TC / Q = AFC + AVC။ ၁ ယူနစ်ကုန်ကျစရိတ်ဖြစ်ပြီး U ပုံသဏ္ဌာန်ရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ပျမ်းမျှပုံသေစရိတ်: AFC = TFC / Q။ ကုန်ထွက်တိုးလာသည်နှင့်အမျှ တစ်သမတ်တည်းကျဆင်းသွားပြီး ထောင့်မှန်ဟိုက်ပါဘိုလာ ပုံသဏ္ဌာန်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ပျမ်းမျှစရိတ်ရှင်: AVC = TVC / Q။ U ပုံသဏ္ဌာန်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ အစွန်းထွက်စရိတ်: MC = ΔTC / ΔQ = ΔTVC / ΔQ။ ကုန်ထွက်တစ်ယူနစ်တိုးထုတ်သည့်အတွက် စုစုပေါင်းစရိတ်တွင် တိုးလာသည့်ပမာဏဖြစ်ပြီး U ပုံသဏ္ဌာန်ရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ AC နှင့် MC ဆက်စပ်ပုံ — AC ကျဆင်းလာသောအခါ MC သည် AC အောက်တွင်ရှိသည်။ AC တက်လာသောအခါ MC သည် AC အထက်တွင်ရှိသည်။ MC မျဉ်းကွေးသည် AC ၏ အနိမ့်ဆုံးအမှတ်ကို အောက်မှဖြတ်တက်ပြီး ထိုအမှတ်တွင် MC = AC ဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-4" data-ch="4">
+          <div class="rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-700 text-white text-[11px] font-bold">အခန်း (၄)</span>
+                <span class="text-[11px] font-semibold text-emerald-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၄) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">ဈေးကွက်ပုံသဏ္ဌာန်များ • ၁၀ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="4">0 / 4 ပြီး</span>
+              <a href="chapter4.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-emerald-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="4" data-sec-id="ch4_s1" data-search="ဈေးကွက်၏အဓိပ္ပာယ်နှင့် ပုံသဏ္ဌာန် ၄ မျိုး ၁။ ဘောဂဗေဒတွင် ဝယ်သူနှင့်ရောင်းသူအချင်းချင်း ဆက်သွယ်ရန် ထိရောက်သောစီမံမှုမျိုးကို ဈေးကွက်ဟု သတ်မှတ်သည်။ ရုပ်ပိုင်းဆိုင်ရာအရ ထိတွေ့ပြောဆိုရန် မလိုအပ်ပါ (online market-place၊ ဖုန်း၊ မီဒီယာမှတစ်ဆင့် ရောင်းဝယ်နိုင်သည်)။ ၂။ ဈေးကွက်ပုံစံ ၄ မျိုး — (၁) အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (perfect competition) (၂) တစ်ဦးချုပ်ဈေးကွက် (monopoly) (၃) လုပ်ငန်းတစ်စုလက်ဝါးကြီးအုပ်ရောင်းချသောဈေးကွက် (oligopoly) (၄) တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက် (monopolistic competition)။ အခန်း (၄) objectives မှတ်စုများ ဈေးကွက်ပုံသဏ္ဌာန်များ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch4_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဈေးကွက်၏အဓိပ္ပာယ်နှင့် ပုံသဏ္ဌာန် ၄ မျိုး</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၄) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဘောဂဗေဒတွင် ဝယ်သူနှင့်ရောင်းသူအချင်းချင်း ဆက်သွယ်ရန် ထိရောက်သောစီမံမှုမျိုးကို ဈေးကွက်ဟု သတ်မှတ်သည်။ ရုပ်ပိုင်းဆိုင်ရာအရ ထိတွေ့ပြောဆိုရန် မလိုအပ်ပါ (Online Market-place၊ ဖုန်း၊ မီဒီယာမှတစ်ဆင့် ရောင်းဝယ်နိုင်သည်)။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဈေးကွက်ပုံစံ ၄ မျိုး — (၁) အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (Perfect Competition) (၂) တစ်ဦးချုပ်ဈေးကွက် (Monopoly) (၃) လုပ်ငန်းတစ်စုလက်ဝါးကြီးအုပ်ရောင်းချသောဈေးကွက် (Oligopoly) (၄) တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက် (Monopolistic Competition)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="4" data-sec-id="ch4_s2" data-search="အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (perfect competition) ၁။ အင်္ဂါရပ် ၈ ချက် — (က) ဝယ်သူ/ရောင်းသူ အများအပြားရှိခြင်း (ခ) တစ်သားတည်းတူညီသောထုတ်ကုန်များ (price-taker) (ဂ) လွတ်လပ်စွာဝင်/ထွက်နိုင်ခြင်း (ဃ) အစိုးရဝင်ရောက်စွက်ဖက်မှုမရှိခြင်း (င) တူညီသောဈေးနှုန်း (စ) ပြီးပြည့်စုံသောသတင်းအချက်အလက်သိရှိခြင်း (ဆ) သွင်းအားစုများလွတ်လပ်စွာရွှေ့ပြောင်းနိုင်ခြင်း (ဇ) အရောင်းစရိတ်မရှိခြင်း။ ၂။ လုပ်ငန်းများ၏ ar = mr ဖြစ်ပြီး အလျားလိုက်မျဉ်းဖြောင့် (perfectly elastic) ဖြစ်သည်။ ၃။ အမြတ်အများဆုံးရရှိရန် အခြေအနေ ၂ ချက် — (၁) mr = mc (၂) mc မျဉ်းကွေးသည် mr ကို အောက်မှဖြတ်ရမည်။ ၄။ ကာလတိုအခြေအနေ ၃ ရပ် — abnormal profit (ar &gt; ac)၊ normal profit (ar = ac)၊ subnormal profit / loss (ar &lt; ac)။ စရိတ်ရှင် (variable cost) အတွက် ကာမိနေပါက လုပ်ငန်းဆက်လက်လည်ပတ်မည်။ အခန်း (၄) objectives မှတ်စုများ ဈေးကွက်ပုံသဏ္ဌာန်များ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch4_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (Perfect Competition)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၄) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ အင်္ဂါရပ် ၈ ချက် — (က) ဝယ်သူ/ရောင်းသူ အများအပြားရှိခြင်း (ခ) တစ်သားတည်းတူညီသောထုတ်ကုန်များ (Price-taker) (ဂ) လွတ်လပ်စွာဝင်/ထွက်နိုင်ခြင်း (ဃ) အစိုးရဝင်ရောက်စွက်ဖက်မှုမရှိခြင်း (င) တူညီသောဈေးနှုန်း (စ) ပြီးပြည့်စုံသောသတင်းအချက်အလက်သိရှိခြင်း (ဆ) သွင်းအားစုများလွတ်လပ်စွာရွှေ့ပြောင်းနိုင်ခြင်း (ဇ) အရောင်းစရိတ်မရှိခြင်း။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ လုပ်ငန်းများ၏ AR = MR ဖြစ်ပြီး အလျားလိုက်မျဉ်းဖြောင့် (Perfectly Elastic) ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အမြတ်အများဆုံးရရှိရန် အခြေအနေ ၂ ချက် — (၁) MR = MC (၂) MC မျဉ်းကွေးသည် MR ကို အောက်မှဖြတ်ရမည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ကာလတိုအခြေအနေ ၃ ရပ် — Abnormal Profit (AR &gt; AC)၊ Normal Profit (AR = AC)၊ Subnormal Profit / Loss (AR &lt; AC)။ စရိတ်ရှင် (Variable Cost) အတွက် ကာမိနေပါက လုပ်ငန်းဆက်လက်လည်ပတ်မည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="4" data-sec-id="ch4_s3" data-search="တစ်ဦးချုပ်ဈေးကွက် (monopoly) ၁။ ထုတ်လုပ်ရောင်းချသူ လုပ်ငန်းတစ်ခုတည်းသာရှိပြီး အစားထိုးထုတ်ကုန်မရှိ၊ လုပ်ငန်းသစ်ဝင်ရောက်နိုင်စွမ်းမရှိ၊ ဈေးနှုန်းသတ်မှတ်သူ (price maker) ဖြစ်သည်။ ၂။ ကာလတိုတွင်ရော ကာလရှည်တွင်ပါ ထူးကဲအမြတ် (abnormal profit) ရရှိနေမည်။ ၃။ ဖြစ်ပေါ်နိုင်သည့်အခြေအနေများ — ဈေးနှုန်းနှိမ့်ချပြိုင်ဆိုင်ခြင်း၊ လုပ်ငန်းများပေါင်းစပ်ခြင်း၊ အစိုးရလိုင်စင် (လျှပ်စစ်/တယ်လီဖုန်း)၊ မူပိုင်ခွင့်မှတ်ပုံတင်ခြင်း၊ သွင်းကုန်အခွန်မြင့်ကာကွယ်ခြင်း၊ အဓိကသယံဇာတကုန်ကြမ်းကို တစ်ဦးတည်းပိုင်ဆိုင်ခြင်း (ဥပမာ — ကနေဒါနစ်ကယ် ၉၀%၊ အမေရိကန်ဘောက်ဆိုက် ၉၀%)။ အခန်း (၄) objectives မှတ်စုများ ဈေးကွက်ပုံသဏ္ဌာန်များ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch4_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">တစ်ဦးချုပ်ဈေးကွက် (Monopoly)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၄) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ထုတ်လုပ်ရောင်းချသူ လုပ်ငန်းတစ်ခုတည်းသာရှိပြီး အစားထိုးထုတ်ကုန်မရှိ၊ လုပ်ငန်းသစ်ဝင်ရောက်နိုင်စွမ်းမရှိ၊ ဈေးနှုန်းသတ်မှတ်သူ (Price Maker) ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ကာလတိုတွင်ရော ကာလရှည်တွင်ပါ ထူးကဲအမြတ် (Abnormal Profit) ရရှိနေမည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဖြစ်ပေါ်နိုင်သည့်အခြေအနေများ — ဈေးနှုန်းနှိမ့်ချပြိုင်ဆိုင်ခြင်း၊ လုပ်ငန်းများပေါင်းစပ်ခြင်း၊ အစိုးရလိုင်စင် (လျှပ်စစ်/တယ်လီဖုန်း)၊ မူပိုင်ခွင့်မှတ်ပုံတင်ခြင်း၊ သွင်းကုန်အခွန်မြင့်ကာကွယ်ခြင်း၊ အဓိကသယံဇာတကုန်ကြမ်းကို တစ်ဦးတည်းပိုင်ဆိုင်ခြင်း (ဥပမာ — ကနေဒါနစ်ကယ် ၉၀%၊ အမေရိကန်ဘောက်ဆိုက် ၉၀%)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="4" data-sec-id="ch4_s4" data-search="အိုလီဂိုပိုလီ (oligopoly) နှင့် တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက် ၁။ oligopoly — ရောင်းသူအနည်းငယ်သာပါဝင်ပြီး pure oligopoly (တစ်သားတည်းကုန်စည်) နှင့် differentiated oligopoly (ကွဲပြားခြားနားသောကုန်စည် — ရေခဲသေတ္တာ၊ tv၊ ကား) ဟူ၍ ၂ မျိုးရှိသည်။ ၂။ oligopoly အင်္ဂါရပ် ၆ ချက် — (က) အပြန်အလှန်မှီခိုခြင်း (interdependence) (ခ) သတ်မှတ်ဆုံးဖြတ်၍မရသော ဝယ်လိုအားမျဉ်းကွေး (indeterminate demand curve) (ဂ) အရောင်းစရိတ်အရေးပါမှု (ဃ) အုပ်စုလိုက်ပြုမူဆောင်ရွက်ခြင်း (င) ဈေးနှုန်းယှဉ်ပြိုင်မှုမရှိခြင်း (no price competition) (စ) လုပ်ငန်းအရွယ်အစားမတူညီမှု။ ၃။ monopolistic competition — လုပ်ငန်းအရေအတွက်များပြားခြင်း၊ ထုတ်ကုန်ပစ္စည်းကွဲပြားခြင်း (ဥပမာ — ကိုကာကိုလာ၊ ပက်ပ်စီ)၊ လွတ်လပ်စွာဝင်ထွက်နိုင်ခြင်း၊ တစ်ဦးချင်းဈေးနှုန်းသတ်မှတ်ခြင်း၊ အရောင်းစရိတ်များခြင်း၊ price &amp; non-price competition နှစ်မျိုးစလုံးရှိခြင်း။ အခန်း (၄) objectives မှတ်စုများ ဈေးကွက်ပုံသဏ္ဌာန်များ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch4_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အိုလီဂိုပိုလီ (Oligopoly) နှင့် တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက်</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800">အခန်း (၄) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ Oligopoly — ရောင်းသူအနည်းငယ်သာပါဝင်ပြီး Pure Oligopoly (တစ်သားတည်းကုန်စည်) နှင့် Differentiated Oligopoly (ကွဲပြားခြားနားသောကုန်စည် — ရေခဲသေတ္တာ၊ TV၊ ကား) ဟူ၍ ၂ မျိုးရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ Oligopoly အင်္ဂါရပ် ၆ ချက် — (က) အပြန်အလှန်မှီခိုခြင်း (Interdependence) (ခ) သတ်မှတ်ဆုံးဖြတ်၍မရသော ဝယ်လိုအားမျဉ်းကွေး (Indeterminate Demand Curve) (ဂ) အရောင်းစရိတ်အရေးပါမှု (ဃ) အုပ်စုလိုက်ပြုမူဆောင်ရွက်ခြင်း (င) ဈေးနှုန်းယှဉ်ပြိုင်မှုမရှိခြင်း (No Price Competition) (စ) လုပ်ငန်းအရွယ်အစားမတူညီမှု။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ Monopolistic Competition — လုပ်ငန်းအရေအတွက်များပြားခြင်း၊ ထုတ်ကုန်ပစ္စည်းကွဲပြားခြင်း (ဥပမာ — ကိုကာကိုလာ၊ ပက်ပ်စီ)၊ လွတ်လပ်စွာဝင်ထွက်နိုင်ခြင်း၊ တစ်ဦးချင်းဈေးနှုန်းသတ်မှတ်ခြင်း၊ အရောင်းစရိတ်များခြင်း၊ Price &amp; Non-price Competition နှစ်မျိုးစလုံးရှိခြင်း။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-5" data-ch="5">
+          <div class="rounded-3xl border border-indigo-200 bg-indigo-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-700 text-white text-[11px] font-bold">အခန်း (၅)</span>
+                <span class="text-[11px] font-semibold text-indigo-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၅) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="5">0 / 7 ပြီး</span>
+              <a href="chapter5.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-indigo-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s1" data-search="စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် အဖွဲ့အစည်းများ ၁။ စီးပွားရေးလုပ်ငန်း (business) ဆိုသည်မှာ အမြတ်ရနိုင်မည့် ကုန်စည်နှင့် ဝန်ဆောင်မှုများကို ထုတ်လုပ်ဖြန့်ဖြူးရောင်းချခြင်းဖြစ်သည်။ ၂။ စီးပွားရေးအဖွဲ့အစည်း (business organization) ကို ပိုင်ဆိုင်မှုနှင့် ရည်ရွယ်ချက်အရ ပုဂ္ဂလိကကဏ္ဍ (private sector)၊ အစိုးရ/ပြည်သူ့ကဏ္ဍ (public sector) နှင့် အကျိုးအမြတ်မယူသော တတိယကဏ္ဍ (non-profit / third sector) ဟူ၍ ၃ မျိုးခွဲခြားနိုင်သည်။ ၃။ စီးပွားရေးလုပ်ငန်းတစ်ခု၏ အဓိကရည်မှန်းချက် (business goal) မှာ အမြတ်အများဆုံးရရှိရေး (profit maximization) နှင့် ရေရှည်တည်တံ့ဖွံ့ဖြိုးတိုးတက်ရေးဖြစ်သည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် အဖွဲ့အစည်းများ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စီးပွားရေးလုပ်ငန်း (Business) ဆိုသည်မှာ အမြတ်ရနိုင်မည့် ကုန်စည်နှင့် ဝန်ဆောင်မှုများကို ထုတ်လုပ်ဖြန့်ဖြူးရောင်းချခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ စီးပွားရေးအဖွဲ့အစည်း (Business Organization) ကို ပိုင်ဆိုင်မှုနှင့် ရည်ရွယ်ချက်အရ ပုဂ္ဂလိကကဏ္ဍ (Private Sector)၊ အစိုးရ/ပြည်သူ့ကဏ္ဍ (Public Sector) နှင့် အကျိုးအမြတ်မယူသော တတိယကဏ္ဍ (Non-Profit / Third Sector) ဟူ၍ ၃ မျိုးခွဲခြားနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ စီးပွားရေးလုပ်ငန်းတစ်ခု၏ အဓိကရည်မှန်းချက် (Business Goal) မှာ အမြတ်အများဆုံးရရှိရေး (Profit Maximization) နှင့် ရေရှည်တည်တံ့ဖွံ့ဖြိုးတိုးတက်ရေးဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s2" data-search="စီးပွားရေးလုပ်ငန်း ပိုင်ဆိုင်မှုပုံစံများ (forms of ownership) ၁။ တစ်ဦးတည်းပိုင်လုပ်ငန်း (sole proprietorship) — ပိုင်ရှင်တစ်ဦးတည်းက မတည်ရင်းနှီး၊ စီမံခန့်ခွဲပြီး အမြတ်အရှုံးအားလုံးကို တာဝန်ယူသည်။ တည်ထောင်ရန်လွယ်ကူသော်လည်း အကြွေးတာဝန်မှာ အကန့်အသတ်မရှိ (unlimited liability) ဖြစ်သည်။ ၂။ အစုစပ်လုပ်ငန်း (partnership) — ပုဂ္ဂိုလ်နှစ်ဦးနှင့်အထက် ပူးပေါင်းတည်ထောင်သောလုပ်ငန်းဖြစ်ပြီး အရင်းအနှီးနှင့် ကျွမ်းကျင်မှု ပိုမိုစုစည်းနိုင်သော်လည်း အချင်းချင်းသဘောထားကွဲလွဲနိုင်သည်။ ၃။ ကုမ္ပဏီ/ကော်ပိုရေးရှင်း (corporation/company) — ဥပဒေအရ သီးခြားတည်ရှိသော အဖွဲ့အစည်းဖြစ်ပြီး အစုရှယ်ယာရှင်များ၏ တာဝန်မှာ ထည့်ဝင်ထားသောရှယ်ယာပမာဏအထိသာ ကန့်သတ်ထားသည် (limited liability)။ ၄။ ဖက်စပ်လုပ်ငန်း (joint venture) — ပြည်တွင်း/ပြည်ပ လုပ်ငန်းနှစ်ခုနှင့်အထက် ပူးပေါင်း၍ သီးခြားရည်မှန်းချက်တစ်ခုအတွက် အကျိုးတူဆောင်ရွက်သောလုပ်ငန်းဖြစ်သည်။ ၅။ သမဝါယမလုပ်ငန်း (cooperative) — အဖွဲ့ဝင်များ၏ ဘုံအကျိုးစီးပွားအတွက် ဒီမိုကရေစီနည်းကျ စုပေါင်းပိုင်ဆိုင်စီမံခန့်ခွဲသော အဖွဲ့အစည်းဖြစ်သည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးလုပ်ငန်း ပိုင်ဆိုင်မှုပုံစံများ (Forms of Ownership)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ တစ်ဦးတည်းပိုင်လုပ်ငန်း (Sole Proprietorship) — ပိုင်ရှင်တစ်ဦးတည်းက မတည်ရင်းနှီး၊ စီမံခန့်ခွဲပြီး အမြတ်အရှုံးအားလုံးကို တာဝန်ယူသည်။ တည်ထောင်ရန်လွယ်ကူသော်လည်း အကြွေးတာဝန်မှာ အကန့်အသတ်မရှိ (Unlimited Liability) ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အစုစပ်လုပ်ငန်း (Partnership) — ပုဂ္ဂိုလ်နှစ်ဦးနှင့်အထက် ပူးပေါင်းတည်ထောင်သောလုပ်ငန်းဖြစ်ပြီး အရင်းအနှီးနှင့် ကျွမ်းကျင်မှု ပိုမိုစုစည်းနိုင်သော်လည်း အချင်းချင်းသဘောထားကွဲလွဲနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ကုမ္ပဏီ/ကော်ပိုရေးရှင်း (Corporation/Company) — ဥပဒေအရ သီးခြားတည်ရှိသော အဖွဲ့အစည်းဖြစ်ပြီး အစုရှယ်ယာရှင်များ၏ တာဝန်မှာ ထည့်ဝင်ထားသောရှယ်ယာပမာဏအထိသာ ကန့်သတ်ထားသည် (Limited Liability)။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဖက်စပ်လုပ်ငန်း (Joint Venture) — ပြည်တွင်း/ပြည်ပ လုပ်ငန်းနှစ်ခုနှင့်အထက် ပူးပေါင်း၍ သီးခြားရည်မှန်းချက်တစ်ခုအတွက် အကျိုးတူဆောင်ရွက်သောလုပ်ငန်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ သမဝါယမလုပ်ငန်း (Cooperative) — အဖွဲ့ဝင်များ၏ ဘုံအကျိုးစီးပွားအတွက် ဒီမိုကရေစီနည်းကျ စုပေါင်းပိုင်ဆိုင်စီမံခန့်ခွဲသော အဖွဲ့အစည်းဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s3" data-search="စီးပွားရေးလုပ်ငန်း အမျိုးအစားများ (types of business) ၁။ ကုန်ထုတ်လုပ်မှုလုပ်ငန်း (production) — အခြေခံ/မူလထုတ်လုပ်မှု (primary: စိုက်ပျိုးရေး၊ မွေးမြူရေး၊ သတ္တုတူးဖော်ရေး)၊ ဒုတိယအဆင့်ထုတ်လုပ်မှု (secondary: စက်မှုကုန်ချောထုတ်လုပ်ခြင်း) နှင့် တတိယအဆင့် (tertiary: ကုန်သွယ်ရေးနှင့် ဝန်ဆောင်မှု) ဟူ၍ ခွဲခြားနိုင်သည်။ ၂။ ဖြန့်ဖြူးရေးလုပ်ငန်း (distribution) — လက်ကားရောင်းဝယ်ရေး (wholesale) နှင့် လက်လီရောင်းဝယ်ရေး (retail) တို့ဖြင့် ထုတ်လုပ်သူမှ စားသုံးသူထံ ကုန်စည်ရောက်ရှိအောင် ဆောင်ရွက်သည်။ ၃။ ဝန်ဆောင်မှုလုပ်ငန်း (services) — ဘဏ်လုပ်ငန်း၊ အာမခံ၊ သယ်ယူပို့ဆောင်ရေး၊ ဆက်သွယ်ရေး၊ ပညာရေး၊ ကျန်းမာရေးနှင့် ခရီးသွားလာရေး စသည့် လုပ်ငန်းများဖြစ်သည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးလုပ်ငန်း အမျိုးအစားများ (Types of Business)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ကုန်ထုတ်လုပ်မှုလုပ်ငန်း (Production) — အခြေခံ/မူလထုတ်လုပ်မှု (Primary: စိုက်ပျိုးရေး၊ မွေးမြူရေး၊ သတ္တုတူးဖော်ရေး)၊ ဒုတိယအဆင့်ထုတ်လုပ်မှု (Secondary: စက်မှုကုန်ချောထုတ်လုပ်ခြင်း) နှင့် တတိယအဆင့် (Tertiary: ကုန်သွယ်ရေးနှင့် ဝန်ဆောင်မှု) ဟူ၍ ခွဲခြားနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဖြန့်ဖြူးရေးလုပ်ငန်း (Distribution) — လက်ကားရောင်းဝယ်ရေး (Wholesale) နှင့် လက်လီရောင်းဝယ်ရေး (Retail) တို့ဖြင့် ထုတ်လုပ်သူမှ စားသုံးသူထံ ကုန်စည်ရောက်ရှိအောင် ဆောင်ရွက်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ဝန်ဆောင်မှုလုပ်ငန်း (Services) — ဘဏ်လုပ်ငန်း၊ အာမခံ၊ သယ်ယူပို့ဆောင်ရေး၊ ဆက်သွယ်ရေး၊ ပညာရေး၊ ကျန်းမာရေးနှင့် ခရီးသွားလာရေး စသည့် လုပ်ငန်းများဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s4" data-search="စီမံကိန်းရေးဆွဲခြင်း (planning) ၁။ စီမံကိန်းရေးဆွဲခြင်းဆိုသည်မှာ အနာဂတ်တွင် ရောက်ရှိလိုသော ရည်မှန်းချက်များနှင့် ယင်းရည်မှန်းချက်များ အောင်မြင်စေရန် ဆောင်ရွက်မည့် လုပ်ငန်းစဉ်များကို ကြိုတင်သတ်မှတ်ခြင်းဖြစ်သည်။ ၂။ စီမံကိန်းရေးဆွဲခြင်း အဆင့် (၅) ဆင့်မှာ (၁) မဟာဗျူဟာဖော်ဆောင်ခြင်း (develop strategy) (၂) မဟာဗျူဟာကို ဘာသာပြန်ခြင်း (translate strategy) (၃) လုပ်ငန်းလည်ပတ်မှု စီမံကိန်းရေးဆွဲခြင်း (plan operations) (၄) အကောင်အထည်ဖော်ခြင်း (execute) (၅) စောင့်ကြည့်အကဲဖြတ်ခြင်းနှင့် သင်ယူခြင်း (monitoring &amp; learning) တို့ဖြစ်သည်။ ၃။ တစ်ကြိမ်သုံးစီမံကိန်း (single-use plans) တွင် ပရိုဂရမ် (program) နှင့် ပရောဂျက် (project) တို့ ပါဝင်သည်။ ၄။ အမြဲသုံးစီမံကိန်း (standing plans) တွင် မူဝါဒ (policy)၊ စည်းမျဉ်းစည်းကမ်း (rule) နှင့် လုပ်ထုံးလုပ်နည်း (procedure / sop) တို့ ပါဝင်သည်။ ၅။ အားသာချက် ၄ ချက် — လုပ်ငန်းဦးတည်ချက် ရှင်းလင်းစေခြင်း၊ ရင်းမြစ်များကို ထိရောက်စွာခွဲဝေအသုံးချနိုင်ခြင်း၊ မသေချာမှုနှင့် ဆုံးရှုံးနိုင်ခြေကို လျှော့ချနိုင်ခြင်း၊ ထိန်းချုပ်အကဲဖြတ်ရန် စံနှုန်းရရှိစေခြင်း။ ၆။ အားနည်းချက် ၃ ချက် — အချိန်နှင့် ကုန်ကျစရိတ်များပြားခြင်း၊ ပြောင်းလွယ်ပြင်လွယ်မရှိဘဲ တင်းကျပ်စေနိုင်ခြင်း (rigidity)၊ အနာဂတ်ခန့်မှန်းချက် လွဲချော်နိုင်ခြင်း။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီမံကိန်းရေးဆွဲခြင်း (Planning)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စီမံကိန်းရေးဆွဲခြင်းဆိုသည်မှာ အနာဂတ်တွင် ရောက်ရှိလိုသော ရည်မှန်းချက်များနှင့် ယင်းရည်မှန်းချက်များ အောင်မြင်စေရန် ဆောင်ရွက်မည့် လုပ်ငန်းစဉ်များကို ကြိုတင်သတ်မှတ်ခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ စီမံကိန်းရေးဆွဲခြင်း အဆင့် (၅) ဆင့်မှာ (၁) မဟာဗျူဟာဖော်ဆောင်ခြင်း (Develop Strategy) (၂) မဟာဗျူဟာကို ဘာသာပြန်ခြင်း (Translate Strategy) (၃) လုပ်ငန်းလည်ပတ်မှု စီမံကိန်းရေးဆွဲခြင်း (Plan Operations) (၄) အကောင်အထည်ဖော်ခြင်း (Execute) (၅) စောင့်ကြည့်အကဲဖြတ်ခြင်းနှင့် သင်ယူခြင်း (Monitoring &amp; Learning) တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ တစ်ကြိမ်သုံးစီမံကိန်း (Single-Use Plans) တွင် ပရိုဂရမ် (Program) နှင့် ပရောဂျက် (Project) တို့ ပါဝင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ အမြဲသုံးစီမံကိန်း (Standing Plans) တွင် မူဝါဒ (Policy)၊ စည်းမျဉ်းစည်းကမ်း (Rule) နှင့် လုပ်ထုံးလုပ်နည်း (Procedure / SOP) တို့ ပါဝင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ အားသာချက် ၄ ချက် — လုပ်ငန်းဦးတည်ချက် ရှင်းလင်းစေခြင်း၊ ရင်းမြစ်များကို ထိရောက်စွာခွဲဝေအသုံးချနိုင်ခြင်း၊ မသေချာမှုနှင့် ဆုံးရှုံးနိုင်ခြေကို လျှော့ချနိုင်ခြင်း၊ ထိန်းချုပ်အကဲဖြတ်ရန် စံနှုန်းရရှိစေခြင်း။</li><li class="text-sm text-slate-700 myanmar-leading">၆။ အားနည်းချက် ၃ ချက် — အချိန်နှင့် ကုန်ကျစရိတ်များပြားခြင်း၊ ပြောင်းလွယ်ပြင်လွယ်မရှိဘဲ တင်းကျပ်စေနိုင်ခြင်း (Rigidity)၊ အနာဂတ်ခန့်မှန်းချက် လွဲချော်နိုင်ခြင်း။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s5" data-search="ဖွဲ့စည်းဆောင်ရွက်ခြင်း (organizing) နှင့် ဌာနခွဲခြင်းပုံစံ ၅ မျိုး ၁။ လုပ်ငန်းတာဝန်အလိုက် ဌာနခွဲခြင်း (functional structure) — ထုတ်လုပ်မှု၊ ဈေးကွက်၊ ဘဏ္ဍာရေး၊ လူ့စွမ်းအား စသဖြင့် ကျွမ်းကျင်မှုအလိုက် ခွဲခြားသည်။ ကျွမ်းကျင်မှုတိုးတက်သော်လည်း ဌာနအချင်းချင်း ပူးပေါင်းဆောင်ရွက်မှု အားနည်းနိုင်သည်။ ၂။ အုပ်စု/ဒေသ/ထုတ်ကုန်အလိုက် ဌာနခွဲခြင်း (divisional structure) — ထုတ်ကုန်၊ ဖောက်သည် သို့မဟုတ် ဒေသအလိုက် ခွဲခြားသည်။ ဈေးကွက်ပြောင်းလဲမှုကို လျင်မြန်စွာတုံ့ပြန်နိုင်သော်လည်း ဌာနများထပ်နေ၍ ကုန်ကျစရိတ်မြင့်သည်။ ၃။ မက်ထရစ်ပုံစံ (matrix structure) — functional နှင့် divisional/project ပုံစံနှစ်မျိုးကို ပေါင်းစပ်ထားသည်။ ရင်းမြစ်အသုံးချမှုထိရောက်သော်လည်း ဝန်ထမ်းများ အထက်လူကြီးနှစ်ဦးထံ အစီရင်ခံရသဖြင့် အမိန့်ပေးမှုရှုပ်ထွေးနိုင်သည်။ ၄။ အဖွဲ့လိုက်ပုံစံ (team structure) — လုပ်ငန်းတာဝန်အမျိုးမျိုးမှ ဝန်ထမ်းများပါဝင်သော အဖွဲ့ငယ်များဖြင့် ပူးပေါင်းလုပ်ဆောင်သည်။ တီထွင်ဖန်တီးမှုနှင့် ဆုံးဖြတ်ချက်ချမြန်ဆန်သည်။ ၅။ ကွန်ရက်/ပကတိမဟုတ်သောပုံစံ (virtual network structure) — အဓိကလုပ်ငန်းကိုသာ ဗဟိုကထိန်းချုပ်ပြီး ကျန်လုပ်ငန်းများကို ပြင်ပကုမ္ပဏီများ (outsourcing) နှင့် ကွန်ရက်ချိတ်ဆက်ဆောင်ရွက်သည်။ ပြောင်းလွယ်ပြင်လွယ်အရှိဆုံးဖြစ်သည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s5">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဖွဲ့စည်းဆောင်ရွက်ခြင်း (Organizing) နှင့် ဌာနခွဲခြင်းပုံစံ ၅ မျိုး</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၅</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ လုပ်ငန်းတာဝန်အလိုက် ဌာနခွဲခြင်း (Functional Structure) — ထုတ်လုပ်မှု၊ ဈေးကွက်၊ ဘဏ္ဍာရေး၊ လူ့စွမ်းအား စသဖြင့် ကျွမ်းကျင်မှုအလိုက် ခွဲခြားသည်။ ကျွမ်းကျင်မှုတိုးတက်သော်လည်း ဌာနအချင်းချင်း ပူးပေါင်းဆောင်ရွက်မှု အားနည်းနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အုပ်စု/ဒေသ/ထုတ်ကုန်အလိုက် ဌာနခွဲခြင်း (Divisional Structure) — ထုတ်ကုန်၊ ဖောက်သည် သို့မဟုတ် ဒေသအလိုက် ခွဲခြားသည်။ ဈေးကွက်ပြောင်းလဲမှုကို လျင်မြန်စွာတုံ့ပြန်နိုင်သော်လည်း ဌာနများထပ်နေ၍ ကုန်ကျစရိတ်မြင့်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ မက်ထရစ်ပုံစံ (Matrix Structure) — Functional နှင့် Divisional/Project ပုံစံနှစ်မျိုးကို ပေါင်းစပ်ထားသည်။ ရင်းမြစ်အသုံးချမှုထိရောက်သော်လည်း ဝန်ထမ်းများ အထက်လူကြီးနှစ်ဦးထံ အစီရင်ခံရသဖြင့် အမိန့်ပေးမှုရှုပ်ထွေးနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ အဖွဲ့လိုက်ပုံစံ (Team Structure) — လုပ်ငန်းတာဝန်အမျိုးမျိုးမှ ဝန်ထမ်းများပါဝင်သော အဖွဲ့ငယ်များဖြင့် ပူးပေါင်းလုပ်ဆောင်သည်။ တီထွင်ဖန်တီးမှုနှင့် ဆုံးဖြတ်ချက်ချမြန်ဆန်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ကွန်ရက်/ပကတိမဟုတ်သောပုံစံ (Virtual Network Structure) — အဓိကလုပ်ငန်းကိုသာ ဗဟိုကထိန်းချုပ်ပြီး ကျန်လုပ်ငန်းများကို ပြင်ပကုမ္ပဏီများ (Outsourcing) နှင့် ကွန်ရက်ချိတ်ဆက်ဆောင်ရွက်သည်။ ပြောင်းလွယ်ပြင်လွယ်အရှိဆုံးဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s6" data-search="ဦးဆောင်ခြင်း (leading) နှင့် ခေါင်းဆောင်မှုသီအိုရီများ ၁။ ဦးဆောင်ခြင်း၏ အဓိကအစိတ်အပိုင်း ၃ ရပ်မှာ လူပုဂ္ဂိုလ်များ (people)၊ လွှမ်းမိုးနိုင်စွမ်း (influence) နှင့် ရည်မှန်းချက်ပန်းတိုင် (goal) တို့ဖြစ်သည်။ ၂။ ခေါင်းဆောင်ကောင်း၏ ကိုယ်ရည်ကိုယ်သွေးအုပ်စု ၆ မျိုး (trait theory) — ရုပ်ပိုင်းဆိုင်ရာအရည်အချင်း၊ ဉာဏ်ရည်ဉာဏ်သွေး၊ ကိုယ်ရည်ကိုယ်သွေး၊ လုပ်ငန်းဆိုင်ရာစွမ်းရည်၊ လူမှုဆက်ဆံရေးစွမ်းရည်နှင့် ကိုယ်ကျင့်တရားဆိုင်ရာအရည်အချင်းတို့ဖြစ်သည်။ ၃။ အပြုအမူဆိုင်ရာသီအိုရီ (behavioral theories — ohio state &amp; michigan) — လုပ်ငန်းအဓိကထားသော အပြုအမူ (task-oriented / initiating structure) နှင့် လူသားဆက်ဆံရေးအဓိကထားသော အပြုအမူ (people-oriented / consideration) ဟူ၍ နှစ်မျိုးခွဲခြားသည်။ ၄။ hersey &amp; blanchard ၏ အခြေအနေလိုက်ခေါင်းဆောင်မှုသီအိုရီ (situational leadership) — ဝန်ထမ်းများ၏ အသင့်ဖြစ်မှုအဆင့်အလိုက် ညွှန်ကြားခြင်း (telling)၊ ဆွဲဆောင်ရှင်းပြခြင်း (selling)၊ ပါဝင်ဆွေးနွေးစေခြင်း (participating) နှင့် တာဝန်လွှဲအပ်ခြင်း (delegating) ဟူ၍ ၄ မျိုးရှိသည်။ ၅။ fiedler ၏ အခြေအနေလိုက်သီအိုရီ (contingency model) — ခေါင်းဆောင်မှုအခြေအနေကို (၁) အာဏာ (position power) (၂) လုပ်ငန်းဖွဲ့စည်းပုံရှင်းလင်းမှု (task structure) (၃) ခေါင်းဆောင်နှင့်အဖွဲ့သား ဆက်ဆံရေး (leader-member relationship) ဟူသော အချက် ၃ ချက်ဖြင့် တိုင်းတာသည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s6">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဦးဆောင်ခြင်း (Leading) နှင့် ခေါင်းဆောင်မှုသီအိုရီများ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၆</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဦးဆောင်ခြင်း၏ အဓိကအစိတ်အပိုင်း ၃ ရပ်မှာ လူပုဂ္ဂိုလ်များ (People)၊ လွှမ်းမိုးနိုင်စွမ်း (Influence) နှင့် ရည်မှန်းချက်ပန်းတိုင် (Goal) တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ခေါင်းဆောင်ကောင်း၏ ကိုယ်ရည်ကိုယ်သွေးအုပ်စု ၆ မျိုး (Trait Theory) — ရုပ်ပိုင်းဆိုင်ရာအရည်အချင်း၊ ဉာဏ်ရည်ဉာဏ်သွေး၊ ကိုယ်ရည်ကိုယ်သွေး၊ လုပ်ငန်းဆိုင်ရာစွမ်းရည်၊ လူမှုဆက်ဆံရေးစွမ်းရည်နှင့် ကိုယ်ကျင့်တရားဆိုင်ရာအရည်အချင်းတို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အပြုအမူဆိုင်ရာသီအိုရီ (Behavioral Theories — Ohio State &amp; Michigan) — လုပ်ငန်းအဓိကထားသော အပြုအမူ (Task-oriented / Initiating Structure) နှင့် လူသားဆက်ဆံရေးအဓိကထားသော အပြုအမူ (People-oriented / Consideration) ဟူ၍ နှစ်မျိုးခွဲခြားသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ Hersey &amp; Blanchard ၏ အခြေအနေလိုက်ခေါင်းဆောင်မှုသီအိုရီ (Situational Leadership) — ဝန်ထမ်းများ၏ အသင့်ဖြစ်မှုအဆင့်အလိုက် ညွှန်ကြားခြင်း (Telling)၊ ဆွဲဆောင်ရှင်းပြခြင်း (Selling)၊ ပါဝင်ဆွေးနွေးစေခြင်း (Participating) နှင့် တာဝန်လွှဲအပ်ခြင်း (Delegating) ဟူ၍ ၄ မျိုးရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ Fiedler ၏ အခြေအနေလိုက်သီအိုရီ (Contingency Model) — ခေါင်းဆောင်မှုအခြေအနေကို (၁) အာဏာ (Position Power) (၂) လုပ်ငန်းဖွဲ့စည်းပုံရှင်းလင်းမှု (Task Structure) (၃) ခေါင်းဆောင်နှင့်အဖွဲ့သား ဆက်ဆံရေး (Leader-Member Relationship) ဟူသော အချက် ၃ ချက်ဖြင့် တိုင်းတာသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="5" data-sec-id="ch5_s7" data-search="ထိန်းချုပ်ခြင်း (controlling) နှင့် balanced scorecard ၁။ ထိန်းချုပ်ခြင်းဆိုသည်မှာ လက်တွေ့လုပ်ဆောင်ချက်များကို စံသတ်မှတ်ချက်များနှင့် နှိုင်းယှဉ်စစ်ဆေးပြီး ကွာဟချက်ရှိပါက ပြုပြင်တည့်မတ်ပေးသည့် စီမံခန့်ခွဲမှုလုပ်ငန်းစဉ်ဖြစ်သည်။ ၂။ balanced scorecard ရှုထောင့် (၄) ရပ်မှာ (၁) ဘဏ္ဍာရေးရှုထောင့် (financial: အသားတင်အမြတ် net income၊ ရင်းနှီးမြှုပ်နှံမှုအပေါ်ပြန်ရနှုန်း roi) (၂) ဖောက်သည်ရှုထောင့် (customer: 5-point စစ်တမ်းပျမ်းမျှရလဒ်) (၃) အတွင်းပိုင်းလုပ်ငန်းစဉ်ရှုထောင့် (internal business process) (၄) သင်ယူမှုနှင့် ဖွံ့ဖြိုးတိုးတက်မှုရှုထောင့် (learning &amp; growth) တို့ဖြစ်သည်။ အခန်း (၅) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု • ၁၅ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch5_s7">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ထိန်းချုပ်ခြင်း (Controlling) နှင့် Balanced Scorecard</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၅) • ၇</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ထိန်းချုပ်ခြင်းဆိုသည်မှာ လက်တွေ့လုပ်ဆောင်ချက်များကို စံသတ်မှတ်ချက်များနှင့် နှိုင်းယှဉ်စစ်ဆေးပြီး ကွာဟချက်ရှိပါက ပြုပြင်တည့်မတ်ပေးသည့် စီမံခန့်ခွဲမှုလုပ်ငန်းစဉ်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ Balanced Scorecard ရှုထောင့် (၄) ရပ်မှာ (၁) ဘဏ္ဍာရေးရှုထောင့် (Financial: အသားတင်အမြတ် Net Income၊ ရင်းနှီးမြှုပ်နှံမှုအပေါ်ပြန်ရနှုန်း ROI) (၂) ဖောက်သည်ရှုထောင့် (Customer: 5-point စစ်တမ်းပျမ်းမျှရလဒ်) (၃) အတွင်းပိုင်းလုပ်ငန်းစဉ်ရှုထောင့် (Internal Business Process) (၄) သင်ယူမှုနှင့် ဖွံ့ဖြိုးတိုးတက်မှုရှုထောင့် (Learning &amp; Growth) တို့ဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-6" data-ch="6">
+          <div class="rounded-3xl border border-indigo-200 bg-indigo-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-700 text-white text-[11px] font-bold">အခန်း (၆)</span>
+                <span class="text-[11px] font-semibold text-indigo-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၆) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="6">0 / 5 ပြီး</span>
+              <a href="chapter6.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-indigo-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="6" data-sec-id="ch6_s1" data-search="ကုန်ထုတ်လုပ်မှုနှင့် ဝန်ဆောင်မှုစီမံခန့်ခွဲမှု (production &amp; operations) ၁။ ထုတ်လုပ်မှုနှင့် လုပ်ငန်းလည်ပတ်မှုစီမံခန့်ခွဲမှုဆိုသည်မှာ သွင်းအားစုများ (inputs) ကို စားသုံးသူများအသုံးပြုနိုင်မည့် ကုန်စည်နှင့် ဝန်ဆောင်မှု (outputs) များအဖြစ် ပြောင်းလဲထုတ်လုပ်သော လုပ်ငန်းစဉ် (transformation process) ကို စီမံခန့်ခွဲခြင်းဖြစ်သည်။ ၂။ ထောက်ပံ့ရေးကွင်းဆက် (supply chain) တွင် ကုန်ကြမ်းပေးသွင်းသူမှ ထုတ်လုပ်သူ၊ ဖြန့်ဖြူးသူ၊ လက်လီရောင်းချသူနှင့် နောက်ဆုံးစားသုံးသူအထိ စီးဆင်းမှုအားလုံး ပါဝင်သည်။ အခန်း (၆) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch6_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ကုန်ထုတ်လုပ်မှုနှင့် ဝန်ဆောင်မှုစီမံခန့်ခွဲမှု (Production &amp; Operations)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၆) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ထုတ်လုပ်မှုနှင့် လုပ်ငန်းလည်ပတ်မှုစီမံခန့်ခွဲမှုဆိုသည်မှာ သွင်းအားစုများ (Inputs) ကို စားသုံးသူများအသုံးပြုနိုင်မည့် ကုန်စည်နှင့် ဝန်ဆောင်မှု (Outputs) များအဖြစ် ပြောင်းလဲထုတ်လုပ်သော လုပ်ငန်းစဉ် (Transformation Process) ကို စီမံခန့်ခွဲခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ထောက်ပံ့ရေးကွင်းဆက် (Supply Chain) တွင် ကုန်ကြမ်းပေးသွင်းသူမှ ထုတ်လုပ်သူ၊ ဖြန့်ဖြူးသူ၊ လက်လီရောင်းချသူနှင့် နောက်ဆုံးစားသုံးသူအထိ စီးဆင်းမှုအားလုံး ပါဝင်သည်။</li>
+                  </ul>
+                  
+    <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+      <table class="w-full border-collapse text-left bg-white min-w-[480px]">
+        <thead><tr><th class="px-3.5 py-2.5 text-left text-xs font-bold text-slate-700 bg-slate-100 border-b border-slate-200">နှိုင်းယှဉ်ချက်</th><th class="px-3.5 py-2.5 text-left text-xs font-bold text-slate-700 bg-slate-100 border-b border-slate-200">ကုန်စည် (Goods)</th><th class="px-3.5 py-2.5 text-left text-xs font-bold text-slate-700 bg-slate-100 border-b border-slate-200">ဝန်ဆောင်မှု (Services)</th></tr></thead>
+        <tbody><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ထိတွေ့နိုင်မှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">မြင်နိုင်၊ ထိတွေ့ကိုင်တွယ်နိုင်သည် (Tangible)</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">မမြင်နိုင်၊ မထိတွေ့နိုင်ပါ (Intangible)</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">သိုလှောင်နိုင်မှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">သိုလှောင်သိမ်းဆည်းထားနိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">သိုလှောင်ထား၍ မရပါ</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ထုတ်လုပ်ခြင်းနှင့် သုံးစွဲခြင်း</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">အချိန်ခြားပြီး သုံးစွဲနိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">တစ်ပြိုင်နက်တည်း ဖြစ်ပေါ်သည်</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ပိုင်ဆိုင်မှုလွှဲပြောင်းခြင်း</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ပိုင်ဆိုင်မှု လွှဲပြောင်းပေးနိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ပိုင်ဆိုင်မှု မလွှဲပြောင်းနိုင်ပါ</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ဖောက်သည်ပါဝင်မှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ထုတ်လုပ်ရာတွင် ဖောက်သည်ပါဝင်မှုနည်းသည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ဖောက်သည်ပါဝင်မှု များပြားသည်</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">အရည်အသွေးတိုင်းတာမှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">အရေအတွက်/စံနှုန်းဖြင့် တိကျစွာတိုင်းတာနိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ခံစားချက်အပေါ်မူတည်၍ တိုင်းတာရခက်သည်</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ပြန်လည်ပြုပြင်နိုင်မှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ချို့ယွင်းချက်ကို ပြန်ပြင်/လဲလှယ်နိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ပြန်လည်ပြင်ဆင်၍ မရသလောက်ဖြစ်သည်</td></tr><tr class="hover:bg-slate-50/70 transition"><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">သယ်ယူပို့ဆောင်မှု</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">တစ်နေရာမှ တစ်နေရာသို့ ပို့ဆောင်နိုင်သည်</td><td class="px-3.5 py-2.5 text-xs sm:text-sm text-slate-700 border-b border-slate-100 align-top myanmar-leading">ဝန်ဆောင်မှုပေးသူနှင့် လက်ခံသူ တွေ့ဆုံရသည်</td></tr></tbody>
+      </table>
+    </div>
+    
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="6" data-sec-id="ch6_s2" data-search="ဈေးကွက်ဖော်ဆောင်မှု စီမံခန့်ခွဲမှု (marketing management) ၁။ ဈေးကွက်အမြင်/ဦးတည်ချက် ၄ မျိုးမှာ ထုတ်လုပ်မှုဦးတည်ချက် (production orientation)၊ ထုတ်ကုန်ဦးတည်ချက် (product orientation)၊ အရောင်းဦးတည်ချက် (sales orientation) နှင့် ဈေးကွက်ဦးတည်ချက် (marketing orientation) တို့ဖြစ်သည်။ ၂။ အရောင်း (selling) သည် ရှိပြီးသားကုန်စည်ကို ရောင်းချနိုင်ရန် အာရုံစိုက်ပြီး ဈေးကွက်ဖော်ဆောင်မှု (marketing) သည် စားသုံးသူ၏ လိုအပ်ချက်နှင့် စိတ်ကျေနပ်မှုကို အခြေခံသည်။ ၃။ stp လုပ်ငန်းစဉ်မှာ ဈေးကွက်အစိတ်အပိုင်းခွဲခြင်း (segmentation)၊ ပစ်မှတ်ဈေးကွက်ရွေးချယ်ခြင်း (targeting) နှင့် နေရာယူရပ်တည်ခြင်း (positioning) တို့ဖြစ်သည်။ ၄။ ဈေးကွက်ပေါင်းစပ်မှု 4ps — ထုတ်ကုန် (product)၊ ဈေးနှုန်း (price: skimming ဈေးမြင့်စတင်ခြင်း / penetration ဈေးနိမ့်ထိုးဖောက်ခြင်း)၊ မြှင့်တင်ကြော်ငြာခြင်း (promotion) နှင့် ဖြန့်ဖြူးရာနေရာ (place/distribution)။ အခန်း (၆) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch6_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဈေးကွက်ဖော်ဆောင်မှု စီမံခန့်ခွဲမှု (Marketing Management)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၆) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဈေးကွက်အမြင်/ဦးတည်ချက် ၄ မျိုးမှာ ထုတ်လုပ်မှုဦးတည်ချက် (Production Orientation)၊ ထုတ်ကုန်ဦးတည်ချက် (Product Orientation)၊ အရောင်းဦးတည်ချက် (Sales Orientation) နှင့် ဈေးကွက်ဦးတည်ချက် (Marketing Orientation) တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အရောင်း (Selling) သည် ရှိပြီးသားကုန်စည်ကို ရောင်းချနိုင်ရန် အာရုံစိုက်ပြီး ဈေးကွက်ဖော်ဆောင်မှု (Marketing) သည် စားသုံးသူ၏ လိုအပ်ချက်နှင့် စိတ်ကျေနပ်မှုကို အခြေခံသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ STP လုပ်ငန်းစဉ်မှာ ဈေးကွက်အစိတ်အပိုင်းခွဲခြင်း (Segmentation)၊ ပစ်မှတ်ဈေးကွက်ရွေးချယ်ခြင်း (Targeting) နှင့် နေရာယူရပ်တည်ခြင်း (Positioning) တို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဈေးကွက်ပေါင်းစပ်မှု 4Ps — ထုတ်ကုန် (Product)၊ ဈေးနှုန်း (Price: Skimming ဈေးမြင့်စတင်ခြင်း / Penetration ဈေးနိမ့်ထိုးဖောက်ခြင်း)၊ မြှင့်တင်ကြော်ငြာခြင်း (Promotion) နှင့် ဖြန့်ဖြူးရာနေရာ (Place/Distribution)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="6" data-sec-id="ch6_s3" data-search="စာရင်းကိုင်နှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု (accounting &amp; financial management) ၁။ ဘဏ္ဍာရေးစာရင်းကိုင် (financial accounting) သည် ပြင်ပအသုံးပြုသူများ (ရင်းနှီးမြှုပ်နှံသူ၊ အစိုးရ၊ ဘဏ်) အတွက်ဖြစ်ပြီး စီမံခန့်ခွဲမှုစာရင်းကိုင် (management accounting) သည် လုပ်ငန်းအတွင်း ဆုံးဖြတ်ချက်ချရန်အတွက်ဖြစ်သည်။ ၂။ စီးပွားရေးလုပ်ငန်းများသည် နှစ်ဖက်သွင်းစာရင်းကိုင်စနစ် (double entry) ကို အသုံးပြုပြီး အစိုးရဌာနအချို့တွင် တစ်ဖက်သွင်းစနစ် (single entry) ကို အသုံးပြုသည်။ ၃။ အဓိက ဘဏ္ဍာရေးရှင်းတမ်း ၃ မျိုး — အမြတ်အရှုံးရှင်းတမ်း (income statement)၊ လက်ကျန်ရှင်းတမ်း (balance sheet: current/fixed assets, current/long-term liabilities, owner&#x27;s capital) နှင့် ငွေသားစီးဆင်းမှုရှင်းတမ်း (cash flow statement: operating, investing, financing)။ ၄။ ဘဏ္ဍာရေးဆုံးဖြတ်ချက် ၃ ရပ် — ရင်းနှီးမြှုပ်နှံမှုဆုံးဖြတ်ချက် (investment decision)၊ ငွေကြေးရှာဖွေမှုဆုံးဖြတ်ချက် (financing decision) နှင့် ပိုင်ဆိုင်မှုစီမံခန့်ခွဲမှုဆုံးဖြတ်ချက် (asset management decision)။ အခန်း (၆) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch6_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စာရင်းကိုင်နှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု (Accounting &amp; Financial Management)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၆) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဘဏ္ဍာရေးစာရင်းကိုင် (Financial Accounting) သည် ပြင်ပအသုံးပြုသူများ (ရင်းနှီးမြှုပ်နှံသူ၊ အစိုးရ၊ ဘဏ်) အတွက်ဖြစ်ပြီး စီမံခန့်ခွဲမှုစာရင်းကိုင် (Management Accounting) သည် လုပ်ငန်းအတွင်း ဆုံးဖြတ်ချက်ချရန်အတွက်ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ စီးပွားရေးလုပ်ငန်းများသည် နှစ်ဖက်သွင်းစာရင်းကိုင်စနစ် (Double Entry) ကို အသုံးပြုပြီး အစိုးရဌာနအချို့တွင် တစ်ဖက်သွင်းစနစ် (Single Entry) ကို အသုံးပြုသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အဓိက ဘဏ္ဍာရေးရှင်းတမ်း ၃ မျိုး — အမြတ်အရှုံးရှင်းတမ်း (Income Statement)၊ လက်ကျန်ရှင်းတမ်း (Balance Sheet: Current/Fixed Assets, Current/Long-term Liabilities, Owner&#x27;s Capital) နှင့် ငွေသားစီးဆင်းမှုရှင်းတမ်း (Cash Flow Statement: Operating, Investing, Financing)။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဘဏ္ဍာရေးဆုံးဖြတ်ချက် ၃ ရပ် — ရင်းနှီးမြှုပ်နှံမှုဆုံးဖြတ်ချက် (Investment Decision)၊ ငွေကြေးရှာဖွေမှုဆုံးဖြတ်ချက် (Financing Decision) နှင့် ပိုင်ဆိုင်မှုစီမံခန့်ခွဲမှုဆုံးဖြတ်ချက် (Asset Management Decision)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="6" data-sec-id="ch6_s4" data-search="လူ့စွမ်းအားအရင်းအမြစ် စီမံခန့်ခွဲမှု (hrm) ၁။ ဝန်ထမ်းခေါ်ယူရွေးချယ်ခြင်းတွင် အတွင်းပိုင်းခေါ်ယူမှု (internal recruitment) နှင့် ပြင်ပခေါ်ယူမှု (external recruitment) ဟူ၍ နှစ်မျိုးရှိသည်။ ၂။ သင်တန်းပေးခြင်း (training) တွင် လုပ်ငန်းခွင်တွင်းလေ့ကျင့်ခြင်း (on-the-job training) နှင့် လုပ်ငန်းခွင်ပြင်ပလေ့ကျင့်ခြင်း (off-the-job training) တို့ပါဝင်ပြီး ရေရှည်စွမ်းရည်မြှင့်တင်မှုကို ဖွံ့ဖြိုးတိုးတက်စေခြင်း (development) ဟု ခေါ်သည်။ ၃။ လုပ်ငန်းစွမ်းဆောင်ရည်အကဲဖြတ်ခြင်း (performance appraisal) နှင့် လစာ/အကျိုးခံစားခွင့်စီမံခန့်ခွဲမှု (compensation management) တို့သည် ဝန်ထမ်းများ စိတ်အားတက်ကြွစွာ အလုပ်လုပ်စေရန် အရေးကြီးသည်။ အခန်း (၆) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch6_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">လူ့စွမ်းအားအရင်းအမြစ် စီမံခန့်ခွဲမှု (HRM)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၆) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဝန်ထမ်းခေါ်ယူရွေးချယ်ခြင်းတွင် အတွင်းပိုင်းခေါ်ယူမှု (Internal Recruitment) နှင့် ပြင်ပခေါ်ယူမှု (External Recruitment) ဟူ၍ နှစ်မျိုးရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ သင်တန်းပေးခြင်း (Training) တွင် လုပ်ငန်းခွင်တွင်းလေ့ကျင့်ခြင်း (On-the-job Training) နှင့် လုပ်ငန်းခွင်ပြင်ပလေ့ကျင့်ခြင်း (Off-the-job Training) တို့ပါဝင်ပြီး ရေရှည်စွမ်းရည်မြှင့်တင်မှုကို ဖွံ့ဖြိုးတိုးတက်စေခြင်း (Development) ဟု ခေါ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ လုပ်ငန်းစွမ်းဆောင်ရည်အကဲဖြတ်ခြင်း (Performance Appraisal) နှင့် လစာ/အကျိုးခံစားခွင့်စီမံခန့်ခွဲမှု (Compensation Management) တို့သည် ဝန်ထမ်းများ စိတ်အားတက်ကြွစွာ အလုပ်လုပ်စေရန် အရေးကြီးသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="6" data-sec-id="ch6_s5" data-search="အသေးစားစီးပွားရေးလုပ်ငန်း စီမံခန့်ခွဲမှု (small business management) ၁။ မြန်မာနိုင်ငံ ၂၀၁၁ ပုဂ္ဂလိကစက်မှုလုပ်ငန်းဥပဒေအရ အလုပ်သမား ၅၀ ဦးအောက်နှင့် ရင်းနှီးမြှုပ်နှံမှု ကျပ် ၁ သန်းအောက်ရှိသော လုပ်ငန်းများကို အသေးစားလုပ်ငန်းဟု သတ်မှတ်သည်။ ၂။ အသေးစားလုပ်ငန်း စတင်ရသည့် အကြောင်းရင်း ၆ ချက် — လွတ်လပ်စွာလုပ်ကိုင်လိုခြင်း၊ ဝင်ငွေပိုမိုရရှိလိုခြင်း၊ မိမိစိတ်ကူးကို အကောင်အထည်ဖော်လိုခြင်း၊ မိသားစုလုပ်ငန်းဆက်ခံခြင်း၊ အလုပ်အကိုင်အခွင့်အလမ်းရှာဖွေခြင်းနှင့် လူမှုအကျိုးပြုလိုခြင်းတို့ဖြစ်သည်။ ၃။ တီထွင်ဖန်တီးမှုနှင့် ဆန်းသစ်တီထွင်မှု အဆင့် (၇) ဆင့် — ပြင်ဆင်ခြင်း (preparation)၊ စုံစမ်းလေ့လာခြင်း (investigation)၊ ပြောင်းလဲခြင်း (transformation)၊ အချိန်ယူစဉ်းစားခြင်း (incubation)၊ ရုတ်တရက်အကြံရခြင်း (illumination)၊ စစ်ဆေးအတည်ပြုခြင်း (verification) နှင့် လက်တွေ့အကောင်အထည်ဖော်ခြင်း (implementation)။ ၄။ စီးပွားရေးပုံစံ (business model) အစိတ်အပိုင်း ၄ ရပ် — မဟာဗျူဟာ (strategy: mission, differentiation, target market, scope)၊ အရင်းအမြစ်များ (resources: core competency, key assets)၊ ဘဏ္ဍာရေး (financials: revenue streams, cost structure, financing) နှင့် လုပ်ငန်းလည်ပတ်မှု (operations: production, channels, key partners)။ အခန်း (၆) objectives မှတ်စုများ စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု • ၁၄ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch6_s5">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အသေးစားစီးပွားရေးလုပ်ငန်း စီမံခန့်ခွဲမှု (Small Business Management)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-800">အခန်း (၆) • ၅</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ မြန်မာနိုင်ငံ ၂၀၁၁ ပုဂ္ဂလိကစက်မှုလုပ်ငန်းဥပဒေအရ အလုပ်သမား ၅၀ ဦးအောက်နှင့် ရင်းနှီးမြှုပ်နှံမှု ကျပ် ၁ သန်းအောက်ရှိသော လုပ်ငန်းများကို အသေးစားလုပ်ငန်းဟု သတ်မှတ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အသေးစားလုပ်ငန်း စတင်ရသည့် အကြောင်းရင်း ၆ ချက် — လွတ်လပ်စွာလုပ်ကိုင်လိုခြင်း၊ ဝင်ငွေပိုမိုရရှိလိုခြင်း၊ မိမိစိတ်ကူးကို အကောင်အထည်ဖော်လိုခြင်း၊ မိသားစုလုပ်ငန်းဆက်ခံခြင်း၊ အလုပ်အကိုင်အခွင့်အလမ်းရှာဖွေခြင်းနှင့် လူမှုအကျိုးပြုလိုခြင်းတို့ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ တီထွင်ဖန်တီးမှုနှင့် ဆန်းသစ်တီထွင်မှု အဆင့် (၇) ဆင့် — ပြင်ဆင်ခြင်း (Preparation)၊ စုံစမ်းလေ့လာခြင်း (Investigation)၊ ပြောင်းလဲခြင်း (Transformation)၊ အချိန်ယူစဉ်းစားခြင်း (Incubation)၊ ရုတ်တရက်အကြံရခြင်း (Illumination)၊ စစ်ဆေးအတည်ပြုခြင်း (Verification) နှင့် လက်တွေ့အကောင်အထည်ဖော်ခြင်း (Implementation)။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ စီးပွားရေးပုံစံ (Business Model) အစိတ်အပိုင်း ၄ ရပ် — မဟာဗျူဟာ (Strategy: Mission, Differentiation, Target Market, Scope)၊ အရင်းအမြစ်များ (Resources: Core Competency, Key Assets)၊ ဘဏ္ဍာရေး (Financials: Revenue Streams, Cost Structure, Financing) နှင့် လုပ်ငန်းလည်ပတ်မှု (Operations: Production, Channels, Key Partners)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-7" data-ch="7">
+          <div class="rounded-3xl border border-amber-200 bg-amber-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-700 text-white text-[11px] font-bold">အခန်း (၇)</span>
+                <span class="text-[11px] font-semibold text-amber-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၇) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">စီးပွားရေးတိုးတက်မှု • ၈ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="7">0 / 4 ပြီး</span>
+              <a href="chapter7.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-amber-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="7" data-sec-id="ch7_s1" data-search="အမည်ခံ gdp၊ အမှန် gdp နှင့် စီးပွားရေးတိုးတက်မှုနှုန်း ၁။ အမည်ခံ gdp (nominal gdp) သည် လက်ရှိနှစ်ဈေးနှုန်းများ (current prices) ဖြင့် တွက်ချက်ထားသော ပြည်တွင်းထုတ်ကုန်တန်ဖိုးဖြစ်သည်။ ၂။ အမှန် gdp (real gdp) သည် အခြေခံနှစ်ဈေးနှုန်းများ (base-year/constant prices) ဖြင့် တွက်ချက်ထားသောကြောင့် ငွေကြေးဖောင်းပွမှုအကျိုးသက်ရောက်မှုကို ဖယ်ထုတ်ပြီး အမှန်တကယ်ထုတ်လုပ်မှုတိုးတက်ခြင်းကို တိုင်းတာနိုင်သည်။ ၃။ စီးပွားရေးတိုးတက်မှုနှုန်း (economic growth rate) = real gdp ၏ ရာခိုင်နှုန်းပြောင်းလဲမှုနှုန်း ဖြစ်သည်။ ၄။ gdp deflator = (nominal gdp ÷ real gdp) × 100 ဖြစ်ပြီး စားသုံးသူဈေးဆနှုန်း (cpi) ကို အသုံးပြု၍ ငွေကြေးဖောင်းပွမှုနှုန်း (inflation rate) ကို တွက်ချက်နိုင်သည်။ အခန်း (၇) objectives မှတ်စုများ စီးပွားရေးတိုးတက်မှု • ၈ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch7_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အမည်ခံ GDP၊ အမှန် GDP နှင့် စီးပွားရေးတိုးတက်မှုနှုန်း</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၇) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ အမည်ခံ GDP (Nominal GDP) သည် လက်ရှိနှစ်ဈေးနှုန်းများ (Current Prices) ဖြင့် တွက်ချက်ထားသော ပြည်တွင်းထုတ်ကုန်တန်ဖိုးဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ အမှန် GDP (Real GDP) သည် အခြေခံနှစ်ဈေးနှုန်းများ (Base-Year/Constant Prices) ဖြင့် တွက်ချက်ထားသောကြောင့် ငွေကြေးဖောင်းပွမှုအကျိုးသက်ရောက်မှုကို ဖယ်ထုတ်ပြီး အမှန်တကယ်ထုတ်လုပ်မှုတိုးတက်ခြင်းကို တိုင်းတာနိုင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ စီးပွားရေးတိုးတက်မှုနှုန်း (Economic Growth Rate) = Real GDP ၏ ရာခိုင်နှုန်းပြောင်းလဲမှုနှုန်း ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ GDP Deflator = (Nominal GDP ÷ Real GDP) × 100 ဖြစ်ပြီး စားသုံးသူဈေးဆနှုန်း (CPI) ကို အသုံးပြု၍ ငွေကြေးဖောင်းပွမှုနှုန်း (Inflation Rate) ကို တွက်ချက်နိုင်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="7" data-sec-id="ch7_s2" data-search="စီးပွားရေးသံသရာ (business cycle) နှင့် ရေရှည်တိုးတက်မှုအရင်းအမြစ်များ ၁။ စီးပွားရေးသံသရာ အဆင့် ၄ ဆင့် — တိုးချဲ့ဖွံ့ဖြိုးခြင်း (expansion)၊ အထွတ်အထိပ် (peak)၊ ကျဆင်းခြင်း/စီးပွားရေးဆုတ်ယုတ်ခြင်း (contraction/recession: ၃ လပတ် ၂ ခုဆက်တိုက် real gdp ကျဆင်းခြင်း) နှင့် အနိမ့်ဆုံးအဆင့် (trough)။ ၂။ ရေရှည်စီးပွားရေးတိုးတက်မှု အရင်းအမြစ်များ — ရုပ်ပိုင်းဆိုင်ရာအရင်းအနှီး (physical capital: widening နှင့် deepening)၊ လူ့စွမ်းအားအရင်းအနှီး (human capital)၊ နည်းပညာတိုးတက်မှု (technological progress)၊ သဘာဝအရင်းအမြစ်များ (natural resources) နှင့် အဖွဲ့အစည်းဆိုင်ရာအချက်များ (institutions: ပိုင်ဆိုင်မှုအခွင့်အရေး property rights၊ ဉာဏပစ္စည်းမူပိုင်ခွင့် ipr၊ တရားဥပဒေစိုးမိုးရေးနှင့် အဂတိလိုက်စားမှုနည်းပါးခြင်း)။ အခန်း (၇) objectives မှတ်စုများ စီးပွားရေးတိုးတက်မှု • ၈ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch7_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးသံသရာ (Business Cycle) နှင့် ရေရှည်တိုးတက်မှုအရင်းအမြစ်များ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၇) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စီးပွားရေးသံသရာ အဆင့် ၄ ဆင့် — တိုးချဲ့ဖွံ့ဖြိုးခြင်း (Expansion)၊ အထွတ်အထိပ် (Peak)၊ ကျဆင်းခြင်း/စီးပွားရေးဆုတ်ယုတ်ခြင်း (Contraction/Recession: ၃ လပတ် ၂ ခုဆက်တိုက် Real GDP ကျဆင်းခြင်း) နှင့် အနိမ့်ဆုံးအဆင့် (Trough)။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ရေရှည်စီးပွားရေးတိုးတက်မှု အရင်းအမြစ်များ — ရုပ်ပိုင်းဆိုင်ရာအရင်းအနှီး (Physical Capital: Widening နှင့် Deepening)၊ လူ့စွမ်းအားအရင်းအနှီး (Human Capital)၊ နည်းပညာတိုးတက်မှု (Technological Progress)၊ သဘာဝအရင်းအမြစ်များ (Natural Resources) နှင့် အဖွဲ့အစည်းဆိုင်ရာအချက်များ (Institutions: ပိုင်ဆိုင်မှုအခွင့်အရေး Property Rights၊ ဉာဏပစ္စည်းမူပိုင်ခွင့် IPR၊ တရားဥပဒေစိုးမိုးရေးနှင့် အဂတိလိုက်စားမှုနည်းပါးခြင်း)။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="7" data-sec-id="ch7_s3" data-search="မက်ခရိုစီးပွားရေးဟန်ချက်ညီမှု (ad-as) နှင့် ကုန်ထွက်ကွာဟချက်များ ၁။ စုစုပေါင်းဝယ်လိုအား (aggregate demand: ad) နှင့် စုစုပေါင်းရောင်းလိုအား (aggregate supply: as) ဆုံသည့်နေရာတွင် မက်ခရိုစီးပွားရေးဟန်ချက်ညီမှု (macroeconomic equilibrium) ဖြစ်ပေါ်သည်။ ၂။ ဆတိုးကိန်းအကျိုးသက်ရောက်မှု (multiplier effect) — အစိုးရအသုံးစရိတ် သို့မဟုတ် ရင်းနှီးမြှုပ်နှံမှု တစ်စုံတစ်ရာတိုးမြှင့်လိုက်ပါက စုစုပေါင်းဝင်ငွေသည် ယင်းပမာဏထက် အဆများစွာပိုမိုတိုးတက်လာခြင်းဖြစ်သည်။ ၃။ ကာလတိုစုစုပေါင်းရောင်းလိုအားမျဉ်း (sras) သည် အပေါ်သို့တက်သောလျှောစောက်ရှိပြီး ကာလရှည်စုစုပေါင်းရောင်းလိုအားမျဉ်း (lras) သည် အလားအလာရှိသောကုန်ထွက် (potential gdp) တွင် ဒေါင်လိုက်တည်ရှိသည်။ ၄။ စီးပွားရေးကျဆင်းမှုကွာဟချက် (recessionary gap) သည် လက်တွေ့ကုန်ထွက်က potential gdp ထက် နည်းနေချိန်ဖြစ်ပြီး ငွေကြေးဖောင်းပွမှုကွာဟချက် (inflationary gap) သည် potential gdp ထက် ကျော်လွန်နေချိန်ဖြစ်သည်။ အခန်း (၇) objectives မှတ်စုများ စီးပွားရေးတိုးတက်မှု • ၈ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch7_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">မက်ခရိုစီးပွားရေးဟန်ချက်ညီမှု (AD-AS) နှင့် ကုန်ထွက်ကွာဟချက်များ</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၇) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စုစုပေါင်းဝယ်လိုအား (Aggregate Demand: AD) နှင့် စုစုပေါင်းရောင်းလိုအား (Aggregate Supply: AS) ဆုံသည့်နေရာတွင် မက်ခရိုစီးပွားရေးဟန်ချက်ညီမှု (Macroeconomic Equilibrium) ဖြစ်ပေါ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ဆတိုးကိန်းအကျိုးသက်ရောက်မှု (Multiplier Effect) — အစိုးရအသုံးစရိတ် သို့မဟုတ် ရင်းနှီးမြှုပ်နှံမှု တစ်စုံတစ်ရာတိုးမြှင့်လိုက်ပါက စုစုပေါင်းဝင်ငွေသည် ယင်းပမာဏထက် အဆများစွာပိုမိုတိုးတက်လာခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ကာလတိုစုစုပေါင်းရောင်းလိုအားမျဉ်း (SRAS) သည် အပေါ်သို့တက်သောလျှောစောက်ရှိပြီး ကာလရှည်စုစုပေါင်းရောင်းလိုအားမျဉ်း (LRAS) သည် အလားအလာရှိသောကုန်ထွက် (Potential GDP) တွင် ဒေါင်လိုက်တည်ရှိသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ စီးပွားရေးကျဆင်းမှုကွာဟချက် (Recessionary Gap) သည် လက်တွေ့ကုန်ထွက်က Potential GDP ထက် နည်းနေချိန်ဖြစ်ပြီး ငွေကြေးဖောင်းပွမှုကွာဟချက် (Inflationary Gap) သည် Potential GDP ထက် ကျော်လွန်နေချိန်ဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="7" data-sec-id="ch7_s4" data-search="စီးပွားရေးတည်ငြိမ်စေရေး မူဝါဒများ (stabilization policies) ၁။ ဘဏ္ဍာရေးမူဝါဒ (fiscal policy) — အစိုးရက အခွန် (taxes) နှင့် အစိုးရအသုံးစရိတ် (government expenditure) ကို အသုံးပြု၍ စီးပွားရေးကို ထိန်းညှိခြင်းဖြစ်သည်။ တိုးချဲ့မူဝါဒ (expansionary) နှင့် ကျုံ့စေမူဝါဒ (contractionary) ဟူ၍ ရှိသည်။ အဓိကအကန့်အသတ်မှာ အချိန်ကြာမြင့်မှု (time lag) ဖြစ်သည်။ ၂။ ငွေကြေးမူဝါဒ (monetary policy) — ဗဟိုဘဏ် (central bank) က အတိုးနှုန်း (interest rate) နှင့် ငွေကြေးပမာဏ (money supply) ကို အသုံးပြု၍ စီးပွားရေးကို ထိန်းညှိခြင်းဖြစ်သည်။ ၃။ စီးပွားရေးကျဆင်းချိန်တွင် expansionary policy ကိုသုံးပြီး ငွေကြေးဖောင်းပွမှုမြင့်တက်ချိန်တွင် contractionary policy ကို အသုံးပြုသည်။ အခန်း (၇) objectives မှတ်စုများ စီးပွားရေးတိုးတက်မှု • ၈ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch7_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးတည်ငြိမ်စေရေး မူဝါဒများ (Stabilization Policies)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၇) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဘဏ္ဍာရေးမူဝါဒ (Fiscal Policy) — အစိုးရက အခွန် (Taxes) နှင့် အစိုးရအသုံးစရိတ် (Government Expenditure) ကို အသုံးပြု၍ စီးပွားရေးကို ထိန်းညှိခြင်းဖြစ်သည်။ တိုးချဲ့မူဝါဒ (Expansionary) နှင့် ကျုံ့စေမူဝါဒ (Contractionary) ဟူ၍ ရှိသည်။ အဓိကအကန့်အသတ်မှာ အချိန်ကြာမြင့်မှု (Time Lag) ဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ ငွေကြေးမူဝါဒ (Monetary Policy) — ဗဟိုဘဏ် (Central Bank) က အတိုးနှုန်း (Interest Rate) နှင့် ငွေကြေးပမာဏ (Money Supply) ကို အသုံးပြု၍ စီးပွားရေးကို ထိန်းညှိခြင်းဖြစ်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ စီးပွားရေးကျဆင်းချိန်တွင် Expansionary Policy ကိုသုံးပြီး ငွေကြေးဖောင်းပွမှုမြင့်တက်ချိန်တွင် Contractionary Policy ကို အသုံးပြုသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+        <section class="chapter-group space-y-4" id="chapter-8" data-ch="8">
+          <div class="rounded-3xl border border-amber-200 bg-amber-50 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-700 text-white text-[11px] font-bold">အခန်း (၈)</span>
+                <span class="text-[11px] font-semibold text-amber-800">ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER</span>
+              </div>
+              <h2 class="text-lg sm:text-2xl font-bold text-slate-900 myanmar-leading">အခန်း (၈) OBJECTIVES မှတ်စုများ</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5 myanmar-leading">အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ • ၁၀ မျက်နှာ</p>
+            </div>
+            <div class="shrink-0 flex items-center gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-white/80 border border-slate-200/80 text-xs font-bold text-slate-700" data-ch-progress="8">0 / 4 ပြီး</span>
+              <a href="chapter8.html" class="px-3.5 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-amber-800 inline-flex items-center gap-1 transition">
+                သင်ခန်းစာ <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+          <div class="space-y-4">
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="8" data-sec-id="ch8_s1" data-search="အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနည်းလမ်းများနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်းစနစ် ၁။ အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုစနစ် ဆင့်ကဲပြောင်းလဲမှု — ကုန်ချင်းဖလှယ်ခြင်း (barter)၊ ရွှေစံနှုန်းစနစ် (gold standard: ၁၉ ရာစု–၂၀ ရာစုအစောပိုင်း)၊ အမေရိကန်ဒေါ်လာ (us dollar)၊ ယူရိုငွေ (euro) နှင့် အပြည်ပြည်ဆိုင်ရာငွေကြေးရန်ပုံငွေအဖွဲ့ (imf)။ ၂။ နိုင်ငံခြားငွေလဲလှယ်နှုန်း (foreign exchange rate) ကို နိုင်ငံခြားငွေဝယ်လိုအား (demand) နှင့် ရောင်းလိုအား (supply) က ပြဋ္ဌာန်းသည်။ ၃။ ငွေတန်ဖိုးတက်ခြင်း (appreciation) နှင့် ငွေတန်ဖိုးကျခြင်း (depreciation) — လွတ်လပ်စွာရှင်သန်နှုန်း (floating)၊ သတ်မှတ်နှုန်း (fixed) နှင့် ထိန်းချုပ်ရှင်သန်နှုန်း (managed floating) ဟူ၍ ငွေလဲလှယ်နှုန်းစနစ် ၃ မျိုးရှိသည်။ အခန်း (၈) objectives မှတ်စုများ အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch8_s1">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနည်းလမ်းများနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်းစနစ်</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၈) • ၁</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုစနစ် ဆင့်ကဲပြောင်းလဲမှု — ကုန်ချင်းဖလှယ်ခြင်း (Barter)၊ ရွှေစံနှုန်းစနစ် (Gold Standard: ၁၉ ရာစု–၂၀ ရာစုအစောပိုင်း)၊ အမေရိကန်ဒေါ်လာ (US Dollar)၊ ယူရိုငွေ (Euro) နှင့် အပြည်ပြည်ဆိုင်ရာငွေကြေးရန်ပုံငွေအဖွဲ့ (IMF)။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ နိုင်ငံခြားငွေလဲလှယ်နှုန်း (Foreign Exchange Rate) ကို နိုင်ငံခြားငွေဝယ်လိုအား (Demand) နှင့် ရောင်းလိုအား (Supply) က ပြဋ္ဌာန်းသည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ ငွေတန်ဖိုးတက်ခြင်း (Appreciation) နှင့် ငွေတန်ဖိုးကျခြင်း (Depreciation) — လွတ်လပ်စွာရှင်သန်နှုန်း (Floating)၊ သတ်မှတ်နှုန်း (Fixed) နှင့် ထိန်းချုပ်ရှင်သန်နှုန်း (Managed Floating) ဟူ၍ ငွေလဲလှယ်နှုန်းစနစ် ၃ မျိုးရှိသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="8" data-sec-id="ch8_s2" data-search="နိုင်ငံတကာငွေပေးချေမှုရှင်းတမ်း (balance of payments: bop) ၁။ စာရင်းရှင်စာရင်း (current account) တွင် မြင်နိုင်သောကုန်သွယ်မှု/ကုန်သွယ်ရေးလက်ကျန် (visible trade / balance of trade) နှင့် မမြင်နိုင်သောအချက်များ (invisible items: ဝန်ဆောင်မှုများ၊ နိုင်ငံခြားရောက်လွှဲငွေ remittances၊ အထောက်အပံ့ grants) တို့ပါဝင်သည်။ ၂။ မတည်စာရင်း (capital account) တွင် ရေရှည်ရင်းနှီးမြှုပ်နှံမှုနှင့် ရေတို/ဟန်ချက်ညှိအချက်များ (long-term &amp; short-term / balancing items) ပါဝင်သည်။ ၃။ bop ပိုလျှံမှု (surplus) နှင့် လိုငွေပြမှု (deficit) ကို ဖြေရှင်းရန် (၁) ငွေလဲလှယ်နှုန်းမူဝါဒ (devaluation / revaluation) (၂) စီးပွားရေးလှုပ်ရှားမှု ချိန်ညှိခြင်း (၃) ရေတိုတိုက်ရိုက်ထိန်းချုပ်မှုများ (direct controls) ကို အသုံးပြုနိုင်သည်။ အခန်း (၈) objectives မှတ်စုများ အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch8_s2">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">နိုင်ငံတကာငွေပေးချေမှုရှင်းတမ်း (Balance of Payments: BoP)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၈) • ၂</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ စာရင်းရှင်စာရင်း (Current Account) တွင် မြင်နိုင်သောကုန်သွယ်မှု/ကုန်သွယ်ရေးလက်ကျန် (Visible Trade / Balance of Trade) နှင့် မမြင်နိုင်သောအချက်များ (Invisible Items: ဝန်ဆောင်မှုများ၊ နိုင်ငံခြားရောက်လွှဲငွေ Remittances၊ အထောက်အပံ့ Grants) တို့ပါဝင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ မတည်စာရင်း (Capital Account) တွင် ရေရှည်ရင်းနှီးမြှုပ်နှံမှုနှင့် ရေတို/ဟန်ချက်ညှိအချက်များ (Long-term &amp; Short-term / Balancing Items) ပါဝင်သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ BoP ပိုလျှံမှု (Surplus) နှင့် လိုငွေပြမှု (Deficit) ကို ဖြေရှင်းရန် (၁) ငွေလဲလှယ်နှုန်းမူဝါဒ (Devaluation / Revaluation) (၂) စီးပွားရေးလှုပ်ရှားမှု ချိန်ညှိခြင်း (၃) ရေတိုတိုက်ရိုက်ထိန်းချုပ်မှုများ (Direct Controls) ကို အသုံးပြုနိုင်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="8" data-sec-id="ch8_s3" data-search="စီးပွားရေးပေါင်းစည်းမှု အဆင့် (၆) ဆင့် (economic integration) ၁။ ဦးစားပေးကုန်သွယ်မှုသဘောတူညီချက် (preferential trade arrangements — pta) ၂။ လွတ်လပ်သောကုန်သွယ်မှုဒေသ (free trade areas — fta) ၃။ အကောက်ခွန်သမဂ္ဂ (customs unions — ဘုံပြင်ပအကောက်ခွန် cet ပါရှိ) ၄။ ဘုံဈေးကွက် (common market — လုပ်သားနှင့် အရင်းအနှီးပါ လွတ်လပ်စွာရွှေ့ပြောင်းနိုင်) ၅။ စီးပွားရေးသမဂ္ဂ (economic unions — ဘဏ္ဍာရေးနှင့် စီးပွားရေးမူဝါဒများ ပေါင်းစည်း) ၆။ စီးပွားရေးနှင့် ငွေကြေးသမဂ္ဂ (economic &amp; monetary unions — emu: ဘုံငွေကြေးနှင့် ဘုံဗဟိုဘဏ်) ၇။ ကုန်သွယ်မှုဖန်တီးခြင်း (trade creation) သည် ကုန်ကျစရိတ်နည်းသော အဖွဲ့ဝင်နိုင်ငံမှ ကုန်စည်တင်သွင်းနိုင်ခြင်းဖြစ်ပြီး ကုန်သွယ်မှုလမ်းကြောင်းလွဲခြင်း (trade diversion) သည် ကုန်ကျစရိတ်ပိုနည်းသော ပြင်ပနိုင်ငံအစား အဖွဲ့ဝင်နိုင်ငံမှ တင်သွင်းမိခြင်းဖြစ်သည်။ အခန်း (၈) objectives မှတ်စုများ အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch8_s3">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">စီးပွားရေးပေါင်းစည်းမှု အဆင့် (၆) ဆင့် (Economic Integration)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၈) • ၃</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဦးစားပေးကုန်သွယ်မှုသဘောတူညီချက် (Preferential Trade Arrangements — PTA)</li><li class="text-sm text-slate-700 myanmar-leading">၂။ လွတ်လပ်သောကုန်သွယ်မှုဒေသ (Free Trade Areas — FTA)</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အကောက်ခွန်သမဂ္ဂ (Customs Unions — ဘုံပြင်ပအကောက်ခွန် CET ပါရှိ)</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ဘုံဈေးကွက် (Common Market — လုပ်သားနှင့် အရင်းအနှီးပါ လွတ်လပ်စွာရွှေ့ပြောင်းနိုင်)</li><li class="text-sm text-slate-700 myanmar-leading">၅။ စီးပွားရေးသမဂ္ဂ (Economic Unions — ဘဏ္ဍာရေးနှင့် စီးပွားရေးမူဝါဒများ ပေါင်းစည်း)</li><li class="text-sm text-slate-700 myanmar-leading">၆။ စီးပွားရေးနှင့် ငွေကြေးသမဂ္ဂ (Economic &amp; Monetary Unions — EMU: ဘုံငွေကြေးနှင့် ဘုံဗဟိုဘဏ်)</li><li class="text-sm text-slate-700 myanmar-leading">၇။ ကုန်သွယ်မှုဖန်တီးခြင်း (Trade Creation) သည် ကုန်ကျစရိတ်နည်းသော အဖွဲ့ဝင်နိုင်ငံမှ ကုန်စည်တင်သွင်းနိုင်ခြင်းဖြစ်ပြီး ကုန်သွယ်မှုလမ်းကြောင်းလွဲခြင်း (Trade Diversion) သည် ကုန်ကျစရိတ်ပိုနည်းသော ပြင်ပနိုင်ငံအစား အဖွဲ့ဝင်နိုင်ငံမှ တင်သွင်းမိခြင်းဖြစ်သည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+            <article class="obj-section bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-sm transition" data-ch="8" data-sec-id="ch8_s4" data-search="ဥရောပသမဂ္ဂ (eu) နှင့် အာဆီယံ (asean) ၁။ ဥရောပသမဂ္ဂ (eu) — ၁၉၅၇ ခုနှစ် ရောမစာချုပ် (treaty of rome) ဖြင့် တည်ထောင်သူ ၆ နိုင်ငံမှ စတင်ခဲ့ပြီး ၂၀၂၁ ခုနှစ်တွင် အဖွဲ့ဝင် ၂၇ နိုင်ငံရှိသည်။ ဘုံပြင်ပအကောက်ခွန် (cet)၊ ဘုံစိုက်ပျိုးရေးမူဝါဒ (cap)၊ maastricht စာချုပ်နှင့် ၁၉၉၉ ခုနှစ်တွင် emu စတင်ခဲ့သည်။ ၂။ eu တွင် ယူရိုငွေသုံးစွဲသည့် euro area နိုင်ငံ ၂၀ ရှိပြီး ကမ္ဘာ့ gdp ၏ ၁၈% ခန့်ရှိသည် (မှတ်စုစာမျက်နှာ ၉ ပါအချက်အလက်အရ maastricht စာချုပ်နှစ်ကို ၁၉၉၂/၁၉၉၃ အစား စာစီအမှားပါရှိနိုင်ကြောင်း သတိပြုရန်)။ ၃။ အာဆီယံ (asean) — ၁၉၆၇ ခုနှစ်တွင် တည်ထောင်သူ ၅ နိုင်ငံဖြင့် စတင်ခဲ့ပြီး ၁၉၉၉ ခုနှစ်တွင် အဖွဲ့ဝင် ၁၀ နိုင်ငံ ပြည့်စုံခဲ့သည်။ ၄။ ၁၉၉၂ ခုနှစ်တွင် afta (ကုန်စည် ၈၀% အပေါ် အကောက်ခွန် ၀–၅%)၊ ၁၉၉၉ တွင် asean+3၊ ၂၀၀၇ တွင် asean+6 နှင့် အာဆီယံစီးပွားရေးအသိုက်အဝန်း (aec) တို့ကို ဖော်ဆောင်ခဲ့သည်။ ၅။ ၂၀၁၅–၂၀၂၅ အကောက်ခွန်လျှော့ချမှု — စုစုပေါင်း ၉၆%၊ asean-6 နိုင်ငံများ ၉၉.၂% နှင့် clmv နိုင်ငံများ ၉၀.၈% အကောက်ခွန်ကင်းလွတ်ခွင့်ရရှိထားသည်။ အခန်း (၈) objectives မှတ်စုများ အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ • ၁၀ မျက်နှာ">
+              <div class="flex items-start gap-3">
+                <label class="mt-0.5 shrink-0 cursor-pointer select-none flex items-center" title="ဖတ်ပြီးကြောင်း မှတ်သားရန်">
+                  <input type="checkbox" class="sec-check w-5 h-5 rounded-md accent-emerald-700 cursor-pointer" data-sec-id="ch8_s4">
+                </label>
+                <div class="min-w-0 flex-1">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">ဥရောပသမဂ္ဂ (EU) နှင့် အာဆီယံ (ASEAN)</h3>
+                    <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-800">အခန်း (၈) • ၄</span>
+                  </div>
+                  <ul class="mt-3 space-y-2.5">
+                    <li class="text-sm text-slate-700 myanmar-leading">၁။ ဥရောပသမဂ္ဂ (EU) — ၁၉၅၇ ခုနှစ် ရောမစာချုပ် (Treaty of Rome) ဖြင့် တည်ထောင်သူ ၆ နိုင်ငံမှ စတင်ခဲ့ပြီး ၂၀၂၁ ခုနှစ်တွင် အဖွဲ့ဝင် ၂၇ နိုင်ငံရှိသည်။ ဘုံပြင်ပအကောက်ခွန် (CET)၊ ဘုံစိုက်ပျိုးရေးမူဝါဒ (CAP)၊ Maastricht စာချုပ်နှင့် ၁၉၉၉ ခုနှစ်တွင် EMU စတင်ခဲ့သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၂။ EU တွင် ယူရိုငွေသုံးစွဲသည့် Euro Area နိုင်ငံ ၂၀ ရှိပြီး ကမ္ဘာ့ GDP ၏ ၁၈% ခန့်ရှိသည် (မှတ်စုစာမျက်နှာ ၉ ပါအချက်အလက်အရ Maastricht စာချုပ်နှစ်ကို ၁၉၉၂/၁၉၉၃ အစား စာစီအမှားပါရှိနိုင်ကြောင်း သတိပြုရန်)။</li><li class="text-sm text-slate-700 myanmar-leading">၃။ အာဆီယံ (ASEAN) — ၁၉၆၇ ခုနှစ်တွင် တည်ထောင်သူ ၅ နိုင်ငံဖြင့် စတင်ခဲ့ပြီး ၁၉၉၉ ခုနှစ်တွင် အဖွဲ့ဝင် ၁၀ နိုင်ငံ ပြည့်စုံခဲ့သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၄။ ၁၉၉၂ ခုနှစ်တွင် AFTA (ကုန်စည် ၈၀% အပေါ် အကောက်ခွန် ၀–၅%)၊ ၁၉၉၉ တွင် ASEAN+3၊ ၂၀၀၇ တွင် ASEAN+6 နှင့် အာဆီယံစီးပွားရေးအသိုက်အဝန်း (AEC) တို့ကို ဖော်ဆောင်ခဲ့သည်။</li><li class="text-sm text-slate-700 myanmar-leading">၅။ ၂၀၁၅–၂၀၂၅ အကောက်ခွန်လျှော့ချမှု — စုစုပေါင်း ၉၆%၊ ASEAN-6 နိုင်ငံများ ၉၉.၂% နှင့် CLMV နိုင်ငံများ ၉၀.၈% အကောက်ခွန်ကင်းလွတ်ခွင့်ရရှိထားသည်။</li>
+                  </ul>
+                  
+                </div>
+              </div>
+            </article>
+            
+          </div>
+        </section>
+        
+    </div>
   </main>
 
   <footer class="border-t border-slate-200 bg-white mt-auto">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between text-xs text-slate-500">
-      <a href="index.html" class="font-semibold text-emerald-700 hover:underline">← ပင်မစာမျက်နှာသို့</a>
-      <span>Grade 12 Economics — objectives.html</span>
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 text-center text-xs text-slate-500">
+      Grade 12 Economics Interactive Learning Portal • Objectives မှတ်စုအရင်းအမြစ်: ဆရာသက်မျိုးထက် (ဘောဂဗေဒ) • ECON TREKKER
     </div>
   </footer>
 
   <script>
     lucide.createIcons();
+
+    const STORAGE_KEY = "g12_econ_objectives_done_v2";
+    const TOTAL_SECTIONS = 42;
+
+    // Dropdown menu
     const menuBtn = document.getElementById("topMenuBtn");
     const menuDrop = document.getElementById("topMenuDrop");
     if (menuBtn && menuDrop) {
@@ -131,333 +1100,118 @@
         }
       });
     }
-    const CHAPTERS = [
-      {
-        id: 1,
-        file: "chapter1.html",
-        ready: true,
-        domain: "micro",
-        titleMM: "ဝယ်လိုအားအလျော့အတင်းနှင့် ရောင်းလိုအားအလျော့အတင်း",
-        titleEN: "Demand Elasticity and Supply Elasticity",
-        bookPages: "၁ – ၃၀",
-        pdfPages: "၉ – ၃၈",
-        totalPages: 30,
-        diagrams: "ပုံ (၁.၁)–(၁.၁၀)",
-        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅၊ တွက် ၅",
-        sections: [
-          { code: "၁.၁", name: "ဝယ်လိုအားအလျော့အတင်း (Demand Elasticity)", page: "၂ – ၁၄" },
-          { code: "၁.၂", name: "အခြားဝယ်လိုအားအလျော့အတင်းများ (Cross & Income Elasticity)", page: "၁၅ – ၁၉" },
-          { code: "၁.၃", name: "ရောင်းလိုအားအလျော့အတင်း (Supply Elasticity)", page: "၁၉ – ၂၇" },
-          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ (ဇယားတွက်ချက်မှုအပါအဝင်)", page: "၂၇ – ၃၀" }
-        ]
-      },
-      {
-        id: 2,
-        file: "chapter2.html",
-        ready: true,
-        domain: "micro",
-        titleMM: "ထုတ်လုပ်မှုသီအိုရီ",
-        titleEN: "Theory of Production",
-        bookPages: "၃၁ – ၄၇",
-        pdfPages: "၃၉ – ၅၅",
-        totalPages: 17,
-        diagrams: "ပုံ (၂.၁)–(၂.၄) + ဇယား (၂.၁)",
-        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၁၀၊ ရှည်/တွက် ၆",
-        sections: [
-          { code: "၂.၁", name: "ထုတ်လုပ်မှုဖန်ရှင် (Production Function)", page: "၃၁ – ၃၃" },
-          { code: "၂.၂", name: "သွင်းအားစုရှင်တစ်မျိုးဖြင့် ထုတ်လုပ်ခြင်း (TP, AP, MP)", page: "၃၃ – ၃၈" },
-          { code: "၂.၃", name: "ထုတ်ကုန်မျဉ်းကွေးပုံသဏ္ဌာန်၊ ပြန်ရချက်ဥပဒေသနှင့် အဆင့် (၃) ဆင့်", page: "၃၈ – ၄၄" },
-          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ", page: "၄၄ – ၄၇" }
-        ]
-      },
-      {
-        id: 3,
-        file: "chapter3.html",
-        ready: true,
-        domain: "micro",
-        titleMM: "စရိတ်သီအိုရီ",
-        titleEN: "Theory of Cost",
-        bookPages: "၄၈ – ၆၇",
-        pdfPages: "၅၆ – ၇၅",
-        totalPages: 20,
-        diagrams: "ပုံ (၃.၁)–(၃.၈) + ဇယား (၃.၁)–(၃.၆)",
-        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၁၀၊ ရှည်/တွက် ၆",
-        sections: [
-          { code: "၃.၁", name: "အချိန်ကာလပိုင်းခြားခြင်း (Short-run vs Long-run)", page: "၄၈ – ၄၉" },
-          { code: "၃.၂", name: "ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ် (Explicit vs Implicit Cost)", page: "၄၉ – ၅၁" },
-          { code: "၃.၃", name: "ကာလတိုစရိတ်များ (TC, TFC, TVC, AC, AFC, AVC, MC)", page: "၅၁ – ၆၂" },
-          { code: "၃.၄", name: "ပျမ်းမျှစရိတ်နှင့် အစွန်းထွက်စရိတ် ဆက်စပ်ပုံ (AC & MC)", page: "၆၂ – ၆၄" },
-          { code: "လေ့", name: "လေ့ကျင့်ခန်းများ", page: "၆၄ – ၆၇" }
-        ]
-      },
-      {
-        id: 4,
-        file: "chapter4.html",
-        ready: false,
-        domain: "micro",
-        titleMM: "ဈေးကွက်ပုံသဏ္ဌာန်များ",
-        titleEN: "Types of Market Structures",
-        bookPages: "၆၈ – ၈၈",
-        pdfPages: "၇၆ – ၉၆",
-        totalPages: 21,
-        diagrams: "ပုံ (၄.၁) အပြည့်ပြိုင်ဆိုင်မှု အားမျှခြေ",
-        exercises: "မှား/မှန် ၈၊ ကွက်လပ် ၆၊ ရွေး ၇၊ ရှည် ၉",
-        sections: [
-          { code: "၄.၁", name: "ဈေးကွက်အဓိပ္ပာယ်နှင့် အမျိုးအစားခွဲခြားချက်", page: "၆၈ – ၇၀" },
-          { code: "၄.၂", name: "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက် (Perfect Competition)", page: "၇၀ – ၇၅" },
-          { code: "၄.၃", name: "တစ်ဦးချုပ်ဈေးကွက် (Monopoly)", page: "၇၅ – ၇၈" },
-          { code: "၄.၄", name: "လုပ်ငန်းတစ်စု လက်ဝါးကြီးအုပ်ဈေးကွက် (Oligopoly)", page: "၇၈ – ၈၄" },
-          { code: "၄.၅", name: "တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက် (Monopolistic Competition)", page: "၈၄ – ၈၆" }
-        ]
-      },
-      {
-        id: 5,
-        file: "chapter5.html",
-        ready: false,
-        domain: "mgmt",
-        titleMM: "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု",
-        titleEN: "Nature of Business and Management",
-        bookPages: "၈၉ – ၁၁၃",
-        pdfPages: "၉၇ – ၁၂၁",
-        totalPages: 25,
-        diagrams: "ပုံ (၅.၁) Matrix + ဇယား (၅.၁) + Balanced Scorecard",
-        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅",
-        sections: [
-          { code: "၅.၁", name: "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် ပိုင်ဆိုင်မှုပုံစံ", page: "၈၉ – ၉၃" },
-          { code: "၅.၂", name: "စီမံမှုပြုခြင်း (Planning)", page: "၉၃ – ၉၇" },
-          { code: "၅.၃", name: "ဖွဲ့စည်းမှုပြုခြင်း (Organizing)", page: "၉၇ – ၁၀၂" },
-          { code: "၅.၄", name: "ခေါင်းဆောင်မှုပြုခြင်း (Leading)", page: "၁၀၃ – ၁၀၈" },
-          { code: "၅.၅", name: "ထိန်းချုပ်မှုပြုခြင်း (Controlling — Balanced Scorecard)", page: "၁၀၈ – ၁၁၁" }
-        ]
-      },
-      {
-        id: 6,
-        file: "chapter6.html",
-        ready: false,
-        domain: "mgmt",
-        titleMM: "စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု",
-        titleEN: "Management of Business Functions",
-        bookPages: "၁၁၄ – ၁၄၁",
-        pdfPages: "၁၂၂ – ၁၄၉",
-        totalPages: 28,
-        diagrams: "ပုံ (၆.၁)–(၆.၂) Supply Chain & Transformation + ဘဏ္ဍာရေးရှင်းတမ်း",
-        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ရှည် ၅",
-        sections: [
-          { code: "၆.၁", name: "ကုန်ထုတ်လုပ်မှုနှင့် ဝန်ဆောင်မှုစီမံခန့်ခွဲမှု (Operations)", page: "၁၁၄ – ၁၁၇" },
-          { code: "၆.၂", name: "ဈေးကွက်ရှာဖွေခြင်းစီမံခန့်ခွဲမှု (Marketing — STP & 4Ps)", page: "၁၁၈ – ၁၂၂" },
-          { code: "၆.၃", name: "စာရင်းကိုင်ပညာနှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု (Accounting & Finance)", page: "၁၂၂ – ၁၃၀" },
-          { code: "၆.၄", name: "လူ့စွမ်းအားအရင်းအမြစ်စီမံခန့်ခွဲမှု (HRM)", page: "၁၃၀ – ၁၃၃" },
-          { code: "၆.၅", name: "အသေးစားစီးပွားရေးလုပ်ငန်းစီမံခန့်ခွဲမှု (Small Business)", page: "၁၃၃ – ၁၃၉" }
-        ]
-      },
-      {
-        id: 7,
-        file: "chapter7.html",
-        ready: false,
-        domain: "macro",
-        titleMM: "စီးပွားရေးတိုးတက်မှု",
-        titleEN: "Economic Growth",
-        bookPages: "၁၄၂ – ၁၆၆",
-        pdfPages: "၁၅၀ – ၁၇၄",
-        totalPages: 25,
-        diagrams: "ပုံ (၇.၁)–(၇.၄) Business Cycle & AD/AS + ဇယား (၇.၁)–(၇.၄)",
-        exercises: "မှား/မှန် ၅၊ ကွက်လပ် ၅၊ ရွေး ၅၊ ဇယားတွက် ၂၊ ရှည် ၄",
-        sections: [
-          { code: "၇.၁", name: "အမည်ခံ GDP တန်ဖိုးနှင့် အမှန် GDP တန်ဖိုး", page: "၁၄၂ – ၁၄၅" },
-          { code: "၇.၂", name: "စီးပွားရေးတိုးတက်မှုနှုန်း (Economic Growth Rate)", page: "၁၄၅ – ၁၄၇" },
-          { code: "၇.၃", name: "GDP ကျုံ့ကိန်းနှင့် ငွေကြေးဖောင်းပွမှုနှုန်း", page: "၁၄၇ – ၁၅၀" },
-          { code: "၇.၄", name: "စီးပွားရေးသံသရာ (Business Cycle)", page: "၁၅၁ – ၁၅၂" },
-          { code: "၇.၅", name: "ကာလရှည် စီးပွားရေးတိုးတက်မှုနှင့် အစိုးရကဏ္ဍ", page: "၁၅၂ – ၁၅၆" },
-          { code: "၇.၆", name: "မက်ခရိုစီးပွားရေးအားမျှခြေ (AD/AS & Output Gaps)", page: "၁၅၆ – ၁၆၀" },
-          { code: "၇.၇", name: "စီးပွားရေးတည်ငြိမ်ရေးမူဝါဒများ (Fiscal & Monetary Policy)", page: "၁၆၀ – ၁၆၃" }
-        ]
-      },
-      {
-        id: 8,
-        file: "chapter8.html",
-        ready: false,
-        domain: "intl",
-        titleMM: "အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်သွယ်မှုများ",
-        titleEN: "International Economic Relations",
-        bookPages: "၁၆၇ – ၁၈၇",
-        pdfPages: "၁၇၅ – ၁၉၅",
-        totalPages: 21,
-        diagrams: "ပုံ (၈.၁) နိုင်ငံခြားငွေဈေးကွက် (ဒေါ်လာ)",
-        exercises: "မှား/မှန် ၁၀၊ ကွက်လပ် ၁၀၊ ရွေး ၅၊ ရှည် ၃",
-        sections: [
-          { code: "၈.၁", name: "အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်းစနစ်", page: "၁၆၇ – ၁၇၁" },
-          { code: "၈.၂", name: "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန် (Balance of Payments)", page: "၁၇၁ – ၁၇၅" },
-          { code: "၈.၃", name: "BoP ပိုငွေနှင့် လိုငွေကို ပြုပြင်သည့်နည်းလမ်းများ", page: "၁၇၅ – ၁၇၇" },
-          { code: "၈.၄", name: "စီးပွားရေးပေါင်းစည်းမှု (EU & ASEAN)", page: "၁၇၈ – ၁၈၅" }
-        ]
-      }
-    ];
 
-    const DEFINITIONS = [
-      // Ch 1
-      { ch: 1, mm: "ဝယ်လိုအား၏ ဈေးနှုန်းအလျော့အတင်း", en: "Price Elasticity of Demand", formula: "Ed = (ΔQ / ΔP) × (P / Q)", desc: "ကုန်စည်တစ်ခု၏ ဈေးနှုန်းပြောင်းလဲမှုရာခိုင်နှုန်းကြောင့် ဝယ်ယူသည့်အရေအတွက် မည်မျှရာခိုင်နှုန်း တုံ့ပြန်ပြောင်းလဲကြောင်း တိုင်းတာသော အတိုင်းအတာ။" },
-      { ch: 1, mm: "စုစုပေါင်းရောင်းရငွေ", en: "Total Revenue (TR)", formula: "TR = P × Q", desc: "ဈေးနှုန်းနှင့် ဝယ်ယူသည့်အရေအတွက်တို့ မြှောက်လဒ်ဖြစ်ပြီး ရောင်းသူရရှိသော သို့မဟုတ် ဝယ်သူပေးရသော စုစုပေါင်းငွေပမာဏ။" },
-      { ch: 1, mm: "ဝယ်လိုအား၏ အပြန်အလှန်အလျော့အတင်း", en: "Cross Elasticity of Demand", formula: "Expy = (ΔQx / ΔPy) × (Py / Qx)", desc: "အခြားကုန်စည် Y ၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ကုန်စည် X ၏ ဝယ်လိုအား မည်မျှပြောင်းလဲသည်ကို တိုင်းတာသည်။ အပေါင်းလက္ခဏာ (အစားထိုးကုန်)၊ အနုတ်လက္ခဏာ (တွဲဖက်ကုန်)၊ သုည (မသက်ဆိုင်သောကုန်)။" },
-      { ch: 1, mm: "ဝယ်လိုအား၏ ဝင်ငွေအလျော့အတင်း", en: "Income Elasticity of Demand", formula: "Ey = (ΔQ / ΔY) × (Y / Q)", desc: "စားသုံးသူ၏ ဝင်ငွေပြောင်းလဲမှုရာခိုင်နှုန်းကြောင့် ကုန်စည်ဝယ်လိုအား မည်မျှပြောင်းလဲကြောင်း တိုင်းတာသည်။ သာမန်ကုန် (အပေါင်း)၊ ကုန်ညံ့ (အနုတ်)။" },
-      { ch: 1, mm: "ရောင်းလိုအား၏ ဈေးနှုန်းအလျော့အတင်း", en: "Price Elasticity of Supply", formula: "Es = (ΔQ / ΔP) × (P / Q)", desc: "ကုန်စည်၏ ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ရောင်းချမည့်အရေအတွက် တုံ့ပြန်ပြောင်းလဲမှုအချိုးအစား (တိုက်ရိုက်ဆက်စပ်သဖြင့် အမြဲအပေါင်းကိန်းဖြစ်သည်)။" },
-      // Ch 2
-      { ch: 2, mm: "ထုတ်လုပ်မှုဖန်ရှင်", en: "Production Function", formula: "X = f(a, b, ..., n)", desc: "လုပ်ငန်းတစ်ခု၏ ထုတ်ကုန်ပမာဏသည် အသုံးပြုသော သွင်းအားစုများအပေါ် တည်မှီနေကြောင်း ဖော်ပြသည့် နည်းပညာဆိုင်ရာ ဆက်စပ်မှု။" },
-      { ch: 2, mm: "ပုံသေသွင်းအားစု / သွင်းအားစုရှင်", en: "Fixed Input / Variable Input", formula: null, desc: "ကာလတိုတွင် ပမာဏမပြောင်းလဲဘဲ သုံးသောသွင်းအားစုသည် ပုံသေသွင်းအားစု (ဥပမာ-မြေယာ) ဖြစ်ပြီး၊ ၎င်းနှင့်တွဲဖက်၍ ပမာဏပြောင်းလဲသုံးနိုင်သော သွင်းအားစုသည် သွင်းအားစုရှင် (ဥပမာ-လုပ်သား) ဖြစ်သည်။" },
-      { ch: 2, mm: "စုစုပေါင်းထုတ်ကုန်", en: "Total Product (TP)", formula: null, desc: "သွင်းအားစုများကို ပေါင်းစပ်အသုံးပြုပြီး ထုတ်လုပ်မှုမှ ရရှိသော စုစုပေါင်း ကုန်ထွက်ပမာဏ။" },
-      { ch: 2, mm: "ပျမ်းမျှထုတ်ကုန်", en: "Average Product (AP)", formula: "AP = TP / L", desc: "စုစုပေါင်းထုတ်ကုန်ကို အသုံးပြုသော သွင်းအားစုရှင်အရေအတွက်ဖြင့် စား၍ရသော သွင်းအားစုတစ်ယူနစ်၏ ပျမ်းမျှထုတ်ကုန်။" },
-      { ch: 2, mm: "အစွန်းထွက်ထုတ်ကုန်", en: "Marginal Product (MP)", formula: "MP = ΔTP / ΔL", desc: "အခြားသွင်းအားစုများ ပုံသေထား၍ သွင်းအားစုရှင် တစ်ယူနစ်တိုးသုံးတိုင်း ထပ်တိုးရရှိလာသော ထုတ်ကုန်ပမာဏ။" },
-      { ch: 2, mm: "လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသ", en: "Law of Diminishing Returns", formula: null, desc: "ပုံသေသွင်းအားစုနှင့် တွဲဖက်၍ သွင်းအားစုရှင်ကို ဆက်တိုက်တိုးသုံးပါက အဆင့်တစ်ခုကျော်လွန်ပြီးနောက် အစွန်းထွက်ထုတ်ကုန် (MP) ကျဆင်းလာခြင်း။" },
-      // Ch 3
-      { ch: 3, mm: "ပေါ်လွင်စရိတ်", en: "Explicit Cost / Actual Cost", formula: null, desc: "လုပ်ငန်းက မပိုင်ဆိုင်သော သွင်းအားစုနှင့် ဝန်ဆောင်မှုများအတွက် အခြားသူများသို့ အမှန်တကယ် ငွေပေးချေရသည့် စရိတ်များ (လုပ်ခ၊ အတိုး၊ အိမ်ငှားခ စသည်)။" },
-      { ch: 3, mm: "မပေါ်လွင်စရိတ်", en: "Implicit Cost / Imputed Cost", formula: null, desc: "လုပ်ငန်းပိုင် အဆောက်အအုံ၊ ကိုယ်ပိုင်ငွေ၊ လုပ်ငန်းရှင်ကိုယ်တိုင်လုပ်အား စသည်တို့အတွက် ငွေတိုက်ရိုက်မပေးရသော်လည်း အခွင့်အလမ်းကုန်ကျစရိတ်အဖြစ် ထည့်သွင်းတွက်ချက်ရသော စရိတ်။" },
-      { ch: 3, mm: "စုစုပေါင်းစရိတ်", en: "Total Cost (TC)", formula: "TC = TFC + TVC", desc: "ကာလတိုတွင် စုစုပေါင်းပုံသေစရိတ် (TFC) နှင့် စုစုပေါင်းစရိတ်ရှင် (TVC) နှစ်မျိုးပေါင်းလဒ်။" },
-      { ch: 3, mm: "ပျမ်းမျှပုံသေစရိတ် / ပျမ်းမျှစရိတ်ရှင်", en: "AFC / AVC", formula: "AFC = TFC / Q , AVC = TVC / Q", desc: "AFC သည် ထောင့်မှန်ဟိုက်ပါဘိုလာမျဉ်းကွေးဖြစ်ပြီး ကုန်ထွက်တိုးလေလေ ကျဆင်းလေလေဖြစ်သည်။ AVC နှင့် AC မျဉ်းကွေးများသည် U ပုံသဏ္ဌာန်ဖြစ်သည်။" },
-      { ch: 3, mm: "အစွန်းထွက်စရိတ်", en: "Marginal Cost (MC)", formula: "MC = ΔTC / ΔQ = ΔTVC / ΔQ", desc: "ကုန်ထွက်တစ်ယူနစ် ထပ်တိုးထုတ်လုပ်သည့်အတွက် စုစုပေါင်းစရိတ်တွင် ထပ်တိုးကုန်ကျလာသော ပမာဏ။" },
-      // Ch 4
-      { ch: 4, mm: "ဈေးကွက်", en: "Market", formula: null, desc: "ကုန်ပစ္စည်းတစ်ခု ရောင်းဝယ်ရန် ဝယ်သူနှင့် ရောင်းသူချင်း ဆက်သွယ်မှု ထိရောက်သော စီမံမှု (ရုပ်ပိုင်းဆိုင်ရာ ထိတွေ့ရန် မလိုအပ်ပါ)။" },
-      { ch: 4, mm: "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက်", en: "Perfect Competition", formula: "MR = MC (MC cuts MR from below)", desc: "ဝယ်သူ/ရောင်းသူ အများအပြားရှိပြီး တစ်သားတည်းတူသော ထုတ်ကုန်ကို ဈေးကွက်ပေါက်ဈေးဖြင့် ရောင်းချသော ဈေးကွက် (လုပ်ငန်းများသည် Price-taker ဖြစ်သည်)။" },
-      { ch: 4, mm: "တစ်ဦးချုပ်ဈေးကွက်", en: "Monopoly", formula: null, desc: "အစားထိုးမရနိုင်သော ကုန်စည်ကို ထုတ်လုပ်ရောင်းချသည့် လုပ်ငန်းတစ်ခုတည်းသာရှိပြီး လုပ်ငန်းသစ်ဝင်ရောက်နိုင်ခြင်းမရှိသော ဈေးကွက်။" },
-      { ch: 4, mm: "အိုလီဂိုပိုလီဈေးကွက်", en: "Oligopoly", formula: null, desc: "ရောင်းသူအနည်းငယ်သာ ပါဝင်ပြီး တစ်ဦး၏ဈေးနှုန်း/ကုန်ထွက်ဆုံးဖြတ်ချက်သည် အခြားလုပ်ငန်းများအပေါ် အပြန်အလှန်မှီခိုနေသော ဈေးကွက် (ရိုးရိုး နှင့် ခွဲခြားခြင်းရှိသော အိုလီဂိုပိုလီ)။" },
-      { ch: 4, mm: "တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက်", en: "Monopolistic Competition", formula: null, desc: "ရောင်းသူအများအပြားရှိသော်လည်း ထုတ်ကုန်များသည် အပြည့်အဝအစားမထိုးနိုင်ဘဲ အမှတ်တံဆိပ်/အရည်အသွေး ကွဲပြားသော ဈေးကွက်။" },
-      // Ch 5
-      { ch: 5, mm: "စီမံမှုပြုခြင်း", en: "Planning", formula: null, desc: "အနာဂတ်ရည်မှန်းချက်များ ချမှတ်ခြင်းနှင့် ထိုရည်မှန်းချက်သို့ ရောက်ရှိရန် လမ်းကြောင်းရွေးချယ်သတ်မှတ်ခြင်း (တစ်ခါသုံးစီမံမှု — Program/Project နှင့် ကာလရှည်စီမံမှု — Policy/Rule/Procedure)။" },
-      { ch: 5, mm: "ဖွဲ့စည်းမှုပြုခြင်း", en: "Organizing", formula: null, desc: "လုပ်ငန်းတာဝန်များ ခွဲဝေပေးခြင်း၊ ဌာနများဖွဲ့စည်းခြင်း (Functional, Divisional, Matrix, Team, Virtual Network) နှင့် လုပ်ပိုင်ခွင့်/သွင်းအားစုများ ခွဲဝေခြင်း။" },
-      { ch: 5, mm: "ခေါင်းဆောင်မှုပြုခြင်း", en: "Leading", formula: null, desc: "လူပုဂ္ဂိုလ်၊ လွှမ်းမိုးမှုနှင့် ရည်ရွယ်ချက်တို့ကို အခြေခံ၍ အခြားသူများကို ပူးပေါင်းပါဝင်ဆောင်ရွက်စေပြီး အဖွဲ့အစည်းရည်မှန်းချက် အောင်မြင်စေခြင်း။" },
-      { ch: 5, mm: "ဘက်ညီမှုအခြေပြု ရမှတ်ကတ်", en: "The Balanced Scorecard", formula: null, desc: "ဘဏ္ဍာရေး၊ ဝယ်သူဝန်ဆောင်မှု၊ လုပ်ငန်းတွင်းဖြစ်စဉ်နှင့် လေ့လာသင်ယူမှု/တိုးတက်မှုအလားအလာ ဟူသော နယ်ပယ် ၄ ခုဖြင့် အောင်မြင်မှုကို ချိန်ညှိတိုင်းတာသည့် ထိန်းချုပ်မှုကိရိယာ။" },
-      // Ch 6
-      { ch: 6, mm: "ကုန်စည်စီးဆင်းမှုကွင်းဆက်", en: "Supply Chain Concept", formula: null, desc: "မူလကုန်ကြမ်းပေးသွင်းသူမှ ထုတ်လုပ်သူ၊ ဖြန့်ဖြူးသူနှင့် နောက်ဆုံးစားသုံးသူထံ ရောက်ရှိသည်အထိ အစီအစဉ်တကျ ချိတ်ဆက်နေသော လမ်းကြောင်း။" },
-      { ch: 6, mm: "ဈေးကွက်ရှာဖွေရေးပေါင်းစပ်ဖွဲ့စည်းမှု", en: "Marketing Mix (4Ps)", formula: "Product • Price • Promotion • Place", desc: "ထုတ်ကုန်၊ ဈေးနှုန်း၊ ဈေးကွက်မြှင့်တင်ခြင်းနှင့် ဖြန့်ဖြူးရောင်းချခြင်း ဟူသော အဓိကမဏ္ဍိုင် ၄ ခု။" },
-      { ch: 6, mm: "ဘဏ္ဍာရေးရှင်းတမ်း ၃ မျိုး", en: "Financial Statements", formula: "Assets = Liabilities + Equity", desc: "အရှုံးအမြတ်ရှင်းတမ်း (Income Statement)၊ လက်ကျန်ရှင်းတမ်း (Statement of Financial Position) နှင့် ငွေသားစီးဆင်းမှုရှင်းတမ်း (Statement of Cash Flows)။" },
-      { ch: 6, mm: "အသေးစားစီးပွားရေးလုပ်ငန်း", en: "Small Business", formula: null, desc: "မြန်မာနိုင်ငံ ပုဂ္ဂလိကပိုင်စက်မှုလုပ်ငန်းဆိုင်ရာဥပဒေ (၂၀၁၁) အရ ဝန်ထမ်း ၅၀ အောက်နှင့် ရင်းနှီးမြှုပ်နှံငွေ ကျပ်တစ်သန်းအောက်ရှိသော လုပ်ငန်းများ။" },
-      // Ch 7
-      { ch: 7, mm: "အမည်ခံ GDP / အမှန် GDP", en: "Nominal GDP vs Real GDP", formula: "Real GDP = Nominal GDP / GDP Deflator", desc: "အမည်ခံ GDP သည် နှစ်အလိုက်ဈေးနှုန်းဖြင့် တွက်ချက်ပြီး၊ အမှန် GDP သည် အခြေခံနှစ် (Base Year) ပုံသေဈေးနှုန်းဖြင့် တွက်ချက်သဖြင့် ငွေဖောင်းပွမှုအကျိုးသက်ရောက်မှုကို ဖယ်ရှားထားသည်။" },
-      { ch: 7, mm: "စီးပွားရေးတိုးတက်မှုနှုန်း", en: "Economic Growth Rate", formula: "((Real GDPt − Real GDPt-1) / Real GDPt-1) × 100", desc: "စီးပွားရေးအဆောက်အအုံတစ်ခု၏ နှစ်အလိုက် အမှန် GDP ပြောင်းလဲမှုရာခိုင်နှုန်း။" },
-      { ch: 7, mm: "GDP ကျုံ့ကိန်း", en: "GDP Deflator", formula: "Deflator = Nominal GDP / Real GDP", desc: "အမည်ခံ GDP နှင့် အမှန် GDP တို့၏ အချိုးဖြစ်ပြီး စီးပွားရေးတစ်ခုလုံး၏ အထွေထွေဈေးနှုန်းအဆင့် ပြောင်းလဲမှုကို ဖော်ပြသည်။ ဈေးဆနှုန်းကိန်း = ကျုံ့ကိန်း × 100။" },
-      { ch: 7, mm: "စီးပွားရေးသံသရာ", en: "Business Cycle", formula: "Expansion → Peak → Contraction → Trough", desc: "ကာလတိုတွင် ဖြစ်ပေါ်သော ကုန်ထွက် (Real GDP) နှင့် အလုပ်အကိုင်ရရှိမှု အတက်အကျသံသရာ။" },
-      { ch: 7, mm: "စုစုပေါင်းဝယ်လိုအား", en: "Aggregate Demand (AD)", formula: "AD = C + I + G + (X − M)", desc: "စီးပွားရေးအဆောက်အအုံတစ်ခုလုံး၏ စားသုံးသူအသုံးစရိတ် (C)၊ ရင်းနှီးမြှုပ်နှံမှု (I)၊ အစိုးရအသုံးစရိတ် (G) နှင့် အသားတင်ပို့ကုန် (X-M) ပေါင်းလဒ်။" },
-      { ch: 7, mm: "ဘဏ္ဍာရေးမူဝါဒ / ငွေကြေးမူဝါဒ", en: "Fiscal Policy / Monetary Policy", formula: null, desc: "ဘဏ္ဍာရေးမူဝါဒသည် အခွန်နှင့် အစိုးရအသုံးစရိတ်ကို ပြောင်းလဲခြင်းဖြစ်ပြီး၊ ငွေကြေးမူဝါဒသည် ဗဟိုဘဏ်မှ အတိုးနှုန်းနှင့် ငွေကြေးပမာဏကို ပြောင်းလဲထိန်းချုပ်ခြင်းဖြစ်သည်။" },
-      // Ch 8
-      { ch: 8, mm: "နိုင်ငံခြားငွေလဲလှယ်နှုန်း", en: "Foreign Exchange Rate", formula: null, desc: "ပြည်တွင်းသုံးငွေကြေးနှင့် အခြားနိုင်ငံသုံးငွေကြေးများအကြား လဲလှယ်နှုန်း (နှုန်းရှင် Floating၊ ပုံသေ Fixed၊ ထိန်းကျောင်းမှုရှိသော နှုန်းရှင် Managed Floating)။" },
-      { ch: 8, mm: "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်", en: "Balance of Payments (BoP)", formula: "Current Account + Capital Account", desc: "တစ်နှစ်တာကာလအတွင်း နိုင်ငံတစ်နိုင်ငံနှင့် ကမ္ဘာ့နိုင်ငံများအကြား ငွေကြေးအပေးအယူမှတ်တမ်းစာရင်း (မြင်နိုင်သော/မမြင်နိုင်သော/အရင်းအနှီးအမယ်များ)။" },
-      { ch: 8, mm: "ငွေတန်ဖိုးချခြင်း / မြှင့်ခြင်း", en: "Devaluation vs Revaluation", formula: null, desc: "ပြည်တွင်းငွေကြေးတစ်ယူနစ်နှင့် နိုင်ငံခြားငွေ လဲလှယ်နှုန်းကို နိမ့်ချသတ်မှတ်ခြင်းသည် Devaluation (လိုငွေပြုပြင်ရန်) ဖြစ်ပြီး တိုးမြှင့်သတ်မှတ်ခြင်းသည် Revaluation (ပိုငွေပြုပြင်ရန်) ဖြစ်သည်။" },
-      { ch: 8, mm: "ကုန်သွယ်မှုဖန်တီးခြင်း / လမ်းလွှဲခြင်း", en: "Trade Creation vs Trade Diversion", formula: null, desc: "စရိတ်ကြီးထုတ်လုပ်သူထံမှ စရိတ်နည်းအဖွဲ့ဝင်နိုင်ငံသို့ ပြောင်းလဲကုန်သွယ်ခြင်းသည် Trade Creation ဖြစ်ပြီး၊ စရိတ်နည်းပြင်ပနိုင်ငံအစား စရိတ်ကြီးအဖွဲ့ဝင်နိုင်ငံနှင့် ကုန်သွယ်ခြင်းသည် Trade Diversion ဖြစ်သည်။" }
-    ];
-
-    const FIVE_CS = [
-      { key: "Collaboration", mm: "ပူးပေါင်းဆောင်ရွက်ခြင်း", icon: "users", desc: "အဖွဲ့ဖွဲ့ပြီး အတွေးအခေါ်မျှဝေခြင်းနှင့် အဖြေအတူရှာဖွေခြင်း။" },
-      { key: "Communication", mm: "ဆက်သွယ်ပြောဆိုခြင်း", icon: "message-circle", desc: "ရေးခြင်း၊ ဖတ်ခြင်း၊ ပြောခြင်း၊ နားထောင်ခြင်းနှင့် ရှင်းလင်းစွာ ဆက်သွယ်ခြင်း။" },
-      { key: "Critical Thinking", mm: "ဆန်းစစ်ဝေဖန်ဖြေရှင်းခြင်း", icon: "brain", desc: "ပြဿနာများ၏ အဖြေကို ရှာဖွေခြင်း၊ အမှားရှာဖွေပြုပြင်ခြင်း။" },
-      { key: "Creativity", mm: "တီထွင်ဖန်တီးခြင်း", icon: "lightbulb", desc: "အတွေးအခေါ်သစ်များနှင့် နည်းလမ်းသစ်များဖြင့် ဖြေရှင်းခြင်း။" },
-      { key: "Citizenship", mm: "နိုင်ငံသားကောင်းဖြစ်ခြင်း", icon: "shield-check", desc: "တရားမျှတခြင်း၊ သဘောထားကွဲလွဲမှု ဖြေရှင်းခြင်းနှင့် ပူးပေါင်းပါဝင်ခြင်း။" }
-    ];
-
-    const OBJECTIVES = [
-      { ch: 1, items: [
-        "ဝယ်လိုအားနှင့် ရောင်းလိုအားပေါ်မူတည်၍ ဘောဂဗေဒအကြောင်းအရာများကို ဆန်းစစ်လေ့လာတတ်မည်။",
-        "ဈေးနှုန်းအပြောင်းအလဲကြောင့် ဝယ်လိုအား၊ ရောင်းလိုအား တက်ခြင်း/ကျခြင်းကို ခွဲခြားလေ့လာတတ်မည်။",
-        "ဈေးနှုန်းပြောင်းလဲမှုကြောင့် ဝယ်ယူရောင်းချမှုအရေအတွက် မည်မျှတုံ့ပြန်ပြောင်းလဲသည်ကို အလျော့အတင်းသဘောတရားဖြင့် သုံးသပ်တတ်မည်။"
-      ]},
-      { ch: 2, items: [
-        "လုပ်ငန်း၏ ထုတ်လုပ်မှုဖန်ရှင်ကို အဓိပ္ပာယ်ဖွင့်ဆိုနိုင်မည်။",
-        "စုစုပေါင်းထုတ်ကုန် (TP)၊ ပျမ်းမျှထုတ်ကုန် (AP)၊ အစွန်းထွက်ထုတ်ကုန် (MP) တို့ကို တွက်ချက်၍ မျဉ်းကွေးပုံသဏ္ဌာန်များကို ရှင်းပြနိုင်မည်။",
-        "အစွန်းထွက်ထုတ်ကုန်မျဉ်းကွေးပုံသဏ္ဌာန်ဖြင့် လျော့နည်းသွားသော ပြန်ရချက်ဥပဒေသကို ဖော်ပြနိုင်မည်။",
-        "TP, AP, MP မျဉ်းကွေးများ၏ ဆက်စပ်မှုနှင့် ထုတ်လုပ်မှုအဆင့်သုံးဆင့်ကို ရှင်းပြနိုင်မည်။"
-      ]},
-      { ch: 3, items: [
-        "လုပ်ငန်း၏ ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ်ကို ခွဲခြားသတ်မှတ်နိုင်မည်။",
-        "ပုံသေစရိတ်နှင့် စရိတ်ရှင်တို့ကို ခွဲခြားနိုင်မည်။",
-        "စုစုပေါင်းစရိတ်အမျိုးမျိုးကို တွက်ချက်ကာ မျဉ်းကွေးများကို ရေးဆွဲတတ်မည်။",
-        "၁ ယူနစ်စရိတ်များ (AC, AFC, AVC, MC) ကို တွက်ချက်၍ မျဉ်းကွေးများအကြား ဆက်စပ်မှုကို ရှင်းပြနိုင်မည်။"
-      ]},
-      { ch: 4, items: [
-        "ဈေးကွက်ပုံသဏ္ဌာန် (၄) မျိုးကို ရှင်းလင်းစွာ ခွဲခြားတတ်မည်။",
-        "ဈေးကွက်တစ်ခုချင်းစီ၏ အဓိပ္ပာယ်နှင့် အရည်အသွေးအင်္ဂါရပ်များ ကွဲပြားမှုကို နားလည်မည်။",
-        "ကွဲပြားသော ဈေးကွက်သဘောတရားပေါ်အခြေခံ၍ လက်တွေ့စီးပွားရေးလုပ်ငန်းတွင် ဆုံးဖြတ်တတ်မည်။",
-        "ဈေးကွက်အမျိုးအစားအလိုက် အားသာချက်နှင့် အားနည်းချက်များကို သုံးသပ်နိုင်မည်။"
-      ]},
-      { ch: 5, items: [
-        "စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် အဓိကရည်ရွယ်ချက်ကို နားလည်မည်။",
-        "စီမံမှုပြုခြင်းအမျိုးအစား၊ အားသာချက်နှင့် အားနည်းချက်များကို သိရှိမည်။",
-        "လုပ်ငန်းအဖွဲ့အစည်းများ၏ ဖွဲ့စည်းပုံအမျိုးမျိုးကို နားလည်မည်။",
-        "အခြေအနေအလိုက် ကျင့်သုံးနိုင်သည့် ခေါင်းဆောင်မှုပုံစံများကို နားလည်မည်။",
-        "ဘက်ညီမှုအခြေပြု ရမှတ်ကတ် (Balanced Scorecard) ဖြင့် အောင်မြင်မှုကို သုံးသပ်တတ်မည်။"
-      ]},
-      { ch: 6, items: [
-        "ကုန်ထုတ်လုပ်မှုသဘောတရားနှင့် ချိတ်ဆက်မှုများ (Supply Chain) ကို သုံးသပ်တတ်မည်။",
-        "ဈေးကွက်ရှာဖွေခြင်း စီမံခန့်ခွဲမှု (STP & 4Ps) ကို နားလည်ကျင့်သုံးတတ်မည်။",
-        "စာရင်းကိုင်ပညာနှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု ဆုံးဖြတ်ချက်များကို သိရှိမည်။",
-        "လူ့စွမ်းအားအရင်းအမြစ် (HRM) စီမံခန့်ခွဲမှုကို နားလည်မည်။",
-        "အသေးစားစီးပွားရေးလုပ်ငန်း စတင်ခြင်းနှင့် Business Model သဘောတရားကို နားလည်မည်။"
-      ]},
-      { ch: 7, items: [
-        "စီးပွားရေးတိုးတက်မှုနှုန်း တွက်ချက်ပုံကို သိရှိပြီး အခြေအနေကို သုံးသပ်တတ်မည်။",
-        "GDP ကျုံ့ကိန်း၊ ဈေးဆနှုန်းကိန်းနှင့် ငွေကြေးဖောင်းပွမှုနှုန်း တွက်ချက်ပုံကို နားလည်မည်။",
-        "စီးပွားရေးသံသရာ (Business Cycle) အတက်အကျသဘောကို သိရှိမည်။",
-        "ကာလရှည်တိုးတက်မှု၏ အဓိကဇာစ်မြစ်များနှင့် တည်ငြိမ်ရေးမူဝါဒများ (Fiscal/Monetary) ကို နားလည်မည်။"
-      ]},
-      { ch: 8, items: [
-        "အပြည်ပြည်ဆိုင်ရာ ငွေပေးချေမှုနည်းလမ်းများနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်း သဘောတရားကို နားလည်မည်။",
-        "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန် (BoP) သဘောနှင့် ပိုငွေ/လိုငွေ ပြုပြင်နည်းများကို သိရှိမည်။",
-        "စီးပွားရေးပေါင်းစည်းမှုအဆင့်ဆင့်နှင့် EU / ASEAN ဥပမာများကို နားလည်လာမည်။"
-      ]}
-    ];
-
-    
-
-    const STORAGE_KEY = "g12_econ_objectives_v2";
-    let checked = {};
-    try { checked = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch {}
-
-    function renderFiveCs() {
-      document.getElementById("fiveCsGrid").innerHTML = FIVE_CS.map(c => `
-        <div class="bg-white rounded-2xl border border-amber-200 p-4 shadow-sm space-y-1">
-          <div class="text-xs font-bold text-amber-700">${c.en || c.title || ''}</div>
-          <div class="text-sm font-bold text-slate-900 myanmar-leading">${c.mm || c.name || ''}</div>
-          <p class="text-[11px] text-slate-600 myanmar-leading">${c.desc || ''}</p>
-        </div>
-      `).join("");
+    // State
+    let activeCh = "all";
+    let doneMap = {};
+    try {
+      doneMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {};
+    } catch (e) {
+      doneMap = {};
     }
 
-    function updateProgress() {
-      const total = OBJECTIVES.reduce((sum, g) => sum + g.items.length, 0);
-      const done = Object.values(checked).filter(Boolean).length;
-      const pct = total ? Math.round((done / total) * 100) : 0;
-      document.getElementById("objProgressText").textContent = `${done} / ${total} (${pct}%)`;
-      document.getElementById("objProgressBar").style.width = `${pct}%`;
+    const searchInput = document.getElementById("searchInput");
+    const matchCount = document.getElementById("matchCount");
+    const emptyState = document.getElementById("emptyState");
+    const overallText = document.getElementById("overallProgressText");
+    const overallBar = document.getElementById("overallProgressBar");
+    const resetBtn = document.getElementById("resetProgressBtn");
+
+    function saveDone() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(doneMap)); } catch (e) {}
     }
 
-    function renderObjectives() {
-      document.getElementById("objectivesWrap").innerHTML = OBJECTIVES.map(g => `
-        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
-          <div class="text-sm font-bold text-emerald-800">အခန်း (${g.ch})</div>
-          <div class="space-y-2">
-            ${g.items.map((txt, idx) => {
-              const k = `${g.ch}-${idx}`;
-              const isDone = Boolean(checked[k]);
-              return `
-                <label class="flex items-start gap-2.5 p-2.5 rounded-xl cursor-pointer transition ${isDone ? 'bg-emerald-50/70' : 'hover:bg-slate-50'}">
-                  <input type="checkbox" data-obj-key="${k}" ${isDone ? 'checked' : ''} class="mt-1 w-4 h-4 accent-emerald-600 rounded shrink-0">
-                  <span class="text-xs sm:text-sm myanmar-leading ${isDone ? 'line-through text-slate-400' : 'text-slate-700'}">${txt}</span>
-                </label>
-              `;
-            }).join("")}
-          </div>
-        </div>
-      `).join("");
-
-      document.querySelectorAll("[data-obj-key]").forEach(cb => {
-        cb.addEventListener("change", () => {
-          checked[cb.dataset.objKey] = cb.checked;
-          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(checked)); } catch {}
-          renderObjectives();
-          updateProgress();
-        });
+    function updateProgressUI() {
+      let totalDone = 0;
+      const chCounts = {};
+      document.querySelectorAll(".sec-check").forEach((cb) => {
+        const id = cb.dataset.secId;
+        const art = cb.closest(".obj-section");
+        const ch = art.dataset.ch;
+        if (!chCounts[ch]) chCounts[ch] = { done: 0, total: 0 };
+        chCounts[ch].total += 1;
+        const isDone = !!doneMap[id];
+        cb.checked = isDone;
+        art.classList.toggle("is-done", isDone);
+        if (isDone) {
+          totalDone += 1;
+          chCounts[ch].done += 1;
+        }
       });
-      updateProgress();
+      const pct = TOTAL_SECTIONS ? Math.round((totalDone / TOTAL_SECTIONS) * 100) : 0;
+      overallText.textContent = `${totalDone} / ${TOTAL_SECTIONS} (${pct}%)`;
+      overallBar.style.width = `${pct}%`;
+      Object.keys(chCounts).forEach((ch) => {
+        const badge = document.querySelector(`[data-ch-progress="${ch}"]`);
+        if (badge) badge.textContent = `${chCounts[ch].done} / ${chCounts[ch].total} ပြီး`;
+      });
     }
 
-    renderFiveCs();
-    renderObjectives();
+    function applyFilter() {
+      const q = (searchInput.value || "").trim().toLowerCase();
+      let visibleSections = 0;
+      document.querySelectorAll(".chapter-group").forEach((group) => {
+        const ch = group.dataset.ch;
+        const chMatch = activeCh === "all" || activeCh === ch;
+        let groupVisible = 0;
+        group.querySelectorAll(".obj-section").forEach((art) => {
+          const hay = art.dataset.search || "";
+          const qMatch = !q || hay.includes(q);
+          const show = chMatch && qMatch;
+          art.classList.toggle("hidden", !show);
+          if (show) {
+            groupVisible += 1;
+            visibleSections += 1;
+          }
+        });
+        group.classList.toggle("hidden", groupVisible === 0);
+      });
+      matchCount.textContent = `ခေါင်းစဉ် ${visibleSections} ခု ပြသနေပါသည်`;
+      emptyState.classList.toggle("hidden", visibleSections > 0);
+    }
+
+    document.querySelectorAll(".sec-check").forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const id = cb.dataset.secId;
+        if (cb.checked) doneMap[id] = true;
+        else delete doneMap[id];
+        saveDone();
+        updateProgressUI();
+      });
+    });
+
+    if (resetBtn) {
+      resetBtn.addEventListener("click", () => {
+        doneMap = {};
+        saveDone();
+        updateProgressUI();
+      });
+    }
+
+    document.querySelectorAll(".ch-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCh = btn.dataset.ch;
+        document.querySelectorAll(".ch-pill").forEach((b) => b.classList.toggle("active", b === btn));
+        applyFilter();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    document.querySelectorAll(".jump-ch-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const ch = btn.dataset.jumpCh;
+        activeCh = ch;
+        document.querySelectorAll(".ch-pill").forEach((b) => b.classList.toggle("active", b.dataset.ch === ch));
+        applyFilter();
+        if (menuDrop) menuDrop.classList.add("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    searchInput.addEventListener("input", applyFilter);
+
+    updateProgressUI();
+    applyFilter();
   </script>
 </body>
 </html>

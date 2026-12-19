@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ကျက်စာများ (အခန်းလိုက် မှတ်စုတို/ရှည်) — Grade 12 Economics</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --emerald: #047857;
+      --indigo: #4338ca;
+      --amber: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", "Noto Sans Myanmar", "Myanmar Text", "Padauk", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .myanmar-leading { line-height: 1.9; }
+    .hero-pattern {
+      background-color: #0f172a;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(16, 185, 129, 0.28) 0px, transparent 50%),
+        radial-gradient(at 85% 15%, rgba(99, 102, 241, 0.26) 0px, transparent 45%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/90">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <a href="index.html" class="px-2.5 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-semibold text-slate-700 flex items-center gap-1.5 shrink-0 transition">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span>ပင်မ</span>
+        </a>
+        <div class="min-w-0">
+          <div class="text-xs sm:text-sm font-bold text-slate-900 truncate">ကျက်စာများ</div>
+          <div class="text-[11px] text-slate-500 truncate">အခန်းလိုက် မှတ်စုတို (10 marks) / မှတ်စုရှည် (20 marks) စုစည်းမှု</div>
+        </div>
+      </div>
+
+      <div class="relative shrink-0">
+        <button type="button" id="topMenuBtn" class="w-9 h-9 rounded-xl border border-slate-200 hover:bg-slate-100 flex items-center justify-center text-slate-700 transition" aria-label="Menu" aria-expanded="false" aria-haspopup="menu">
+          <i data-lucide="more-vertical" class="w-5 h-5"></i>
+        </button>
+        <div id="topMenuDrop" class="hidden absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-slate-200 shadow-xl py-2 z-50" role="menu">
+          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">ပင်မ Menu</div>
+          <a href="index.html" class="px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="home" class="w-4 h-4"></i> ပင်မစာမျက်နှာ</a>
+          <a href="lesson.html" class="px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="layers" class="w-4 h-4"></i> သင်ခန်းစာများ (အခန်း ၁–၈)</a>
+          <a href="study-notes.html" class="px-3.5 py-2 text-sm bg-emerald-50 text-emerald-800 font-semibold flex items-center gap-2.5"><i data-lucide="clipboard-list" class="w-4 h-4"></i> ကျက်စာများ (10/20 marks)</a>
+          <a href="definitions.html" class="px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="book-marked" class="w-4 h-4"></i> အဓိပ္ပာယ်ဖွင့်ဆိုချက်</a>
+          <a href="objectives.html" class="px-3.5 py-2 text-sm text-slate-700 hover:bg-slate-100 flex items-center gap-2.5"><i data-lucide="target" class="w-4 h-4"></i> ရည်ရွယ်ချက်များ &amp; 5Cs</a>
+          <div class="my-1.5 border-t border-slate-100"></div>
+          <div class="px-3.5 py-1 text-[11px] font-bold text-slate-400 uppercase tracking-wider">အသင့်ရှိ အခန်းများ</div>
+          <a href="chapter1.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="file-text" class="w-4 h-4"></i> အခန်း (၁) Elasticity</a>
+          <a href="chapter2.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="factory" class="w-4 h-4"></i> အခန်း (၂) Production</a>
+          <a href="chapter3.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="coins" class="w-4 h-4"></i> အခန်း (၃) Theory of Cost</a>
+          <a href="chapter4.html" class="px-3.5 py-2 text-sm text-emerald-700 hover:bg-emerald-50 flex items-center gap-2.5"><i data-lucide="store" class="w-4 h-4"></i> အခန်း (၄) Market Structures</a>
+          <a href="chapter5.html" class="px-3.5 py-2 text-sm text-indigo-700 hover:bg-indigo-50 flex items-center gap-2.5"><i data-lucide="briefcase" class="w-4 h-4"></i> အခန်း (၅) Management</a>
+          <a href="chapter6.html" class="px-3.5 py-2 text-sm text-indigo-700 hover:bg-indigo-50 flex items-center gap-2.5"><i data-lucide="settings" class="w-4 h-4"></i> အခန်း (၆) Business Functions</a>
+          <a href="chapter7.html" class="px-3.5 py-2 text-sm text-amber-700 hover:bg-amber-50 flex items-center gap-2.5"><i data-lucide="trending-up" class="w-4 h-4"></i> အခန်း (၇) Economic Growth</a>
+          <a href="chapter8.html" class="px-3.5 py-2 text-sm text-amber-700 hover:bg-amber-50 flex items-center gap-2.5"><i data-lucide="globe" class="w-4 h-4"></i> အခန်း (၈) Int'l Economics</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-pattern text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 space-y-2">
+      <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-white/15 border border-white/20 text-[11px] font-semibold">
+        <span>Grade 12 Economics</span> • <span>Chapters 1–8</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-bold myanmar-leading">အခန်းလိုက် မှတ်စုတို/ရှည်များ စုစည်းမှု</h1>
+      <p class="text-xs sm:text-sm text-slate-300">ကျက်ပြီးသား ခေါင်းစဉ်များကို အမှတ်ခြစ်ပြီး မိမိ၏ စာမေးပွဲပြင်ဆင်မှု တိုးတက်နှုန်းကို မှတ်သားနိုင်ပါသည်</p>
+    </div>
+  </section>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-7 space-y-6">
+
+    <!-- Progress Bar -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+        <span class="font-bold text-slate-900">ကျက်ပြီးစီးမှု မှတ်တမ်း (Checklist Progress)</span>
+        <div class="flex items-center gap-3">
+          <span id="progressText" class="font-bold text-emerald-700">0 / 0 (0%)</span>
+          <button type="button" id="resetBtn" class="text-[11px] font-semibold text-slate-400 hover:text-rose-600 transition">ပြန်ဖျက်ရန်</button>
+        </div>
+      </div>
+      <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+        <div id="progressBar" class="h-full bg-emerald-600 transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Search & Filters -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm space-y-3">
+      <div class="flex flex-col sm:flex-row gap-3">
+        <div class="relative flex-1">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+          <input id="noteSearch" type="text" placeholder="ခေါင်းစဉ်ရှာရန် (ဥပမာ — GDP, အိုလီဂိုပိုလီ, စရိတ်)..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+        </div>
+        <select id="markFilter" class="px-3 py-2 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+          <option value="all">10 &amp; 20 marks အားလုံး</option>
+          <option value="10">10 marks သီးသန့်</option>
+          <option value="20">20 marks သီးသန့်</option>
+        </select>
+      </div>
+      <div id="chFilters" class="flex flex-wrap gap-1.5"></div>
+    </div>
+
+    <!-- Chapter Study Notes List -->
+    <div id="notesWrap" class="space-y-5"></div>
+
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white mt-auto">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between text-xs text-slate-500">
+      <a href="index.html" class="font-semibold text-emerald-700 hover:underline">← ပင်မစာမျက်နှာသို့</a>
+      <span>Grade 12 Economics — study-notes.html</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <script>
+    lucide.createIcons();
+    const menuBtn = document.getElementById("topMenuBtn");
+    const menuDrop = document.getElementById("topMenuDrop");
+    menuBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = !menuDrop.classList.contains("hidden");
+      menuDrop.classList.toggle("hidden", open);
+      menuBtn.setAttribute("aria-expanded", String(!open));
+    });
+    document.addEventListener("click", (e) => {
+      if (!menuDrop.contains(e.target) && e.target !== menuBtn) {
+        menuDrop.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__t);
+      window.__t = setTimeout(() => el.classList.add("hidden"), 2500);
+    }
+
+    const STUDY_NOTES = [
+      {
+        ch: 1,
+        title: "အခန်း (၁) — ဝယ်လိုအားနှင့် ရောင်းလိုအားအလျော့အတင်း",
+        link: "chapter1.html",
+        m10: [
+          "ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်း",
+          "ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်းကိုပြဋ္ဌာန်းသောအချက်များ",
+          "ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်းအသုံးဝင်ပုံ",
+          "စုစုပေါင်းရောင်းရငွေနှင့် ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်း",
+          "ဝယ်လိုအား၏အပြန်အလှန်အလျော့အတင်း",
+          "ဝယ်လိုအား၏ဝင်ငွေအလျော့အတင်း",
+          "ရောင်းလိုအား၏ဈေးနှုန်းအလျော့အတင်း",
+          "ရောင်းလိုအား၏ဈေးနှုန်းအလျော့အတင်းကိုပြဋ္ဌာန်းသောအချက်များ"
+        ],
+        m20: [
+          "ဝယ်လိုအား၏ဈေးနှုန်းအလျော့အတင်းအမျိုးမျိုး",
+          "ရောင်းလိုအား၏ဈေးနှုန်းအလျော့အတင်းအမျိုးမျိုး"
+        ]
+      },
+      {
+        ch: 2,
+        title: "အခန်း (၂) — ထုတ်လုပ်မှုသီအိုရီ",
+        link: "chapter2.html",
+        m10: [
+          "ထုတ်လုပ်မှုဖန်ရှင်",
+          "စုစုပေါင်းထုတ်ကုန်၊ ပျမ်းမျှထုတ်ကုန်၊ အစွန်းထွက်ထုတ်ကုန်မျဉ်းကွေးများ၏ ဆက်စပ်ပုံ",
+          "လျော့နည်းသွားသောပြန်ရချက်ဥပဒေသ",
+          "ထုတ်လုပ်မှုအဆင့်များ"
+        ],
+        m20: []
+      },
+      {
+        ch: 3,
+        title: "အခန်း (၃) — စရိတ်သီအိုရီ",
+        link: "chapter3.html",
+        m10: [
+          "ကာလတိုနှင့် ကာလရှည်",
+          "ပေါ်လွင်စရိတ်နှင့် မပေါ်လွင်စရိတ်",
+          "အစွန်းထွက်ထုတ်ကုန်ကို ပုံနှင့်တကွရှင်းပြပါ။",
+          "ပျမ်းမျှစရိတ်နှင့် အစွန်းထွက်စရိတ်တို့ ဆက်စပ်ပုံ"
+        ],
+        m20: [
+          "စုစုပေါင်းစရိတ်၊ ပုံသေစရိတ်နှင့် စရိတ်ရှင်တို့ကို သင်မည်ကဲ့သို့နားလည်သနည်း။ ပုံနှင့်တကွ ရှင်းပြပါ။",
+          "ပျမ်းမျှစရိတ်၊ ပျမ်းမျှပုံသေစရိတ်၊ ပျမ်းမျှစရိတ်ရှင်တို့ကိုပုံနှင့်တကွရှင်းလင်းဖြေဆိုပါ။"
+        ]
+      },
+      {
+        ch: 4,
+        title: "အခန်း (၄) — ဈေးကွက်ပုံသဏ္ဌာန်များ",
+        link: "chapter4.html",
+        m10: [
+          "ဈေးကွက်၏အဓိပ္ပာယ်",
+          "ဈေးကွက်ပုံသဏ္ဌာန်များ",
+          "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက်၏အင်္ဂါရပ်များ",
+          "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက်တွင် ဈေးနှုန်းနှင့်ကုန်ထွက်သတ်မှတ်ခြင်း",
+          "တစ်ဦးချုပ်ဈေးကွက်၏အဓိပ္ပာယ်နှင့် အင်္ဂါရပ်များ",
+          "တစ်ဦးချုပ်ဈေးကွက်ဖြစ်ပေါ်လာနိုင်သည့်အခြေအနေများ",
+          "လုပ်ငန်းတစ်စုလက်ဝါးကြီးအုပ်ရောင်းချသောဈေးကွက် (အိုလီဂိုပိုလီ)",
+          "ရိုးရိုးအိုလီဂိုပိုလီဈေးကွက်",
+          "ခွဲခြားခြင်းရှိသောအိုလီဂိုပိုလီဈေးကွက်",
+          "လုပ်ငန်းတစ်စုလက်ဝါးကြီးအုပ်ရောင်းချသောဈေးကွက်၏ အင်္ဂါရပ်များ (အိုလီဂိုပိုလီ)",
+          "တစ်ဦးချုပ်လုပ်ငန်းများပြိုင်ဆိုင်သောဈေးကွက်နှင့်အင်္ဂါရပ်များ"
+        ],
+        m20: [
+          "အပြည့်ပြိုင်ဆိုင်မှုရှိသောဈေးကွက်တွင် ဈေးနှုန်းနှင့် ကုန်ထွက်သတ်မှတ်ခြင်း",
+          "တစ်ဦးချုပ်ဈေးကွက်၏ အဓိပ္ပာယ်ကို ဖော်ပြပါ။ တစ်ဦးချုပ်ဈေးကွက်၏ အင်္ဂါရပ်များနှင့် ဖြစ်ပေါ်လာနိုင်သည့်အခြေအနေများကို ရှင်းလင်းဖြေဆိုပါ။",
+          "အိုလီဂိုပိုလီဈေးကွက်အမျိုးအစားများ"
+        ]
+      },
+      {
+        ch: 5,
+        title: "အခန်း (၅) — စီးပွားရေးလုပ်ငန်း၏ သဘောသဘာဝနှင့် စီမံခန့်ခွဲမှု",
+        link: "chapter5.html",
+        m10: [
+          "စီးပွားရေးလုပ်ငန်း၏သဘောသဘာဝ",
+          "စီးပွားရေးလုပ်ငန်း၏ရည်ရွယ်ချက်နှင့် ၄င်းအဖွဲ့အစည်းများ၏ပိုင်ဆိုင်မှုပုံစံ",
+          "စီးပွားရေးလုပ်ငန်း၏ရည်ရွယ်ချက်နှင့် စီးပွားရေးလုပ်ငန်း အမျိုးအစားများ",
+          "စီမံမှုပြုခြင်းဖြစ်စဉ်",
+          "စီမံမှုအမျိုးအစားများ",
+          "စီမံမှုပြုခြင်း၏အားသာချက်များနှင့် အားနည်းချက်များ",
+          "ဖွဲ့စည်းပုံများ၏အားသာချက်နှင့်အားနည်းချက်",
+          "ခေါင်းဆောင်၏ကိုယ်ရည်ကိုယ်သွေးများ",
+          "ဟာဆေးနှင့်ဘလန့်ချက်တို့၏အခြေအနေအခြေပြုခေါင်းဆောင်မှုပုံစံများ",
+          "ဖစ်ဒ်လာ၏အခြေအနေအခြေပြုခေါင်းဆောင်မှုပုံစံများ"
+        ],
+        m20: [
+          "ဌာနပိုင်းခြားဖွဲ့စည်းပုံ",
+          "အခြေအနေအခြေပြုချဉ်းကပ်မှုများ",
+          "ဘက်ညီမှုအခြေပြမတ်ကဒ်"
+        ]
+      },
+      {
+        ch: 6,
+        title: "အခန်း (၆) — စီးပွားရေးလုပ်ငန်း၏ လုပ်ဆောင်ချက်များ စီမံခန့်ခွဲမှု",
+        link: "chapter6.html",
+        m10: [
+          "ကုန်ထုတ်လုပ်မှုနှင့် ဝန်ဆောင်မှုစီမံခန့်ခွဲမှု",
+          "ဈေးကွက်ရှာဖွေခြင်း၏အဓိပ္ပာယ်နှင့် ဈေးကွက်ရှာဖွေရေးအတွေးအခေါ် အဆင့်ဆင့်ဖြစ်ပေါ်လာပုံ",
+          "စာရင်းကိုင်ပညာနှင့် ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု",
+          "ဘဏ္ဍာရေးစီမံခန့်ခွဲမှုဆိုင်ရာဆုံးဖြတ်ချက်များ",
+          "အသေးစားစီးပွားရေးလုပ်ငန်းဆိုင်ရာအခြေခံသဘောတရားများ",
+          "ကိုယ်ပိုင်စိတ်ကူးနှင့် လုပ်ငန်းစတင်ခြင်း"
+        ],
+        m20: [
+          "ဈေးကွက်ရှာဖွေရေးစီမံခန့်ခွဲမှု",
+          "ဈေးကွက်ရှာဖွေရေးမဟာဗျူဟာ",
+          "လူ့စွမ်းအားအရင်းအမြစ်စီမံခန့်ခွဲမှု",
+          "လုပ်ငန်းလုပ်ဆောင်မှုဆိုင်ရာပုံစံဒီဇိုင်းရေးဆွဲခြင်း"
+        ]
+      },
+      {
+        ch: 7,
+        title: "အခန်း (၇) — စီးပွားရေးတိုးတက်မှု",
+        link: "chapter7.html",
+        m10: [
+          "အမည်ခံ GDP နှင့် အမှန် GDP တန်ဖိုး",
+          "စီးပွားရေးသံသရာ သို့မဟုတ် ကာလတို စီးပွားရေးအတက်အကျများ",
+          "ကာလရှည်စီးပွားရေးတိုးတက်မှု၏ ဇာစ်မြစ်များ",
+          "စီးပွားရေးတိုးတက်မှုတွင် အစိုးရ၏အခန်းကဏ္ဍ",
+          "စုစုပေါင်းဝယ်လိုအား (AD) နှင့် စုစုပေါင်းရောင်းလိုအား (AS) တို့၏ အခြေခံသဘော",
+          "မက်ခရိုစီးပွားရေးအားမျှခြေနှင့် ကုန်ထွက်ကွာဟမှု"
+        ],
+        m20: [
+          "မက်ခရိုစီးပွားရေးအားမျှခြေ",
+          "စီးပွားရေးတည်ငြိမ်စေရန်ကျင့်သုံးသောမူဝါဒကိုရှင်းလင်းဖြေဆိုပါ။"
+        ]
+      },
+      {
+        ch: 8,
+        title: "အခန်း (၈) — အပြည်ပြည်ဆိုင်ရာ စီးပွားရေးဆက်ဆံမှုများ",
+        link: "chapter8.html",
+        m10: [
+          "အပြည်ပြည်ဆိုင်ရာငွေပေးချေမှုနည်းလမ်းများ",
+          "နိုင်ငံခြားငွေလဲလှယ်နှုန်း",
+          "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်",
+          "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်၏အဓိကစာရင်းပိုင်းများ",
+          "စီးပွားရေးပေါင်းစည်းမှု၏ ကောင်းကျိုး၊ ဆိုးကျိုးများ",
+          "ဥရောပသမဂ္ဂအဖွဲ့ (EU)",
+          "အရှေ့တောင်အာရှနိုင်ငံများအသင်း (ASEAN)"
+        ],
+        m20: [
+          "အပြည်ပြည်ဆိုင်ရာငွေပေးငွေယူနည်းလမ်းများနှင့် နိုင်ငံခြားငွေလဲလှယ်နှုန်းစနစ်",
+          "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်",
+          "ပြည်ပငွေပေးငွေယူရှင်းတမ်းလက်ကျန်ပိုငွေနှင့် လိုငွေကိုပြုပြင်သည့်နည်းလမ်းများ",
+          "စီးပွားရေးပေါင်းစည်းမှု"
+        ]
+      }
+    ];
+
+    const STORE_KEY = "g12_econ_study_notes_v1";
+    let done = {};
+    try { done = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch {}
+    let activeCh = "all";
+
+    function renderFilters() {
+      const items = ["all", 1, 2, 3, 4, 5, 6, 7, 8];
+      document.getElementById("chFilters").innerHTML = items.map(v => {
+        const active = String(activeCh) === String(v);
+        const label = v === "all" ? "အခန်းအားလုံး" : `အခန်း (${v})`;
+        return `<button type="button" data-ch="${v}" class="px-3 py-1.5 rounded-full text-xs font-bold transition ${active ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${label}</button>`;
+      }).join("");
+      document.querySelectorAll("#chFilters [data-ch]").forEach(b => {
+        b.addEventListener("click", () => {
+          activeCh = b.dataset.ch;
+          renderFilters();
+          renderNotes();
+        });
+      });
+    }
+
+    function updateProgress() {
+      const total = STUDY_NOTES.reduce((s, c) => s + c.m10.length + c.m20.length, 0);
+      const count = Object.values(done).filter(Boolean).length;
+      const pct = total ? Math.round((count / total) * 100) : 0;
+      document.getElementById("progressText").textContent = `${count} / ${total} (${pct}%)`;
+      document.getElementById("progressBar").style.width = `${pct}%`;
+    }
+
+    function renderNotes() {
+      const q = document.getElementById("noteSearch").value.trim().toLowerCase();
+      const mf = document.getElementById("markFilter").value;
+
+      const html = STUDY_NOTES.filter(c => activeCh === "all" || String(c.ch) === String(activeCh)).map(c => {
+        const list10 = (mf === "all" || mf === "10") ? c.m10.filter(t => !q || t.toLowerCase().includes(q)) : [];
+        const list20 = (mf === "all" || mf === "20") ? c.m20.filter(t => !q || t.toLowerCase().includes(q)) : [];
+        if (q && list10.length === 0 && list20.length === 0) return "";
+
+        const linkBtn = c.link
+          ? `<a href="${c.link}" class="px-2.5 py-1 rounded-full bg-emerald-50 hover:bg-emerald-100 text-emerald-700 text-[11px] font-bold transition shrink-0">သင်ခန်းစာဖတ်ရန် →</a>`
+          : `<span class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-400 text-[11px] font-semibold shrink-0">အခန်း (${c.ch})</span>`;
+
+        const renderCol = (items, markKey, label, badgeCls, emptyText) => {
+          if (mf !== "all" && mf !== markKey) return "";
+          return `
+            <div class="space-y-2.5">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${badgeCls}">${label}</span>
+                <span class="text-[11px] text-slate-400">${items.length} ပုဒ်</span>
+              </div>
+              ${items.length === 0
+                ? `<div class="p-4 rounded-xl border border-dashed border-slate-300 bg-slate-50 text-xs text-slate-500 flex items-center gap-2"><i data-lucide="x-circle" class="w-4 h-4 text-slate-400 shrink-0"></i> ${emptyText}</div>`
+                : `<div class="space-y-1.5">${items.map(txt => {
+                    const origIdx = (markKey === "10" ? c.m10 : c.m20).indexOf(txt);
+                    const key = `ch${c.ch}_${markKey}_${origIdx}`;
+                    const checked = Boolean(done[key]);
+                    return `
+                      <label class="flex items-start gap-2.5 p-2.5 rounded-xl border cursor-pointer transition ${checked ? 'bg-emerald-50/70 border-emerald-200' : 'bg-slate-50/70 border-slate-200 hover:bg-slate-100'}">
+                        <input type="checkbox" data-note-key="${key}" ${checked ? 'checked' : ''} class="mt-1 w-4 h-4 accent-emerald-600 rounded shrink-0">
+                        <span class="text-xs sm:text-sm myanmar-leading ${checked ? 'line-through text-slate-400' : 'text-slate-800'}"><span class="font-bold text-slate-400 mr-1">${origIdx + 1}။</span>${txt}</span>
+                      </label>
+                    `;
+                  }).join("")}</div>`
+              }
+            </div>
+          `;
+        };
+
+        const gridCols = mf === "all" ? "md:grid-cols-2" : "grid-cols-1";
+        return `
+          <section class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+              <h2 class="text-base sm:text-lg font-bold text-slate-900 myanmar-leading">${c.title}</h2>
+              ${linkBtn}
+            </div>
+            <div class="grid ${gridCols} gap-5">
+              ${renderCol(list10, "10", "10 marks (မှတ်စုတို)", "bg-emerald-100 text-emerald-800", "ကိုက်ညီသော ခေါင်းစဉ်မရှိပါ")}
+              ${renderCol(list20, "20", "20 marks (မှတ်စုရှည်)", "bg-indigo-100 text-indigo-800", c.ch === 2 ? "၂၀ မှတ်တန် မရှိပါ။" : "ကိုက်ညီသော ခေါင်းစဉ်မရှိပါ")}
+            </div>
+          </section>
+        `;
+      }).join("");
+
+      document.getElementById("notesWrap").innerHTML = html || `<div class="text-center py-12 text-sm text-slate-400">ရှာဖွေမှုနှင့် ကိုက်ညီသော ကျက်စာခေါင်းစဉ် မတွေ့ပါ</div>`;
+      lucide.createIcons();
+
+      document.querySelectorAll("[data-note-key]").forEach(cb => {
+        cb.addEventListener("change", () => {
+          done[cb.dataset.noteKey] = cb.checked;
+          try { localStorage.setItem(STORE_KEY, JSON.stringify(done)); } catch {}
+          renderNotes();
+          updateProgress();
+        });
+      });
+      updateProgress();
+    }
+
+    document.getElementById("noteSearch").addEventListener("input", renderNotes);
+    document.getElementById("markFilter").addEventListener("change", renderNotes);
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      done = {};
+      try { localStorage.removeItem(STORE_KEY); } catch {}
+      renderNotes();
+      showToast("ကျက်ပြီးစီးမှု မှတ်တမ်းအား ပြန်လည်ရှင်းလင်းပြီးပါပြီ");
+    });
+
+    renderFilters();
+    renderNotes();
+  </script>
+</body>
+</html>
